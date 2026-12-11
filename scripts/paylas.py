@@ -45,6 +45,10 @@ def meta(servis):
 
 def main():
     kuru = "--kuru" in sys.argv
+    if "--kontrol" in sys.argv:  # paylaşmadan bağlantıyı dener
+        org = gql("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+        print("Buffer bağlantısı tamam. Kanallar:", [k["service"] for k in gql(f"query {{ channels(input: {{ organizationId: {s(org)} }}) {{ id service }} }}")["channels"]])
+        return
     kuyruk = json.load(open(KUYRUK))
     sira = next((v for v in kuyruk if not v.get("paylasildi")), None)
     if not sira:

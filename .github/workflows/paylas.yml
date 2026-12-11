@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       bekleme: {description: "Rastgele bekleme yapılsın mı (evet/hayır)", default: "hayır"}
+      kontrol: {description: "Yalnız bağlantıyı dene, paylaşma (evet/hayır)", default: "hayır"}
 permissions:
   contents: write
 concurrency: paylas
@@ -20,7 +21,7 @@ jobs:
       - name: Sıradaki videoyu Buffer ile Instagram + TikTok'a paylaş (AI etiketi açık)
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: git pull -q && python3 scripts/paylas.py
+        run: git pull -q && python3 scripts/paylas.py ${{ github.event.inputs.kontrol == 'evet' && '--kontrol' || '' }}
       - name: Kuyruğu kaydet
         run: |
           git config user.name "esnaf-paylas" && git config user.email "actions@github.com"
