@@ -805,4 +805,169 @@
     {
      "set": "bakkal",
      "karakterler": [
-      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.28, "gorunus": "yan", "ifade": "kizgin", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Hayri yeme beni! Komisyon vermemek için fişini çektin, biliyorum.",
+     "ses_metin": "[annoyed] Hayri yeme beni! Komisyon vermemek için fişini çektin, biliyorum.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.28, "gorunus": "yan", "ifade": "kizgin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "kizgin", "poz": "el", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Ne alakası var abla? Hatlar gidik diyorum, çekmiyor işte.",
+     "ses_metin": "[defensive] Ne alakası var abla? Hatlar gidik diyorum, çekmiyor işte.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.28, "gorunus": "yan", "ifade": "kizgin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Dün de çekmiyordu, geçen hafta da! Sadece nakit görünce mi geliyor bu hat?",
+     "ses_metin": "[skeptical] Dün de çekmiyordu, geçen hafta da! Sadece nakit görünce mi geliyor bu hat?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.28, "gorunus": "yan", "ifade": "kizgin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Teknoloji işi abla, benim elimde değil.",
+     "ses_metin": "[deadpan] Teknoloji işi abla, benim elimde değil.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.2, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "yusuf", "x": [0.35, 0.48], "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "hayri", "x": 0.78, "gorunus": "yan", "ifade": "saskin", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "yusuf",
+     "metin": "Usta ver ben bakayım! Camın dibinde çekiyor o!",
+     "ses_metin": "[cheerful] Usta ver ben bakayım! Camın dibinde çekiyor o!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.2, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "yusuf", "x": 0.48, "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "hayri", "x": 0.78, "gorunus": "yan", "ifade": "kizgin", "poz": "el", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.78, 0.78], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Dur Yusuf, elleme makineyi!",
+     "ses_metin": "[panicked] Dur Yusuf, elleme makineyi!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.2, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "yusuf", "x": 0.48, "gorunus": "on", "ifade": "mutlu", "poz": "el"},
+      {"id": "hayri", "x": 0.78, "gorunus": "yan", "ifade": "uzgun", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "yusuf",
+     "metin": "Hah! Çekti usta, full çekiyor!",
+     "ses_metin": "[excited] Hah! Çekti usta, full çekiyor!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.22, "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "yusuf", "x": 0.48, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.78, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.22, 0.22], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Gördün mü Hayri? Çekiyormuş işte! Ver şu kartı okutayım.",
+     "ses_metin": "[proud] Gördün mü Hayri? Çekiyormuş işte! Ver şu kartı okutayım.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.22, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "yusuf", "x": 0.48, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.78, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.78, 0.78], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "POS çekiyor abla, benim gönlüm çekmiyor.",
+     "ses_metin": "[deadpan] POS çekiyor abla, benim gönlüm çekmiyor.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.22, "gorunus": "on", "ifade": "saskin"},
+      {"id": "yusuf", "x": 0.48, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.78, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.22, 0.22], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Ne?!",
+     "ses_metin": "[shocked] Ne?!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.22, "gorunus": "yan", "ifade": "kizgin"},
+      {"id": "yusuf", "x": 0.48, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.78, "gorunus": "on", "ifade": "mutlu", "poz": "el"}
+     ],
+     "kamera": {"zoom": [1.86, 1.95], "x": [0.78, 0.78], "y": [0.58, 0.56]},
+     "konusan": "hayri",
+     "metin": "Nakit yoksa deftere yazıyorum. Defterin komisyonu sıfır, çekim gücü full.",
+     "ses_metin": "[amused] Nakit yoksa deftere yazıyorum. Defterin komisyonu sıfır, çekim gücü full.",
+     "bosluk": 0.5
+    },
+    {
+     "set": "sokak_gunduz",
+     "odak": 0.5,
+     "karakterler": [
+      {"id": "hayri", "x": 0.16, "gorunus": "on", "ifade": "mutlu", "olcek": 0.75},
+      {"id": "cemil", "x": 0.33, "gorunus": "on", "ifade": "mutlu", "olcek": 0.75},
+      {"id": "yusuf", "x": 0.5, "gorunus": "on", "ifade": "mutlu", "olcek": 0.75},
+      {"id": "nermin", "x": 0.67, "gorunus": "on", "ifade": "mutlu", "olcek": 0.75},
+      {"id": "zeynep", "x": 0.84, "gorunus": "on", "ifade": "mutlu", "olcek": 0.75}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.55, 0.55]},
+     "sure": 2.6,
+     "metin": "",
+     "kart": {"metin": "Takip et, sokak devam ediyor!", "t": 0.15, "y": 0.2, "boy": 0.022}
+    }
+   ]
+  }
+ ]
+}
