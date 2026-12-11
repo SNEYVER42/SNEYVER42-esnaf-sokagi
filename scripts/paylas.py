@@ -1,28 +1,46 @@
-"""Kuyruktaki sıradaki videoyu Instagram'a Reels olarak paylaşır (AI etiketi açık).
+"""Kuyruktaki sıradaki videoyu Buffer API ile Instagram (Reels) ve TikTok'a paylaşır, AI etiketi açık.
 
-Ortam: IG_USER_ID, IG_TOKEN (Instagram API with Instagram Login, uzun ömürlü token).
+Ortam: BUFFER_API_KEY (Buffer > Settings > API, kişisel anahtar).
     python3 scripts/paylas.py          # paylaş
-    python3 scripts/paylas.py --kuru   # isteği gösterir, göndermez
+    python3 scripts/paylas.py --kuru   # istekleri gösterir, göndermez
 """
-import json, os, sys, time, urllib.parse, urllib.request
+import json, os, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 
-API = "https://graph.instagram.com/v25.0"
+GQL = "https://api.buffer.com"
+UPLOAD = "https://uploads.buffer.com/uploads/url"
 REPO_RAW = "https://raw.githubusercontent.com/SNEYVER42/SNEYVER42-esnaf-sokagi/main/"
 KUYRUK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "paylasim", "kuyruk.json")
+KEY = os.environ.get("BUFFER_API_KEY", "")
 
 
-def istek(yol, veri=None):
-    url = f"{API}/{yol}"
-    if veri is None:
-        with urllib.request.urlopen(url, timeout=60) as r:
-            return json.load(r)
-    body = urllib.parse.urlencode(veri).encode()
+def post(url, veri, ek=None):
+    h = {"Content-Type": "application/json", "Authorization": f"Bearer {KEY}", **(ek or {})}
+    req = urllib.request.Request(url, data=json.dumps(veri).encode(), headers=h, method="POST")
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, data=body, method="POST"), timeout=120) as r:
+        with urllib.request.urlopen(req, timeout=120) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
-        sys.exit(f"API hatası {e.code}: {e.read().decode()[:500]}")
+        sys.exit(f"Buffer hatası {e.code}: {e.read().decode()[:500]}")
+
+
+def gql(q):
+    d = post(GQL, {"query": q})
+    if d.get("errors"):
+        sys.exit(f"GraphQL hatası: {d['errors']}")
+    return d["data"]
+
+
+def s(x):  # JSON dizesi geçerli bir GraphQL dize sabitidir
+    return json.dumps(x, ensure_ascii=False)
+
+
+def meta(servis):
+    if servis == "instagram":
+        return "{ instagram: { type: reel, shouldShareToFeed: true, isAiGenerated: true } }"
+    if servis == "tiktok":
+        return "{ tiktok: { isAiGenerated: true } }"
+    return None
 
 
 def main():
@@ -32,32 +50,44 @@ def main():
     if not sira:
         print("Kuyrukta paylaşılacak video yok.")
         return
-    yerel = os.path.join(os.path.dirname(KUYRUK), "..", sira["dosya"])
-    if not os.path.exists(yerel):
+    if not os.path.exists(os.path.join(os.path.dirname(KUYRUK), "..", sira["dosya"])):
         sys.exit(f"Video depoda yok: {sira['dosya']}")
-    uid, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_TOKEN")
-    veri = {"media_type": "REELS", "video_url": REPO_RAW + sira["dosya"], "caption": sira["aciklama"],
-            "share_to_feed": "true", "is_ai_generated": "true", "access_token": tok or "<IG_TOKEN>"}
+    url = REPO_RAW + sira["dosya"]
     if kuru:
-        print(json.dumps({k: v for k, v in veri.items() if k != "access_token"}, ensure_ascii=False, indent=1))
+        print("video:", url)
+        for sv in ("instagram", "tiktok"):
+            print(sv, meta(sv))
+        print(sira["aciklama"])
         return
-    if not uid or not tok:
-        sys.exit("IG_USER_ID / IG_TOKEN secret'ları eksik.")
-    kap = istek(f"{uid}/media", veri)["id"]
-    for _ in range(60):  # video işlenene kadar en çok 15 dk bekle
-        d = istek(f"{kap}?fields=status_code,status&access_token={tok}")
-        if d.get("status_code") == "FINISHED":
-            break
-        if d.get("status_code") in ("ERROR", "EXPIRED"):
-            sys.exit(f"Video işlenemedi: {d}")
-        time.sleep(15)
-    else:
-        sys.exit("Video 15 dakikada işlenmedi.")
-    yayin = istek(f"{uid}/media_publish", {"creation_id": kap, "access_token": tok})
-    sira.update(paylasildi=True, media_id=yayin["id"],
-                tarih=datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d %H:%M"))
+    if not KEY:
+        sys.exit("BUFFER_API_KEY secret'ı eksik.")
+
+    org = gql("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+    kanallar = [k for k in gql(f"query {{ channels(input: {{ organizationId: {s(org)} }}) {{ id service }} }}")["channels"] if meta(k["service"])]
+    if not kanallar:
+        sys.exit("Buffer'da Instagram/TikTok kanalı yok.")
+
+    asset = post(UPLOAD, {"url": url, "metadata": {"name": os.path.basename(sira["dosya"]), "organizationId": org}}, {"Prefer": "wait=60"})
+    aid, bekle = asset["id"], 5
+    while asset.get("status") != "ready":
+        if asset.get("status") == "failed":
+            sys.exit(f"Video Buffer'a yüklenemedi: {asset}")
+        time.sleep(bekle)
+        bekle = min(bekle * 2, 60)
+        asset = gql(f"query {{ assets(input: {{ organizationId: {s(org)}, ids: [{s(aid)}] }}) {{ edges {{ node {{ id status type }} }} }} }}")["assets"]["edges"][0]["node"]
+
+    sonuc = {}
+    for k in kanallar:
+        m = f"""mutation {{ createPost(input: {{ text: {s(sira['aciklama'])}, channelId: {s(k['id'])}, schedulingType: automatic, mode: shareNow,
+            assets: [{{ video: {{ id: {s(aid)} }} }}], metadata: {meta(k['service'])} }}) {{
+            ... on PostActionSuccess {{ post {{ id }} }} ... on MutationError {{ message }} }} }}"""
+        r = gql(m)["createPost"]
+        sonuc[k["service"]] = r.get("post", {}).get("id") or f"HATA: {r.get('message')}"
+    print(sonuc)
+    if not any(not str(v).startswith("HATA") for v in sonuc.values()):
+        sys.exit("Hiçbir platformda paylaşılamadı.")
+    sira.update(paylasildi=True, buffer=sonuc, tarih=datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d %H:%M"))
     json.dump(kuyruk, open(KUYRUK, "w"), ensure_ascii=False, indent=1)
-    print("Paylaşıldı:", sira["dosya"], yayin)
 
 
 if __name__ == "__main__":

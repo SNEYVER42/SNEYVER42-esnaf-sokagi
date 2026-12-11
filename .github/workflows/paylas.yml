@@ -17,18 +17,11 @@ jobs:
       - name: Rastgele saat (20:00-21:30 başlangıç)
         if: github.event_name == 'schedule' || github.event.inputs.bekleme == 'evet'
         run: sleep $(( RANDOM % 5400 ))
-      - name: Sıradaki videoyu paylaş (AI etiketi açık)
+      - name: Sıradaki videoyu Buffer ile Instagram + TikTok'a paylaş (AI etiketi açık)
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: git pull -q && python3 scripts/paylas.py
       - name: Kuyruğu kaydet
         run: |
           git config user.name "esnaf-paylas" && git config user.email "actions@github.com"
           git add paylasim/kuyruk.json && git commit -m "paylaşıldı" && git push || echo "değişiklik yok"
-      - name: Token süresini uzat
-        if: always()
-        env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: |
-          [ -n "$IG_TOKEN" ] && curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN" | python3 -c "import json,sys; d=json.load(sys.stdin); print('token süresi (gün):', int(d.get('expires_in',0))//86400 if 'expires_in' in d else d)" || true
