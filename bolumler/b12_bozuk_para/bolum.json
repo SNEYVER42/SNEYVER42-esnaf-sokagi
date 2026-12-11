@@ -1,0 +1,1220 @@
+{
+ "ad": "b12_bozuk_para",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_kalabalik.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "BOZUK PARA",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 12"
+ },
+ "beats": [
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.78,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.45,
+     0.45
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/01_zeynep.mp3",
+   "metin": "Hayri Usta, bir sakız. İki yüzü bozar mısın?",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.08,
+     0.32
+    ],
+    [
+     "Usta,",
+     0.4,
+     0.88
+    ],
+    [
+     "bir",
+     1.04,
+     1.12
+    ],
+    [
+     "sakız.",
+     1.16,
+     1.76
+    ],
+    [
+     "İki",
+     1.92,
+     2.08
+    ],
+    [
+     "yüzü",
+     2.16,
+     2.32
+    ],
+    [
+     "bozar",
+     2.4,
+     2.72
+    ],
+    [
+     "mısın?",
+     2.8,
+     3.36
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.78,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/02_hayri.mp3",
+   "metin": "Kasa var kızım, içi yok.",
+   "kelimeler": [
+    [
+     "Kasa",
+     0.08,
+     0.4
+    ],
+    [
+     "var",
+     0.52,
+     0.64
+    ],
+    [
+     "kızım,",
+     0.68,
+     1.44
+    ],
+    [
+     "içi",
+     1.52,
+     1.76
+    ],
+    [
+     "yok.",
+     1.867,
+     2.32
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/kasa.mp3",
+     "t": 0.0,
+     "ses": 0.45
+    }
+   ]
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "ocak",
+     "x": 0.75,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.6,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "x": [
+     0.4,
+     0.42
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/03_zeynep.mp3",
+   "metin": "Yusuf! İki yüzü bozar mısın?",
+   "kelimeler": [
+    [
+     "Yusuf!",
+     0.069,
+     0.56
+    ],
+    [
+     "İki",
+     0.72,
+     0.88
+    ],
+    [
+     "yüzü",
+     0.92,
+     1.12
+    ],
+    [
+     "bozar",
+     1.2,
+     1.44
+    ],
+    [
+     "mısın?",
+     1.48,
+     2.0
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "ocak",
+     "x": 0.75,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.6,
+     "gorunus": "on",
+     "ifade": "uzgun"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.6,
+     0.6
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/04_yusuf.mp3",
+   "metin": "Abla bende sadece elli kuruş var, o da masanın ayağının altında.",
+   "kelimeler": [
+    [
+     "Abla",
+     0.16,
+     0.48
+    ],
+    [
+     "bende",
+     0.72,
+     1.04
+    ],
+    [
+     "sadece",
+     1.12,
+     1.6
+    ],
+    [
+     "elli",
+     1.72,
+     1.84
+    ],
+    [
+     "kuruş",
+     1.92,
+     2.16
+    ],
+    [
+     "var,",
+     2.24,
+     2.64
+    ],
+    [
+     "o",
+     2.8,
+     2.88
+    ],
+    [
+     "da",
+     2.92,
+     2.96
+    ],
+    [
+     "masanın",
+     3.04,
+     3.44
+    ],
+    [
+     "ayağının",
+     3.52,
+     3.84
+    ],
+    [
+     "altında.",
+     3.92,
+     4.72
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "dugme",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.4,
+     0.42
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/05_zeynep.mp3",
+   "metin": "Nermin Abla, n'olur iki yüzü boz!",
+   "kelimeler": [
+    [
+     "Nermin",
+     0.16,
+     0.56
+    ],
+    [
+     "Abla,",
+     0.64,
+     1.2
+    ],
+    [
+     "n'olur",
+     1.28,
+     1.68
+    ],
+    [
+     "iki",
+     1.76,
+     1.92
+    ],
+    [
+     "yüzü",
+     2.0,
+     2.24
+    ],
+    [
+     "boz!",
+     2.36,
+     2.96
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "dugme",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "gozluk"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/06_nermin.mp3",
+   "metin": "Bozarım. Ama elli liralık bir şey alacaksın.",
+   "kelimeler": [
+    [
+     "Bozarım.",
+     0.16,
+     1.0
+    ],
+    [
+     "Ama",
+     1.04,
+     1.36
+    ],
+    [
+     "elli",
+     1.44,
+     1.6
+    ],
+    [
+     "liralık",
+     1.64,
+     2.0
+    ],
+    [
+     "bir",
+     2.08,
+     2.16
+    ],
+    [
+     "şey",
+     2.213,
+     2.32
+    ],
+    [
+     "alacaksın.",
+     2.4,
+     3.2
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "dugme",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/07_zeynep.mp3",
+   "metin": "Ben beş liralık sakız alacağım!",
+   "kelimeler": [
+    [
+     "Ben",
+     0.08,
+     0.32
+    ],
+    [
+     "beş",
+     0.4,
+     0.56
+    ],
+    [
+     "liralık",
+     0.64,
+     0.96
+    ],
+    [
+     "sakız",
+     1.04,
+     1.36
+    ],
+    [
+     "alacağım!",
+     1.44,
+     2.0
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "dugme",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/08_nermin.mp3",
+   "metin": "Yanına düğme al. On iki kardeş, ayıramam.",
+   "kelimeler": [
+    [
+     "Yanına",
+     0.144,
+     0.4
+    ],
+    [
+     "düğme",
+     0.48,
+     0.8
+    ],
+    [
+     "al.",
+     0.88,
+     1.28
+    ],
+    [
+     "On",
+     1.44,
+     1.52
+    ],
+    [
+     "iki",
+     1.6,
+     1.76
+    ],
+    [
+     "kardeş,",
+     1.84,
+     2.52
+    ],
+    [
+     "ayıramam.",
+     2.64,
+     3.44
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/dugme.mp3",
+     "t": 0.5,
+     "ses": 0.45
+    }
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "dugme",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/09_zeynep.mp3",
+   "metin": "Tamam, aldım! Ver şu bozukları.",
+   "kelimeler": [
+    [
+     "Tamam,",
+     0.08,
+     0.68
+    ],
+    [
+     "aldım!",
+     0.8,
+     1.48
+    ],
+    [
+     "Ver",
+     1.68,
+     1.84
+    ],
+    [
+     "şu",
+     1.92,
+     2.0
+    ],
+    [
+     "bozukları.",
+     2.08,
+     2.88
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "dugme",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/10_nermin.mp3",
+   "metin": "Bozuğum yok kızım. Ama düğmeler çok yakıştı.",
+   "kelimeler": [
+    [
+     "Bozuğum",
+     0.16,
+     0.56
+    ],
+    [
+     "yok",
+     0.6,
+     0.72
+    ],
+    [
+     "kızım.",
+     0.8,
+     1.28
+    ],
+    [
+     "Ama",
+     1.44,
+     1.68
+    ],
+    [
+     "düğmeler",
+     1.72,
+     2.16
+    ],
+    [
+     "çok",
+     2.24,
+     2.4
+    ],
+    [
+     "yakıştı.",
+     2.48,
+     3.36
+    ]
+   ],
+   "bosluk": 0.35,
+   "efekt": [
+    {
+     "dosya": "ses/dugme.mp3",
+     "t": 0.2,
+     "ses": 0.4
+    }
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.78,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "x": [
+     0.45,
+     0.45
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/11_zeynep.mp3",
+   "metin": "Hayri Usta, iki yüz hâlâ bütün, elimde on iki düğme var.",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.56
+    ],
+    [
+     "Usta,",
+     0.64,
+     1.24
+    ],
+    [
+     "iki",
+     1.44,
+     1.68
+    ],
+    [
+     "yüz",
+     1.76,
+     1.92
+    ],
+    [
+     "hâlâ",
+     2.0,
+     2.48
+    ],
+    [
+     "bütün,",
+     2.52,
+     3.16
+    ],
+    [
+     "elimde",
+     3.44,
+     3.84
+    ],
+    [
+     "on",
+     3.88,
+     3.92
+    ],
+    [
+     "iki",
+     4.0,
+     4.16
+    ],
+    [
+     "düğme",
+     4.24,
+     4.56
+    ],
+    [
+     "var.",
+     4.72,
+     5.12
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.78,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/12_hayri.mp3",
+   "metin": "Sakızı al kızım. Deftere yazarım.",
+   "kelimeler": [
+    [
+     "Sakızı",
+     0.24,
+     0.6
+    ],
+    [
+     "al",
+     0.64,
+     0.8
+    ],
+    [
+     "kızım.",
+     0.84,
+     1.2
+    ],
+    [
+     "Deftere",
+     1.6,
+     1.92
+    ],
+    [
+     "yazarım.",
+     2.0,
+     2.64
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.78,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/13_zeynep.mp3",
+   "metin": "Ben deftere yazdırmam! Modern esnafım ben!",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "deftere",
+     0.4,
+     0.8
+    ],
+    [
+     "yazdırmam!",
+     0.84,
+     1.64
+    ],
+    [
+     "Modern",
+     1.84,
+     2.16
+    ],
+    [
+     "esnafım",
+     2.24,
+     2.64
+    ],
+    [
+     "ben!",
+     2.72,
+     3.2
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.78,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.15,
+     1.45
+    ],
+    "x": [
+     0.62,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/14_hayri.mp3",
+   "metin": "Herkes öyle başladı kızım. Şu an o defterde üç tane modern kahveci var.",
+   "kelimeler": [
+    [
+     "Herkes",
+     0.16,
+     0.56
+    ],
+    [
+     "öyle",
+     0.64,
+     0.8
+    ],
+    [
+     "başladı",
+     0.88,
+     1.2
+    ],
+    [
+     "kızım.",
+     1.28,
+     2.08
+    ],
+    [
+     "Şu",
+     2.16,
+     2.24
+    ],
+    [
+     "an",
+     2.32,
+     2.4
+    ],
+    [
+     "o",
+     2.44,
+     2.48
+    ],
+    [
+     "defterde",
+     2.6,
+     3.12
+    ],
+    [
+     "üç",
+     3.2,
+     3.36
+    ],
+    [
+     "tane",
+     3.44,
+     3.68
+    ],
+    [
+     "modern",
+     3.88,
+     4.08
+    ],
+    [
+     "kahveci",
+     4.2,
+     4.56
+    ],
+    [
+     "var.",
+     4.68,
+     5.04
+    ]
+   ],
+   "bosluk": 0.6
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.6,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.25,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.8,
+     "poz": "telefon"
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Pasta kayboldu!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

@@ -173,7 +173,7 @@ def main():
         fi = min(int(tl * fps), len(b["_rms"]) - 1)
         zemin = ZEMIN.get(b["set"], 0.90) * H
         for kar in b.get("karakterler", []):
-            konusuyor = kar["id"] == b.get("konusan")
+            konusuyor = kar["id"].split("_")[0] == b.get("konusan")
             agiz = b["_agiz"][min(fi, len(b["_agiz"]) - 1)] if konusuyor else "kapali"
             if kar["id"] == "pasa":
                 agiz = "kapali"

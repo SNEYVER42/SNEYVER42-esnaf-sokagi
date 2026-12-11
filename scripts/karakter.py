@@ -223,6 +223,11 @@ def _sac_arka(k, t, cx, cy, r, yan):
         k.parca("#4a2e20", lambda d, s: d.rounded_rectangle([x0 * s, (cy - 0.1 * r) * s, x1 * s, (cy + 1.2 * r) * s], int(0.4 * r * s), fill=255))
 
 
+# Varyantlar: kostüm/saç değişen aynı karakter (konuşma eşleşmesi id'nin "_" öncesine bakar)
+def _varyant(ana, **ek):
+    d = dict(KARAKTERLER[ana]); d.update(ek); return d
+
+
 def _biyik(k, renk, mx, cy, r, yan, kalin):
     for sx in ((1,) if yan else (-1, 1)):
         g = 0.62 if yan else 1.0
@@ -257,6 +262,11 @@ def _sac_on(k, t, cx, cy, r, yan, ten):
             pts = [(-0.98, -0.1), (-1.0, -0.55), (-0.8, -0.92), (-0.38, -1.15), (0.1, -1.18), (0.55, -1.02), (0.82, -0.78), (-0.4, -0.7), (-0.6, 0.15)]
         for px, py in pts:
             k.parca("#5a3a24", lambda d, s, px=px, py=py: d.ellipse([(cx + px * r - 0.3 * r) * s, (cy + py * r - 0.3 * r) * s, (cx + px * r + 0.3 * r) * s, (cy + py * r + 0.3 * r) * s], fill=255), golge=False)
+    elif t == "kel":  # sıfır traş: parlak kafa
+        k.parca("#f6d2b4", lambda d, s: d.ellipse([(cx - 0.35 * r) * s, (cy - 0.98 * r) * s, (cx + 0.15 * r) * s, (cy - 0.72 * r) * s], fill=255), golge=False)
+    elif t == "bere":  # kel kafa + Zeynep'in yedek beresi
+        k.parca("#2f5d62", lambda d, s: d.ellipse([(cx - 1.08 * r) * s, (cy - 1.42 * r) * s, (cx + 0.98 * r) * s, (cy - 0.55 * r) * s], fill=255))
+        k.parca("#2f5d62", lambda d, s: d.ellipse([(cx - 0.1 * r) * s, (cy - 1.6 * r) * s, (cx + 0.1 * r) * s, (cy - 1.38 * r) * s], fill=255), golge=False)
     elif t == "nermin":  # alın bandı + çene altı sargısı
         if yan:
             def ort(d, s):  # başı saran örtü, yüz açıklığı oyulmuş
@@ -292,6 +302,11 @@ def _govde_pts(cx, gw, omuz_y, kalca, gob, yan):
     return sol + [(cx - gw / 2 + 18, omuz_y - 6), (cx + gw / 2 - 18, omuz_y - 6)] + sag
 
 
+KARAKTERLER["yusuf_kel"] = _varyant("yusuf", sac_cizim="kel")
+KARAKTERLER["yusuf_bere"] = _varyant("yusuf", sac_cizim="bere")
+KARAKTERLER["hayri_yelek"] = _varyant("hayri", katman="#b5562f")
+
+
 @lru_cache(maxsize=512)
 def ciz(ad, gorunus="on", ifade="normal", agiz="kapali", goz="acik", poz="normal"):
     if ad == "pasa":
@@ -311,9 +326,10 @@ def ciz(ad, gorunus="on", ifade="normal", agiz="kapali", goz="acik", poz="normal
     hcx, hcy = cx + (14 if yan else 0), omuz_y - 95
     gob = c["gobek"]
     t, kat = c["sac"], c["katman"]
+    sac = c.get("sac_cizim", t)
     k.parca("#000000", lambda d, s: d.ellipse([(cx - 120) * s, (ayak - 12) * s, (cx + 120) * s, (ayak + 14) * s], fill=255), golge=False, kenar=False)
     k.img.putalpha(k.img.getchannel("A").point(lambda v: v * 0.25))
-    _sac_arka(k, t, hcx, hcy, r, yan)
+    _sac_arka(k, sac, hcx, hcy, r, yan)
     # bacaklar / etek + ayakkabı
     bacaklar = (-0.05,) if yan else (-0.26, 0.26)
     if c.get("etek"):
@@ -383,7 +399,7 @@ def ciz(ad, gorunus="on", ifade="normal", agiz="kapali", goz="acik", poz="normal
         k.parca(_ton(c["ten"], 0.95), lambda d, s, x=x: d.ellipse([(x - 14) * s, (hcy - 16) * s, (x + 14) * s, (hcy + 22) * s], fill=255), golge=yan)
         k.cizgi(_ton(c["ten"], 0.78), lambda d, s, c_, x=x: d.arc([(x - 7) * s, (hcy - 8) * s, (x + 7) * s, (hcy + 14) * s], 100, 260 if x < hcx or yan else 280, fill=c_, width=2 * s))
     _yuz(k, hcx, hcy, r, c["ten"], ifade, agiz, goz, yan, kac="#ece6dc" if t == "hayri" else None)
-    _sac_on(k, t, hcx, hcy, r, yan, c["ten"])
+    _sac_on(k, sac, hcx, hcy, r, yan, c["ten"])
     if t == "nermin" and poz == "gozluk":
         xs = [hcx + 0.5 * r] if yan else [hcx - 0.36 * r, hcx + 0.36 * r]
         for x in xs:
@@ -417,7 +433,7 @@ def ciz(ad, gorunus="on", ifade="normal", agiz="kapali", goz="acik", poz="normal
     return k.sonuc()
 
 
-NESNELER = ["menu", "defter", "makara", "cay", "su", "cam", "dugme", "ocak"]
+NESNELER = ["menu", "defter", "makara", "cay", "su", "cam", "dugme", "ocak", "kargo", "pasta_kutusu", "hediye", "zarf", "agac", "koltuk"]
 F_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 
@@ -480,6 +496,41 @@ def nesne(ad):
         k.parca("#b8461f", lambda d, s: d.rounded_rectangle([185 * s, 600 * s, 315 * s, 715 * s], 30 * s, fill=255))      # çaydanlık
         k.parca("#d9a05b", lambda d, s: d.rounded_rectangle([210 * s, 545 * s, 290 * s, 605 * s], 18 * s, fill=255))      # demlik
         k.cizgi("#2e2a26", lambda d, s, c: d.arc([218 * s, 515 * s, 282 * s, 585 * s], 200, 340, fill=c, width=6 * s))
+    elif ad == "kargo":  # koca kargo kutusu
+        k.parca("#c49a62", lambda d, s: d.rectangle([90 * s, 560 * s, 410 * s, 880 * s], fill=255))
+        k.parca("#a87d48", lambda d, s: d.polygon(k.P([(90, 560), (410, 560), (380, 520), (120, 520)]), fill=255))
+        k.parca("#e9dcb8", lambda d, s: d.rectangle([225 * s, 520 * s, 275 * s, 880 * s], fill=255), golge=False)
+        k.parca("#f7f2e6", lambda d, s: d.rectangle([130 * s, 640 * s, 215 * s, 700 * s], fill=255), golge=False)
+        _yazi_k(k, "KARGO", 330, 760, 30, "#5a3a20")
+    elif ad == "pasta_kutusu":  # açık, boş pasta kutusu + kırıntı
+        k.parca("#f4ece0", lambda d, s: d.rectangle([150 * s, 790 * s, 350 * s, 880 * s], fill=255))
+        k.parca("#f4ece0", lambda d, s: d.polygon(k.P([(150, 790), (350, 790), (380, 700), (180, 700)]), fill=255))
+        k.parca("#e07a8a", lambda d, s: d.rectangle([150 * s, 820 * s, 350 * s, 836 * s], fill=255), golge=False)
+        for x, y in ((380, 872), (400, 866), (130, 874)):
+            k.parca("#fff8ee", lambda d, s, x=x, y=y: d.ellipse([(x - 7) * s, (y - 7) * s, (x + 7) * s, (y + 7) * s], fill=255), golge=False)
+    elif ad == "hediye":  # üç paket
+        for x0, w, h, r1, r2 in ((80, 130, 150, "#c8553d", "#e9c46a"), (220, 110, 210, "#2f5d62", "#f1e6cc"), (340, 100, 120, "#6a8f4e", "#e07a8a")):
+            k.parca(r1, lambda d, s, x0=x0, w=w, h=h: d.rectangle([x0 * s, (880 - h) * s, (x0 + w) * s, 880 * s], fill=255))
+            k.parca(r2, lambda d, s, x0=x0, w=w, h=h: d.rectangle([(x0 + w / 2 - 9) * s, (880 - h) * s, (x0 + w / 2 + 9) * s, 880 * s], fill=255), golge=False)
+            k.parca(r2, lambda d, s, x0=x0, w=w, h=h: d.ellipse([(x0 + w / 2 - 26) * s, (880 - h - 24) * s, (x0 + w / 2 + 26) * s, (880 - h + 4) * s], fill=255), golge=False)
+    elif ad == "zarf":  # açık zarf + döküm kâğıdı
+        k.parca("#fbf6ea", lambda d, s: d.rectangle([170 * s, 620 * s, 330 * s, 800 * s], fill=255))
+        for i in range(6):
+            k.cizgi("#8a7a66", lambda d, s, c, i=i: d.line([(185 * s, (645 + i * 22) * s), ((315 - (i % 2) * 40) * s, (645 + i * 22) * s)], fill=c, width=3 * s))
+        k.parca("#d9b98a", lambda d, s: d.rectangle([140 * s, 740 * s, 360 * s, 880 * s], fill=255))
+        k.parca("#c9a87a", lambda d, s: d.polygon(k.P([(140, 740), (250, 820), (360, 740)]), fill=255), golge=False)
+    elif ad == "agac":  # yılbaşı çam ağacı (kâğıt)
+        k.parca("#6a4a30", lambda d, s: d.rectangle([232 * s, 800 * s, 268 * s, 880 * s], fill=255))
+        for i, (y0, y1, w) in enumerate(((560, 690, 90), (640, 760, 130), (720, 820, 170))):
+            k.parca("#3f7a4c", lambda d, s, y0=y0, y1=y1, w=w: d.polygon(k.P([(250, y0), (250 + w, y1), (250 - w, y1)]), fill=255))
+        for x, y, c2 in ((220, 680, "#e9c46a"), (290, 720, "#c8553d"), (200, 780, "#8fc0c8"), (300, 795, "#e9c46a"), (250, 640, "#c8553d")):
+            k.parca(c2, lambda d, s, x=x, y=y: d.ellipse([(x - 12) * s, (y - 12) * s, (x + 12) * s, (y + 12) * s], fill=255), golge=False)
+        k.parca("#e9c46a", lambda d, s: d.polygon(k.P([(250, 520), (262, 552), (296, 552), (268, 572), (278, 604), (250, 584), (222, 604), (232, 572), (204, 552), (238, 552)]), fill=255))
+    elif ad == "koltuk":  # berber koltuğu, yandan
+        k.parca("#8e2b33", lambda d, s: d.rounded_rectangle([140 * s, 600 * s, 190 * s, 790 * s], 18 * s, fill=255))
+        k.parca("#8e2b33", lambda d, s: d.rounded_rectangle([140 * s, 740 * s, 370 * s, 800 * s], 18 * s, fill=255))
+        k.parca("#c9c3b8", lambda d, s: d.rectangle([240 * s, 800 * s, 270 * s, 860 * s], fill=255))
+        k.parca("#9a948a", lambda d, s: d.ellipse([170 * s, 850 * s, 340 * s, 884 * s], fill=255))
     elif ad == "cam":  # dükkân camı: çerçeve + yarı saydam cam (arkası görünür)
         def cerceve(d, s):
             d.rectangle([40 * s, 160 * s, 460 * s, 880 * s], fill=255)
@@ -527,6 +578,9 @@ def kedi(goz="acik", ifade="normal"):
     for sy in (684, 694):
         k.cizgi("#f8f2e8", lambda d, s, c, sy=sy: [d.line([(200 * s, sy * s), (140 * s, (sy - 6) * s)], fill=c, width=2 * s), d.line([(244 * s, sy * s), (304 * s, (sy - 6) * s)], fill=c, width=2 * s)])
     k.parca(tur, lambda d, s: d.rounded_rectangle([190 * s, 820 * s, 240 * s, 880 * s], 20 * s, fill=255))  # ön pati
+    if ifade == "krema":  # bıyıkta pasta kreması
+        for x, y, rr in ((168, 690, 13), (186, 700, 9), (262, 688, 12), (280, 698, 8), (226, 712, 10)):
+            k.parca("#fff8ee", lambda d, s, x=x, y=y, rr=rr: d.ellipse([(x - rr) * s, (y - rr) * s, (x + rr) * s, (y + rr) * s], fill=255), golge=False)
     return k.sonuc()
 
 

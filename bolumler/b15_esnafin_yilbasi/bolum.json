@@ -1,0 +1,1729 @@
+{
+ "ad": "b15_esnafin_yilbasi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_yilbasi.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "ESNAFIN YILBAŞI",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 15"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72,
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "x": [
+     0.5,
+     0.45
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/01_zeynep.mp3",
+   "metin": "Arkadaşlar, yılbaşında gizli hediyeleşme yapalım! Bütçe elli lira.",
+   "kelimeler": [
+    [
+     "Arkadaşlar,",
+     0.206,
+     0.88
+    ],
+    [
+     "yılbaşında",
+     1.04,
+     1.6
+    ],
+    [
+     "gizli",
+     1.653,
+     1.84
+    ],
+    [
+     "hediyeleşme",
+     1.92,
+     2.48
+    ],
+    [
+     "yapalım!",
+     2.56,
+     3.12
+    ],
+    [
+     "Bütçe",
+     3.28,
+     3.6
+    ],
+    [
+     "elli",
+     3.68,
+     3.84
+    ],
+    [
+     "lira.",
+     3.92,
+     4.48
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.32,
+     0.32
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/02_nermin.mp3",
+   "metin": "Elli liraya düğme bile zor ama varım.",
+   "kelimeler": [
+    [
+     "Elli",
+     1.04,
+     1.28
+    ],
+    [
+     "liraya",
+     1.36,
+     1.68
+    ],
+    [
+     "düğme",
+     1.76,
+     2.08
+    ],
+    [
+     "bile",
+     2.12,
+     2.32
+    ],
+    [
+     "zor",
+     2.4,
+     2.72
+    ],
+    [
+     "ama",
+     3.12,
+     3.36
+    ],
+    [
+     "varım.",
+     3.48,
+     4.0
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72,
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/03_cemil.mp3",
+   "metin": "Bana fiyakalı bir şey gelsin.",
+   "kelimeler": [
+    [
+     "Bana",
+     0.24,
+     0.64
+    ],
+    [
+     "fiyakalı",
+     0.8,
+     1.28
+    ],
+    [
+     "bir",
+     1.36,
+     1.44
+    ],
+    [
+     "şey",
+     1.493,
+     1.6
+    ],
+    [
+     "gelsin.",
+     1.68,
+     2.4
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/04_yusuf.mp3",
+   "metin": "Hayri Usta, sen de var mısın?",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.4
+    ],
+    [
+     "Usta,",
+     0.48,
+     0.96
+    ],
+    [
+     "sen",
+     1.12,
+     1.28
+    ],
+    [
+     "de",
+     1.32,
+     1.36
+    ],
+    [
+     "var",
+     1.44,
+     1.6
+    ],
+    [
+     "mısın?",
+     1.653,
+     2.24
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.3,
+     1.6
+    ],
+    "x": [
+     0.8,
+     0.84
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/05_hayri.mp3",
+   "metin": "Varım. Benim hediyem herkese aynı olacak.",
+   "kelimeler": [
+    [
+     "Varım.",
+     0.24,
+     0.92
+    ],
+    [
+     "Benim",
+     1.2,
+     1.52
+    ],
+    [
+     "hediyem",
+     1.6,
+     2.0
+    ],
+    [
+     "herkese",
+     2.24,
+     2.72
+    ],
+    [
+     "aynı",
+     2.88,
+     3.12
+    ],
+    [
+     "olacak.",
+     3.2,
+     3.92
+    ]
+   ],
+   "bosluk": 0.5
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/06_cemil.mp3",
+   "metin": "Bana... on iki tane düğme gelmiş.",
+   "kelimeler": [
+    [
+     "Bana...",
+     0.16,
+     0.84
+    ],
+    [
+     "on",
+     1.04,
+     1.12
+    ],
+    [
+     "iki",
+     1.2,
+     1.36
+    ],
+    [
+     "tane",
+     1.44,
+     1.68
+    ],
+    [
+     "düğme",
+     1.76,
+     2.0
+    ],
+    [
+     "gelmiş.",
+     2.08,
+     2.88
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0,
+   "efekt": [
+    {
+     "dosya": "ses/paket.mp3",
+     "t": 0.0,
+     "ses": 0.5
+    }
+   ],
+   "kart": {
+    "metin": "YILBAŞI GECESİ",
+    "t": 0.0,
+    "bitis": 1.6,
+    "y": 0.16,
+    "boy": 0.03
+   }
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.32,
+     0.32
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/07_nermin.mp3",
+   "metin": "Bana da iki çay bardağı!",
+   "kelimeler": [
+    [
+     "Bana",
+     0.16,
+     0.4
+    ],
+    [
+     "da",
+     0.48,
+     0.56
+    ],
+    [
+     "iki",
+     0.64,
+     0.72
+    ],
+    [
+     "çay",
+     0.8,
+     0.96
+    ],
+    [
+     "bardağı!",
+     1.04,
+     1.84
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0,
+   "efekt": [
+    {
+     "dosya": "ses/paket.mp3",
+     "t": 0.0,
+     "ses": 0.4
+    }
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72,
+     "poz": "el"
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.6,
+     0.6
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/08_yusuf.mp3",
+   "metin": "Bana ayna! Abi bu senin dükkândaki ayna değil mi?",
+   "kelimeler": [
+    [
+     "Bana",
+     0.16,
+     0.4
+    ],
+    [
+     "ayna!",
+     0.48,
+     1.2
+    ],
+    [
+     "Abi",
+     1.44,
+     1.84
+    ],
+    [
+     "bu",
+     2.08,
+     2.16
+    ],
+    [
+     "senin",
+     2.24,
+     2.4
+    ],
+    [
+     "dükkândaki",
+     2.48,
+     3.04
+    ],
+    [
+     "ayna",
+     3.12,
+     3.28
+    ],
+    [
+     "değil",
+     3.36,
+     3.52
+    ],
+    [
+     "mi?",
+     3.6,
+     4.08
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0,
+   "efekt": [
+    {
+     "dosya": "ses/paket.mp3",
+     "t": 0.0,
+     "ses": 0.4
+    }
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "olcek": 0.72,
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/09_cemil.mp3",
+   "metin": "Çizme onu, geri ver.",
+   "kelimeler": [
+    [
+     "Çizme",
+     0.16,
+     0.48
+    ],
+    [
+     "onu,",
+     0.56,
+     0.96
+    ],
+    [
+     "geri",
+     1.12,
+     1.32
+    ],
+    [
+     "ver.",
+     1.36,
+     1.92
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zarf",
+     "x": 0.76,
+     "olcek": 0.6
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/10_zeynep.mp3",
+   "metin": "Hayri Usta, senin hediyelerin niye zarf içinde?",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.48
+    ],
+    [
+     "Usta,",
+     0.56,
+     1.08
+    ],
+    [
+     "senin",
+     1.28,
+     1.52
+    ],
+    [
+     "hediyelerin",
+     1.6,
+     2.16
+    ],
+    [
+     "niye",
+     2.2,
+     2.4
+    ],
+    [
+     "zarf",
+     2.52,
+     2.72
+    ],
+    [
+     "içinde?",
+     2.76,
+     3.36
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zarf",
+     "x": 0.76,
+     "olcek": 0.6
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.86,
+     0.86
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/11_hayri.mp3",
+   "metin": "Açın bakın.",
+   "kelimeler": [
+    [
+     "Açın",
+     0.08,
+     0.4
+    ],
+    [
+     "bakın.",
+     0.48,
+     1.12
+    ]
+   ],
+   "bosluk": 0.35,
+   "odak": 1.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.14,
+     0.14
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/12_zeynep.mp3",
+   "metin": "Bu... benim veresiye dökümüm!",
+   "kelimeler": [
+    [
+     "Bu...",
+     0.16,
+     0.8
+    ],
+    [
+     "benim",
+     0.96,
+     1.2
+    ],
+    [
+     "veresiye",
+     1.28,
+     1.68
+    ],
+    [
+     "dökümüm!",
+     1.76,
+     2.64
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0,
+   "kart": {
+    "metin": "VERESİYE DÖKÜMÜ",
+    "t": 0.3,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "olcek": 0.72,
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/13_cemil.mp3",
+   "metin": "Usta bu hediye değil, fatura!",
+   "kelimeler": [
+    [
+     "Usta",
+     0.08,
+     0.4
+    ],
+    [
+     "bu",
+     0.48,
+     0.56
+    ],
+    [
+     "hediye",
+     0.64,
+     0.96
+    ],
+    [
+     "değil,",
+     1.04,
+     1.56
+    ],
+    [
+     "fatura!",
+     1.68,
+     2.48
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.35
+    ],
+    "x": [
+     0.6,
+     0.78
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/14_hayri.mp3",
+   "metin": "Yeni yıla borçsuz girin diye tek tek çıkardım. Mutlu yıllar, ödeme yapana çay benden.",
+   "kelimeler": [
+    [
+     "Yeni",
+     0.16,
+     0.4
+    ],
+    [
+     "yıla",
+     0.44,
+     0.64
+    ],
+    [
+     "borçsuz",
+     0.72,
+     1.2
+    ],
+    [
+     "girin",
+     1.28,
+     1.52
+    ],
+    [
+     "diye",
+     1.56,
+     1.76
+    ],
+    [
+     "tek",
+     1.84,
+     2.0
+    ],
+    [
+     "tek",
+     2.08,
+     2.16
+    ],
+    [
+     "çıkardım.",
+     2.24,
+     3.12
+    ],
+    [
+     "Mutlu",
+     3.24,
+     3.44
+    ],
+    [
+     "yıllar,",
+     3.48,
+     4.16
+    ],
+    [
+     "ödeme",
+     4.24,
+     4.56
+    ],
+    [
+     "yapana",
+     4.613,
+     4.96
+    ],
+    [
+     "çay",
+     5.12,
+     5.28
+    ],
+    [
+     "benden.",
+     5.36,
+     6.08
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72,
+     "poz": "el"
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/15_yusuf.mp3",
+   "metin": "Usta, çay benim!",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.133,
+     0.52
+    ],
+    [
+     "çay",
+     0.64,
+     0.88
+    ],
+    [
+     "benim!",
+     0.96,
+     1.6
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 1.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "hediye",
+     "x": 0.6,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.55
+    ],
+    "x": [
+     0.78,
+     0.84
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/16_hayri.mp3",
+   "metin": "Biliyorum. Yeni yılın ilk borcunu sana yazıyorum.",
+   "kelimeler": [
+    [
+     "Biliyorum.",
+     0.16,
+     0.92
+    ],
+    [
+     "Yeni",
+     1.2,
+     1.44
+    ],
+    [
+     "yılın",
+     1.48,
+     1.76
+    ],
+    [
+     "ilk",
+     1.84,
+     2.0
+    ],
+    [
+     "borcunu",
+     2.08,
+     2.48
+    ],
+    [
+     "sana",
+     2.52,
+     2.72
+    ],
+    [
+     "yazıyorum.",
+     2.76,
+     3.52
+    ]
+   ],
+   "bosluk": 0.6,
+   "odak": 1.0
+  },
+  {
+   "set": "sokak_aksam",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "agac",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Mutlu yıllar! Takip et, sokak devam ediyor!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

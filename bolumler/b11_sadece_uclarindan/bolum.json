@@ -1,0 +1,1180 @@
+{
+ "ad": "b11_sadece_uclarindan",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "SADECE UÇLARINDAN",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 11"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      0.05,
+      0.42
+     ],
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "poz": "el"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "x": [
+     0.45,
+     0.48
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/01_yusuf.mp3",
+   "metin": "Abi acil! Akşam Zeynep Abla'nın açılışı var, sadece uçlarından al!",
+   "kelimeler": [
+    [
+     "Abi",
+     0.08,
+     0.32
+    ],
+    [
+     "acil!",
+     0.48,
+     1.04
+    ],
+    [
+     "Akşam",
+     1.2,
+     1.52
+    ],
+    [
+     "Zeynep",
+     1.6,
+     1.84
+    ],
+    [
+     "Abla'nın",
+     1.92,
+     2.24
+    ],
+    [
+     "açılışı",
+     2.32,
+     2.72
+    ],
+    [
+     "var,",
+     2.8,
+     3.12
+    ],
+    [
+     "sadece",
+     3.2,
+     3.6
+    ],
+    [
+     "uçlarından",
+     3.68,
+     4.24
+    ],
+    [
+     "al!",
+     4.36,
+     4.72
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/02_cemil.mp3",
+   "metin": "Otur. Sadece uçlarından benim göbek adım.",
+   "kelimeler": [
+    [
+     "Otur.",
+     0.08,
+     0.6
+    ],
+    [
+     "Sadece",
+     0.8,
+     1.28
+    ],
+    [
+     "uçlarından",
+     1.36,
+     1.92
+    ],
+    [
+     "benim",
+     2.0,
+     2.24
+    ],
+    [
+     "göbek",
+     2.28,
+     2.56
+    ],
+    [
+     "adım.",
+     2.64,
+     3.12
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.42,
+     0.42
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/03_yusuf.mp3",
+   "metin": "Çok az ama abi, neredeyse hiç.",
+   "kelimeler": [
+    [
+     "Çok",
+     0.24,
+     0.48
+    ],
+    [
+     "az",
+     0.56,
+     0.64
+    ],
+    [
+     "ama",
+     0.76,
+     0.88
+    ],
+    [
+     "abi,",
+     1.08,
+     1.52
+    ],
+    [
+     "neredeyse",
+     1.76,
+     2.32
+    ],
+    [
+     "hiç.",
+     2.44,
+     2.96
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "goz": "kapali"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/04_cemil.mp3",
+   "metin": "Gözünü kapat, sanata karışma.",
+   "kelimeler": [
+    [
+     "Gözünü",
+     0.144,
+     0.4
+    ],
+    [
+     "kapat,",
+     0.48,
+     1.12
+    ],
+    [
+     "sanata",
+     1.36,
+     1.68
+    ],
+    [
+     "karışma.",
+     1.76,
+     2.56
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/makine.mp3",
+     "t": 1.6,
+     "ses": 0.35
+    }
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "goz": "kapali"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.42,
+     0.42
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/05_yusuf.mp3",
+   "metin": "Abi... kulağım niye üşüdü?",
+   "kelimeler": [
+    [
+     "Abi...",
+     0.24,
+     1.04
+    ],
+    [
+     "kulağım",
+     1.2,
+     1.6
+    ],
+    [
+     "niye",
+     1.64,
+     1.84
+    ],
+    [
+     "üşüdü?",
+     1.92,
+     2.56
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/makine.mp3",
+     "t": 0.0,
+     "ses": 0.3
+    }
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "goz": "kapali"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/06_cemil.mp3",
+   "metin": "Rüzgâr esiyor Yusuf'um, ferahlık iyidir.",
+   "kelimeler": [
+    [
+     "Rüzgâr",
+     0.16,
+     0.48
+    ],
+    [
+     "esiyor",
+     0.56,
+     0.88
+    ],
+    [
+     "Yusuf'um,",
+     0.92,
+     2.16
+    ],
+    [
+     "ferahlık",
+     2.4,
+     2.88
+    ],
+    [
+     "iyidir.",
+     2.96,
+     3.68
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/07_yusuf.mp3",
+   "metin": "Abi o yere düşen benim kâkülüm değil mi?!",
+   "kelimeler": [
+    [
+     "Abi",
+     0.08,
+     0.56
+    ],
+    [
+     "o",
+     0.88,
+     0.96
+    ],
+    [
+     "yere",
+     1.04,
+     1.2
+    ],
+    [
+     "düşen",
+     1.28,
+     1.52
+    ],
+    [
+     "benim",
+     1.6,
+     1.84
+    ],
+    [
+     "kâkülüm",
+     1.88,
+     2.32
+    ],
+    [
+     "değil",
+     2.4,
+     2.56
+    ],
+    [
+     "mi?!",
+     2.64,
+     3.2
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/makine.mp3",
+     "t": 0.0,
+     "ses": 0.3
+    }
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/08_cemil.mp3",
+   "metin": "Ağırlık yapıyordu, hafifleştin.",
+   "kelimeler": [
+    [
+     "Ağırlık",
+     0.08,
+     0.48
+    ],
+    [
+     "yapıyordu,",
+     0.533,
+     1.2
+    ],
+    [
+     "hafifleştin.",
+     1.36,
+     2.4
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.42,
+     0.42
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/09_yusuf.mp3",
+   "metin": "Abi ayna nerede, niye ters çevirdin?",
+   "kelimeler": [
+    [
+     "Abi",
+     0.16,
+     0.48
+    ],
+    [
+     "ayna",
+     0.8,
+     1.12
+    ],
+    [
+     "nerede,",
+     1.24,
+     1.8
+    ],
+    [
+     "niye",
+     2.0,
+     2.16
+    ],
+    [
+     "ters",
+     2.24,
+     2.48
+    ],
+    [
+     "çevirdin?",
+     2.52,
+     3.2
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/10_cemil.mp3",
+   "metin": "Sürpriz. Hazır mısın?",
+   "kelimeler": [
+    [
+     "Sürpriz.",
+     0.16,
+     1.08
+    ],
+    [
+     "Hazır",
+     1.2,
+     1.44
+    ],
+    [
+     "mısın?",
+     1.52,
+     2.0
+    ]
+   ],
+   "bosluk": 0.4
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf_kel",
+     "x": 0.42,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.8,
+     1.45
+    ],
+    "x": [
+     0.42,
+     0.45
+    ],
+    "y": [
+     0.5,
+     0.55
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/11_yusuf.mp3",
+   "metin": "Abi kafamdan ışık yansıyor!",
+   "kelimeler": [
+    [
+     "Abi",
+     0.08,
+     0.48
+    ],
+    [
+     "kafamdan",
+     0.56,
+     1.04
+    ],
+    [
+     "ışık",
+     1.12,
+     1.44
+    ],
+    [
+     "yansıyor!",
+     1.48,
+     2.4
+    ]
+   ],
+   "bosluk": 0.3
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.42,
+     "olcek": 1.0
+    },
+    {
+     "id": "yusuf_kel",
+     "x": 0.42,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.62,
+     0.62
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/12_cemil.mp3",
+   "metin": "Uçlarından aldım Yusuf. Ortası zaten zayıftı, komple uç saydım.",
+   "kelimeler": [
+    [
+     "Uçlarından",
+     0.08,
+     0.64
+    ],
+    [
+     "aldım",
+     0.72,
+     0.96
+    ],
+    [
+     "Yusuf.",
+     1.0,
+     1.52
+    ],
+    [
+     "Ortası",
+     1.68,
+     2.08
+    ],
+    [
+     "zaten",
+     2.16,
+     2.48
+    ],
+    [
+     "zayıftı,",
+     2.56,
+     3.2
+    ],
+    [
+     "komple",
+     3.28,
+     3.68
+    ],
+    [
+     "uç",
+     3.76,
+     3.92
+    ],
+    [
+     "saydım.",
+     4.04,
+     4.56
+    ]
+   ],
+   "bosluk": 0.5
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf_kel",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/13_zeynep.mp3",
+   "metin": "Hoş geldin Hayri Usta... Ay pardon, Yusuf sen misin?!",
+   "kelimeler": [
+    [
+     "Hoş",
+     0.08,
+     0.24
+    ],
+    [
+     "geldin",
+     0.32,
+     0.64
+    ],
+    [
+     "Hayri",
+     0.72,
+     0.88
+    ],
+    [
+     "Usta...",
+     0.96,
+     1.56
+    ],
+    [
+     "Ay",
+     1.76,
+     1.92
+    ],
+    [
+     "pardon,",
+     2.08,
+     2.68
+    ],
+    [
+     "Yusuf",
+     2.88,
+     3.2
+    ],
+    [
+     "sen",
+     3.28,
+     3.44
+    ],
+    [
+     "misin?!",
+     3.56,
+     4.16
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf_kel",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "el"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/14_yusuf.mp3",
+   "metin": "Abla kahve boş ver, şapkan varsa versene, beynim dondu.",
+   "kelimeler": [
+    [
+     "Abla",
+     0.32,
+     1.04
+    ],
+    [
+     "kahve",
+     1.44,
+     1.76
+    ],
+    [
+     "boş",
+     1.84,
+     2.0
+    ],
+    [
+     "ver,",
+     2.12,
+     2.44
+    ],
+    [
+     "şapkan",
+     2.64,
+     2.96
+    ],
+    [
+     "varsa",
+     3.04,
+     3.28
+    ],
+    [
+     "versene,",
+     3.36,
+     4.04
+    ],
+    [
+     "beynim",
+     4.24,
+     4.56
+    ],
+    [
+     "dondu.",
+     4.68,
+     5.28
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf_bere",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/15_zeynep.mp3",
+   "metin": "Al canım. İlk günden üşütme.",
+   "kelimeler": [
+    [
+     "Al",
+     0.16,
+     0.32
+    ],
+    [
+     "canım.",
+     0.44,
+     0.88
+    ],
+    [
+     "İlk",
+     1.04,
+     1.2
+    ],
+    [
+     "günden",
+     1.24,
+     1.52
+    ],
+    [
+     "üşütme.",
+     1.6,
+     2.4
+    ]
+   ],
+   "bosluk": 0.6
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.4,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Kargo bende!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

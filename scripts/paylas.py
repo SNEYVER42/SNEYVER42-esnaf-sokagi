@@ -75,8 +75,13 @@ def baglan():
     return org, kanallar
 
 
+LIMIT = 10  # Buffer ücretsiz plan: kanal başına en fazla 10 planlı gönderi
+
+
 def planla(kuyruk):
-    """Bekleyen tüm videoları Buffer'da günde bir, 20:00-22:00 arası rastgele saate planlar."""
+    """Bekleyen videoları Buffer'da günde bir, 20:00-22:00 arası rastgele saate planlar.
+    Buffer'daki planlı gönderi sayısı LIMIT'i geçmez; kalanlar sonraki çalışmaya (3 günde bir) kalır.
+    Kuyruk kaydında "tarih" (YYYY-MM-DD) varsa video o günden önce planlanmaz."""
     import random
     tr = timezone(timedelta(hours=3))
     simdi = datetime.now(tr)
@@ -84,10 +89,17 @@ def planla(kuyruk):
     planli = [datetime.strptime(v["planlandi"][:10], "%Y-%m-%d").date() for v in kuyruk if v.get("planlandi")]
     if planli:  # zaten planlı günlerin arkasına ekle, aynı güne iki video düşmesin
         gun = max(gun, max(planli) + timedelta(days=1))
+    simdi_s = simdi.strftime("%Y-%m-%d %H:%M")
+    bos = LIMIT - sum(1 for v in kuyruk if v.get("planlandi", "") > simdi_s)
+    bekleyen = [v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi")
+                and os.path.exists(os.path.join(os.path.dirname(KUYRUK), "..", v["dosya"]))]
+    print(f"Buffer'da boş yer: {bos}, bekleyen video: {len(bekleyen)}")
+    if bos <= 0 or not bekleyen:
+        return
     org, kanallar = baglan()
-    for v in kuyruk:
-        if v.get("paylasildi") or v.get("planlandi"):
-            continue
+    for v in bekleyen[:bos]:
+        if v.get("tarih"):
+            gun = max(gun, datetime.strptime(v["tarih"], "%Y-%m-%d").date())
         an = datetime(gun.year, gun.month, gun.day, 20, 0, tzinfo=tr) + timedelta(minutes=random.randint(0, 119))
         sonuc = gonder(kanallar, v["aciklama"], yukle(org, v["dosya"]), an.isoformat(timespec="seconds"))
         print(v["dosya"], an.strftime("%d.%m %H:%M"), sonuc)

@@ -1,0 +1,1064 @@
+{
+ "ad": "b14_pasta_kayboldu",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_mahalle.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "PASTA KAYBOLDU",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 14"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.6,
+     1.25
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.5,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/01_nermin.mp3",
+   "metin": "Mahalle grubuna yazdım, herkes dışarı! Paşa kayboldu!",
+   "kelimeler": [
+    [
+     "Mahalle",
+     0.08,
+     0.4
+    ],
+    [
+     "grubuna",
+     0.48,
+     0.8
+    ],
+    [
+     "yazdım,",
+     0.88,
+     1.36
+    ],
+    [
+     "herkes",
+     1.52,
+     1.92
+    ],
+    [
+     "dışarı!",
+     1.973,
+     2.44
+    ],
+    [
+     "Paşa",
+     2.56,
+     2.8
+    ],
+    [
+     "kayboldu!",
+     2.88,
+     3.92
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.75,
+   "efekt": [
+    {
+     "dosya": "ses/bildirim.mp3",
+     "t": 0.0,
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/02_cemil.mp3",
+   "metin": "Ne?! Paşa mı?!",
+   "kelimeler": [
+    [
+     "Ne?!",
+     0.24,
+     0.76
+    ],
+    [
+     "Paşa",
+     1.04,
+     1.36
+    ],
+    [
+     "mı?!",
+     1.48,
+     1.92
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.4
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "ocak",
+     "x": 0.75,
+     "olcek": 0.8
+    },
+    {
+     "id": "pasta_kutusu",
+     "x": 0.48,
+     "olcek": 0.8
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      0.1,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "x": [
+     0.45,
+     0.45
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/03_yusuf.mp3",
+   "metin": "Ocağa bakıyorum!",
+   "kelimeler": [
+    [
+     "Ocağa",
+     0.08,
+     0.4
+    ],
+    [
+     "bakıyorum!",
+     0.48,
+     1.36
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.6
+    },
+    {
+     "id": "cemil",
+     "x": 0.35,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "x": [
+     0.45,
+     0.45
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/04_cemil.mp3",
+   "metin": "Koltukların altına bakıyorum!",
+   "kelimeler": [
+    [
+     "Koltukların",
+     0.08,
+     0.64
+    ],
+    [
+     "altına",
+     0.76,
+     0.96
+    ],
+    [
+     "bakıyorum!",
+     1.04,
+     1.84
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "ocak",
+     "x": 0.75,
+     "olcek": 0.8
+    },
+    {
+     "id": "pasta_kutusu",
+     "x": 0.48,
+     "olcek": 0.8
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.4,
+     0.4
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/05_yusuf.mp3",
+   "metin": "Abla kedi yok! Ama ocağın yanında boş pasta kutusu var.",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.4
+    ],
+    [
+     "kedi",
+     0.48,
+     0.72
+    ],
+    [
+     "yok!",
+     0.8,
+     1.32
+    ],
+    [
+     "Ama",
+     1.52,
+     1.76
+    ],
+    [
+     "ocağın",
+     1.92,
+     2.24
+    ],
+    [
+     "yanında",
+     2.32,
+     2.64
+    ],
+    [
+     "boş",
+     2.72,
+     2.96
+    ],
+    [
+     "pasta",
+     3.04,
+     3.28
+    ],
+    [
+     "kutusu",
+     3.36,
+     3.68
+    ],
+    [
+     "var.",
+     3.76,
+     4.24
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "poz": "telefon"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/06_nermin.mp3",
+   "metin": "Pasta kutusu mu? Dur... Ben gruba ne yazmışım?",
+   "kelimeler": [
+    [
+     "Pasta",
+     0.151,
+     0.48
+    ],
+    [
+     "kutusu",
+     0.56,
+     0.96
+    ],
+    [
+     "mu?",
+     1.04,
+     1.52
+    ],
+    [
+     "Dur...",
+     1.84,
+     2.52
+    ],
+    [
+     "Ben",
+     2.8,
+     2.96
+    ],
+    [
+     "gruba",
+     3.04,
+     3.36
+    ],
+    [
+     "ne",
+     3.44,
+     3.52
+    ],
+    [
+     "yazmışım?",
+     3.56,
+     4.4
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.4
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "poz": "telefon"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/07_nermin.mp3",
+   "metin": "Klavye pastayı Paşa yapmış.",
+   "kelimeler": [
+    [
+     "Klavye",
+     0.24,
+     0.72
+    ],
+    [
+     "pastayı",
+     0.8,
+     1.28
+    ],
+    [
+     "Paşa",
+     1.36,
+     1.6
+    ],
+    [
+     "yapmış.",
+     1.64,
+     2.48
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.4,
+   "kart": {
+    "metin": "Mahalle Grubu: Paşa kayboldu!",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "ayna": true,
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/08_cemil.mp3",
+   "metin": "Yani kaybolan kedi değil, pasta mı?!",
+   "kelimeler": [
+    [
+     "Yani",
+     0.16,
+     0.48
+    ],
+    [
+     "kaybolan",
+     0.64,
+     1.12
+    ],
+    [
+     "kedi",
+     1.2,
+     1.44
+    ],
+    [
+     "değil,",
+     1.52,
+     2.04
+    ],
+    [
+     "pasta",
+     2.24,
+     2.64
+    ],
+    [
+     "mı?!",
+     2.72,
+     3.28
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.4
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/09_nermin.mp3",
+   "metin": "Hayri'ye doğum günü pastası almıştım!",
+   "kelimeler": [
+    [
+     "Hayri'ye",
+     0.16,
+     0.64
+    ],
+    [
+     "doğum",
+     0.72,
+     0.96
+    ],
+    [
+     "günü",
+     1.0,
+     1.2
+    ],
+    [
+     "pastası",
+     1.32,
+     1.68
+    ],
+    [
+     "almıştım!",
+     1.8,
+     2.64
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.4
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55
+    },
+    {
+     "id": "pasa",
+     "x": 0.58,
+     "olcek": 0.6,
+     "yukari": 0.035,
+     "ifade": "krema",
+     "goz": "kapali"
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      0.05,
+      0.25
+     ],
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "x": [
+     0.45,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/10_yusuf.mp3",
+   "metin": "Abla Paşa'yı buldum! Koltukta uyuyor!",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.4
+    ],
+    [
+     "Paşa'yı",
+     0.48,
+     0.8
+    ],
+    [
+     "buldum!",
+     0.88,
+     1.36
+    ],
+    [
+     "Koltukta",
+     1.52,
+     2.0
+    ],
+    [
+     "uyuyor!",
+     2.08,
+     2.8
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55
+    },
+    {
+     "id": "pasa",
+     "x": 0.58,
+     "olcek": 0.6,
+     "yukari": 0.035,
+     "ifade": "krema",
+     "goz": "kapali"
+    },
+    {
+     "id": "cemil",
+     "x": 0.85,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.6,
+     1.9
+    ],
+    "x": [
+     0.6,
+     0.6
+    ],
+    "y": [
+     0.72,
+     0.72
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/11_cemil.mp3",
+   "metin": "Bıyığında krema var...",
+   "kelimeler": [
+    [
+     "Bıyığında",
+     0.16,
+     0.64
+    ],
+    [
+     "krema",
+     0.72,
+     1.04
+    ],
+    [
+     "var...",
+     1.24,
+     1.76
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/12_nermin.mp3",
+   "metin": "Pastayı Paşa yemiş!",
+   "kelimeler": [
+    [
+     "Pastayı",
+     0.08,
+     0.64
+    ],
+    [
+     "Paşa",
+     0.72,
+     1.04
+    ],
+    [
+     "yemiş!",
+     1.12,
+     1.92
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.4
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/13_yusuf.mp3",
+   "metin": "Abla gruba bulduk yazayım mı?",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.4
+    ],
+    [
+     "gruba",
+     0.64,
+     0.96
+    ],
+    [
+     "bulduk",
+     1.04,
+     1.28
+    ],
+    [
+     "yazayım",
+     1.32,
+     1.68
+    ],
+    [
+     "mı?",
+     1.8,
+     2.08
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.4
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "poz": "el"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.4
+    ],
+    "x": [
+     0.3,
+     0.22
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/14_nermin.mp3",
+   "metin": "Yazma! Yine Paşa'yı pasta yapar, bu sefer mahalleli kediyi dilimlemeye gelir!",
+   "kelimeler": [
+    [
+     "Yazma!",
+     0.16,
+     0.84
+    ],
+    [
+     "Yine",
+     1.04,
+     1.28
+    ],
+    [
+     "Paşa'yı",
+     1.36,
+     1.68
+    ],
+    [
+     "pasta",
+     1.72,
+     2.0
+    ],
+    [
+     "yapar,",
+     2.08,
+     2.52
+    ],
+    [
+     "bu",
+     2.64,
+     2.68
+    ],
+    [
+     "sefer",
+     2.72,
+     2.96
+    ],
+    [
+     "mahalleli",
+     3.04,
+     3.52
+    ],
+    [
+     "kediyi",
+     3.6,
+     3.88
+    ],
+    [
+     "dilimlemeye",
+     3.92,
+     4.48
+    ],
+    [
+     "gelir!",
+     4.56,
+     5.2
+    ]
+   ],
+   "bosluk": 0.6,
+   "odak": 0.4
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.25,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Sadece uçlarından!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}
