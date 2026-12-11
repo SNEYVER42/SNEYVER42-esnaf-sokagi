@@ -81,6 +81,9 @@ def planla(kuyruk):
     tr = timezone(timedelta(hours=3))
     simdi = datetime.now(tr)
     gun = simdi.date() if simdi.hour < 19 else simdi.date() + timedelta(days=1)
+    planli = [datetime.strptime(v["planlandi"][:10], "%Y-%m-%d").date() for v in kuyruk if v.get("planlandi")]
+    if planli:  # zaten planlı günlerin arkasına ekle, aynı güne iki video düşmesin
+        gun = max(gun, max(planli) + timedelta(days=1))
     org, kanallar = baglan()
     for v in kuyruk:
         if v.get("paylasildi") or v.get("planlandi"):
@@ -103,6 +106,10 @@ def main():
     kuyruk = json.load(open(KUYRUK))
     if "--planla" in sys.argv:
         return planla(kuyruk)
+    bugun = datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d")
+    if any(v.get("planlandi", "")[:10] >= bugun for v in kuyruk):  # Buffer'da planlı paylaşım varken cron ekstra paylaşmaz
+        print("Buffer'da planlı paylaşım var; günlük paylaşım atlandı.")
+        return
     sira = next((v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi")), None)
     if not sira:
         print("Kuyrukta paylaşılacak video yok.")
