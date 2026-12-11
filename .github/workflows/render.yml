@@ -44,4 +44,5 @@ jobs:
       - name: Kaydet
         run: |
           git config user.name "esnaf-render" && git config user.email "actions@github.com"
-          git add final && git commit -m "render: ${{ steps.b.outputs.list }}" && git push || echo "değişiklik yok"
+          git add final && git commit -m "render: ${{ steps.b.outputs.list }}" || exit 0
+          git pull -q --rebase && git push

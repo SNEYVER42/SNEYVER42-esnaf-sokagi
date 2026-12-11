@@ -25,4 +25,5 @@ jobs:
       - name: Kuyruğu kaydet
         run: |
           git config user.name "esnaf-paylas" && git config user.email "actions@github.com"
-          git add paylasim/kuyruk.json && git commit -m "paylaşıldı" && git push || echo "değişiklik yok"
+          git add paylasim/kuyruk.json && git commit -m "paylaşıldı" || exit 0
+          git pull -q --rebase && git push
