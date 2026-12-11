@@ -3,9 +3,6 @@
     python3 render.py bolum.json            # final 1440x2560 MP4
     python3 render.py bolum.json --onizleme # 540x960 düşük çözünürlük onay kopyası
     python3 render.py bolum.json --kare     # her beat'ten tek kare (kontakt sayfası PNG)
-
-Kurallar: kamera ve karakter hareketi alt-piksel (titreme yok), ağız çeneyi geçmez,
-konuşmayan karakterin ağzı kapalı, tek kelimelik küçük altyazı, fon sesi hafif.
 """
 import json, math, os, subprocess, sys, tempfile
 import numpy as np
@@ -15,7 +12,7 @@ from karakter import ciz
 from setler import set_ciz
 
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-ZEMIN = {"sokak_gunduz": 0.905, "sokak_aksam": 0.905}  # ayak çizgisi (h oranı); iç mekân 0.90
+ZEMIN = {"sokak_gunduz": 0.905, "sokak_aksam": 0.905}
 
 
 def ease(t):
@@ -24,7 +21,6 @@ def ease(t):
 
 
 def ses_oku(yol, fps):
-    """Ses süresi + kare başına RMS (0..1)."""
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", yol, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     a = np.frombuffer(raw, np.float32)
@@ -37,7 +33,6 @@ def ses_oku(yol, fps):
 
 
 def agiz_dizisi(rms):
-    """RMS -> ağız şekli; her şekil en az 2 kare kalır (titreşim yok)."""
     out, son, tut = [], "kapali", 0
     sira = ["A", "E", "O", "A", "U", "E"]
     for i, v in enumerate(rms):
@@ -51,7 +46,7 @@ def agiz_dizisi(rms):
             yeni = "hafif"
         else:
             yeni = sira[(i // 2) % len(sira)] if v < 0.8 else "A"
-        son, tut = yeni, 2  # her ağız şekli en az 3 kare
+        son, tut = yeni, 2
         out.append(yeni)
     return out
 
@@ -78,19 +73,18 @@ def sprite(kar, agiz, goz, px):
     key = (kar["id"], kar.get("gorunus", "on"), kar.get("ifade", "normal"), agiz, goz, kar.get("poz", "normal"), kar.get("ayna", False), kar.get("egim", 0), px)
     if key not in _SPRITE:
         im = ciz(kar["id"], kar.get("gorunus", "on"), kar.get("ifade", "normal"), agiz, goz, kar.get("poz", "normal"))
-        if kar.get("egim"):  # derece; ayak ortası etrafında
+        if kar.get("egim"):
             im = im.rotate(kar["egim"], resample=Image.BICUBIC, center=(im.width / 2, 880))
         if kar.get("ayna"):
             im = im.transpose(Image.FLIP_LEFT_RIGHT)
         im = im.resize((int(im.width * px), int(im.height * px)), Image.LANCZOS)
         a = np.array(im).astype(np.float32) / 255
-        a[..., :3] *= a[..., 3:4]  # premultiplied
+        a[..., :3] *= a[..., 3:4]
         _SPRITE[key] = a
     return _SPRITE[key]
 
 
 def yapistir(canvas, spr, x, y):
-    """Alt-piksel konumla premultiplied RGBA yapıştır (titremesiz)."""
     ix, iy = int(math.floor(x)), int(math.floor(y))
     fx, fy = x - ix, y - iy
     h, w = spr.shape[:2]
@@ -106,7 +100,6 @@ def yapistir(canvas, spr, x, y):
 
 
 def etiket(kelime, W, H, oran=0.026):
-    """Kâğıt etiket üstünde tek kelime; küçük ve okunur."""
     boy = int(H * oran)
     fo = ImageFont.truetype(FONT, boy)
     tw = int(ImageDraw.Draw(Image.new("L", (1, 1))).textlength(kelime, font=fo))
@@ -129,7 +122,6 @@ def main():
     W, H = (540, 960) if mod == "onizleme" else (js.get("w", 1440), js.get("h", 2560))
     ad = js["ad"]
 
-    # 1) zaman çizelgesi
     beats, t = [], 0.0
     for b in js["beats"]:
         b = dict(b)
@@ -142,12 +134,10 @@ def main():
         b["_sure"] = b.get("sure", sure + b.get("bosluk", 0.25))
         if b.get("kelimeler"):
             b["_kel"] = [(t0, t1, k.strip(".,!?;:…\"'")) for k, t0, t1 in b["kelimeler"]]
-            # kelimeler arası boşlukta altyazı yanıp sönmesin: her kelime bir sonrakine kadar kalır
             b["_kel"] = [(t0, b["_kel"][i + 1][0] if i + 1 < len(b["_kel"]) else t1 + 0.25, k) for i, (t0, t1, k) in enumerate(b["_kel"])]
         else:
             b["_kel"] = kelime_zamanlari(b.get("metin", ""), sure, rms, fps)
         b["_agiz"] = agiz_dizisi(rms)
-        # ~0.3 sn'lik iki yönlü üstel yumuşatma (faz kaymasız)
         a, z = 1 / (0.3 * fps), np.zeros(len(rms))
         for i in range(len(rms)):
             z[i] = z[i - 1] + a * (min(rms[i], 1.0) - z[i - 1]) if i else 0
@@ -159,12 +149,11 @@ def main():
         t += b["_sure"]
     toplam = t
 
-    # 2) sabit katmanlar
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    vin = 1 - 0.28 * (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.7)) ** 2)
-    vin = np.clip(vin, 0.6, 1)[..., None].astype(np.float32)
+    vin = 1 - 0.24 * (((xx - W / 2) / (W * 0.78)) ** 2 + ((yy - H / 2) / (H * 0.72)) ** 2)
+    vin = np.clip(vin, 0.65, 1)[..., None].astype(np.float32)
     rng = np.random.default_rng(3)
-    grain = [cv2.GaussianBlur(rng.normal(0, 0.035, (H, W)).astype(np.float32), (0, 0), 0.7)[..., None] for _ in range(6)]
+    grain = [cv2.GaussianBlur(rng.normal(0, 0.012, (H, W)).astype(np.float32), (0, 0), 0.7)[..., None] for _ in range(6)]
     px_birim = 1.5 * H / 2560
 
     def kare_ciz(b, tl):
@@ -182,15 +171,14 @@ def main():
             goz = kar.get("goz") or ("kapali" if gtime < 0.12 else "acik")
             px = px_birim * kar.get("olcek", 1.0)
             spr = sprite(kar, agiz, goz, px)
-            nefes = 0 if kar["id"] == "sayfa" else math.sin((b["_bas"] + tl) * (1.2 if kar["id"] == "pasa" else 2.1) + faz) * 2.0 * px
-            vurgu = (b["_zarf"][fi] * 3 * px) if konusuyor else 0  # yumuşatılmış zarf: kare kare zıplama yok
+            nefes = 0 if kar["id"] == "sayfa" else math.sin((b["_bas"] + tl) * (1.2 if kar["id"] == "pasa" else 1.8) + faz) * 1.0 * px
+            vurgu = (b["_zarf"][fi] * 2.0 * px) if konusuyor else 0
             kx = kar.get("x", 0.5)
-            if isinstance(kx, list):  # [başlangıç, bitiş]: beat boyunca yumuşak yürüme
+            if isinstance(kx, list):
                 kx = kx[0] + (kx[1] - kx[0]) * ease(tl / max(b["_sure"], 0.01))
             x = kx * W - spr.shape[1] / 2
             y = zemin - 880 * px - nefes * 0.5 - vurgu - kar.get("yukari", 0) * H
             yapistir(c, spr, x, y)
-        # sıcak ışık halesi (fener/ocak): sahneye bağlı, kamerayla birlikte hareket eder
         if b.get("parilti"):
             if "_hale" not in b:
                 pr = b["parilti"]
@@ -198,10 +186,9 @@ def main():
                 b["_hale"] = (np.exp(-(((xx - hx) ** 2 + (yy - hy) ** 2) / (2 * hr * hr)))[..., None]
                               * np.float32(pr.get("guc", 1.0)) * np.float32([1.0, 0.62, 0.25])).astype(np.float32)
             c = c * (1 + b["_hale"] * 1.6) + b["_hale"] * 0.08
-        # kamera (yumuşak, alt-piksel)
         kam = b.get("kamera", {})
         p = ease(tl / max(b["_sure"], 0.01))
-        z0, z1 = kam.get("zoom", [1.0, 1.06])
+        z0, z1 = kam.get("zoom", [1.0, 1.03])
         cx0, cx1 = kam.get("x", [0.5, 0.5])
         cy0, cy1 = kam.get("y", [0.55, 0.55])
         z = z0 + (z1 - z0) * p
@@ -210,13 +197,11 @@ def main():
         cy = min(max(cy, H / (2 * z)), H - H / (2 * z))
         M = np.float32([[z, 0, W / 2 - z * cx], [0, z, H / 2 - z * cy]])
         c = cv2.warpAffine(c, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
-        # ışık + grain
         isik = b.get("isik", js.get("isik", 1.0))
-        if isinstance(isik, list):  # [önce, sonra, düşüş anı sn]: elektrik kesilmesi gibi ani geçiş
+        if isinstance(isik, list):
             isik = isik[1] if tl >= (isik[2] if len(isik) > 2 else 0.4) else isik[0]
         c = c * vin * np.float32(isik)
-        c += grain[b["_no"] % 6]  # grain beat boyunca sabit: kare kare kaynama (titreme) yok
-        # ekran kartları (kapak başlığı, "Yarın: …" vb.): kâğıt etiket, yumuşak beliriş
+        c += grain[b["_no"] % 6]
         kartlar = b.get("kart") or []
         if isinstance(kartlar, dict):
             kartlar = [kartlar]
@@ -230,7 +215,6 @@ def main():
                 e = etiket(kt["metin"], W, H, kt.get("boy", 0.034))
                 a = min(1.0, (tl - t0k) / 0.2, (t1k - tl) / 0.2)
                 yapistir(c, e * np.float32(a), W / 2 - e.shape[1] / 2, H * kt.get("y", 0.2))
-        # altyazı
         for t0, t1, k in b["_kel"]:
             if t0 <= tl < t1:
                 e = etiket(k, W, H)
@@ -254,7 +238,6 @@ def main():
         print(out)
         return
 
-    # 3) ses: replikler + efektler + hafif fon
     tmp = tempfile.mkdtemp()
     ses_yol = os.path.join(tmp, "mix.wav")
     giris, filt, et = [], [], []
@@ -278,14 +261,12 @@ def main():
         fc = ";".join(filt) + ";" + "".join(et) + f"amix=inputs={len(et)}:normalize=0:duration=longest,atrim=0:{toplam},alimiter=limit=0.95[m]"
         subprocess.run(["ffmpeg", "-y", "-v", "error", *giris, "-filter_complex", fc, "-map", "[m]", "-ar", "48000", ses_yol], check=True)
     else:
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo", "-t", str(toplam), ses_yol], check=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(toplam), ses_yol], check=True)
 
-    # 4) video
     out = os.path.join(kok, "cikti", f"{ad}{'_onizleme' if mod == 'onizleme' else ''}.mp4")
-    # CRF + tavan: düz kâğıt dokusu için yeterli kalite, 65 sn bile GitHub 50 MB sınırının altında kalır
-    br = ["-b:v", "4M"] if mod == "onizleme" else ["-crf", "20", "-maxrate", "6M", "-bufsize", "12M", "-profile:v", "high", "-level", "5.1"]
+    br = ["-b:v", "4M"] if mod == "onizleme" else ["-crf", "17", "-maxrate", "12M", "-bufsize", "24M", "-profile:v", "high", "-level", "5.1"]
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
-                           "-i", ses_yol, "-c:v", "libx264", "-preset", "veryfast", *br, "-pix_fmt", "yuv420p",
+                           "-i", ses_yol, "-c:v", "libx264", "-preset", "fast", *br, "-pix_fmt", "yuv420p",
                            "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     n = int(round(toplam * fps))
