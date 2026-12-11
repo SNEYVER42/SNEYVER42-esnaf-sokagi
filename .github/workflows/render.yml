@@ -1,0 +1,46 @@
+name: render
+on:
+  push:
+    paths: ["bolumler/**/bolum.json", "bolumler/**/sesler.json"]
+  workflow_dispatch:
+    inputs:
+      bolum: {description: "bolumler/ altındaki klasör adı", required: true}
+      mod: {description: "final | onizleme | kare", default: "final"}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Araçlar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q numpy pillow opencv-python-headless
+      - name: Bölümleri bul
+        id: b
+        run: |
+          if [ -n "${{ github.event.inputs.bolum }}" ]; then echo "list=${{ github.event.inputs.bolum }}" >> $GITHUB_OUTPUT
+          else echo "list=$(git diff --name-only HEAD~1 HEAD -- bolumler | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+      - name: Ses indir + render
+        run: |
+          MOD="${{ github.event.inputs.mod || 'final' }}"
+          for b in ${{ steps.b.outputs.list }}; do
+            d=bolumler/$b; mkdir -p $d/ses
+            python3 - "$d" <<'PY'
+          import json, sys, urllib.request, os
+          d = sys.argv[1]
+          for ad, url in json.load(open(f"{d}/sesler.json")).items():
+              yol = f"{d}/ses/{ad}"
+              if not os.path.exists(yol):
+                  urllib.request.urlretrieve(url, yol)
+              print(ad, os.path.getsize(yol))
+          PY
+            if [ "$MOD" = "final" ]; then python3 scripts/render.py $d/bolum.json; else python3 scripts/render.py $d/bolum.json --$MOD; fi
+            cp $d/cikti/* final/
+          done
+      - name: Kaydet
+        run: |
+          git config user.name "esnaf-render" && git config user.email "actions@github.com"
+          git add final && git commit -m "render: ${{ steps.b.outputs.list }}" && git push || echo "değişiklik yok"

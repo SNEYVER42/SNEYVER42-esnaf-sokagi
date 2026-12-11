@@ -1,0 +1,318 @@
+{
+ "ad": "b01_milyonluk_kedi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06,
+ "beats": [
+  {
+   "set": "berber",
+   "kamera": {
+    "zoom": [
+     1.25,
+     1.12
+    ],
+    "x": [
+     0.45,
+     0.45
+    ],
+    "y": [
+     0.5,
+     0.52
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.42,
+     "poz": "telefon",
+     "ifade": "saskin"
+    }
+   ],
+   "konusan": "yusuf",
+   "ses": "ses/01_yusuf.mp3",
+   "metin": "Milyonluk yıldız bizim kedi çıktı!",
+   "bosluk": 0.25,
+   "efekt": [
+    {
+     "dosya": "ses/ding.mp3",
+     "t": 0.0,
+     "ses": 0.35
+    }
+   ]
+  },
+  {
+   "set": "berber",
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.18
+    ],
+    "x": [
+     0.6,
+     0.6
+    ],
+    "y": [
+     0.52,
+     0.48
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.6,
+     "ifade": "mutlu",
+     "poz": "el"
+    }
+   ],
+   "konusan": "cemil",
+   "ses": "ses/02_cemil.mp3",
+   "metin": "Bir milyon mu? Elbette, makasın ustası benim.",
+   "bosluk": 0.3
+  },
+  {
+   "set": "berber",
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.4,
+     0.38
+    ],
+    "y": [
+     0.56,
+     0.58
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.21,
+     "olcek": 0.75,
+     "yukari": 0.135,
+     "goz": "kapali"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "poz": "telefon",
+     "ifade": "mutlu",
+     "gorunus": "yan",
+     "ayna": true
+    }
+   ],
+   "konusan": "yusuf",
+   "ses": "ses/03_yusuf.mp3",
+   "metin": "Abi videoda sen yoksun. Koltukta uyuyan Paşa var.",
+   "bosluk": 0.3
+  },
+  {
+   "set": "tuhafiye",
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.5,
+     0.52
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.5,
+     "ifade": "mutlu",
+     "poz": "gozluk"
+    }
+   ],
+   "konusan": "nermin",
+   "ses": "ses/04_nermin.mp3",
+   "metin": "Paşa'yla fotoğraf yirmi lira, sıraya girin.",
+   "bosluk": 0.25
+  },
+  {
+   "set": "kahveci",
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.55,
+     0.58
+    ],
+    "y": [
+     0.55,
+     0.52
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.58,
+     "ifade": "mutlu",
+     "poz": "el"
+    }
+   ],
+   "konusan": "zeynep",
+   "ses": "ses/05_zeynep.mp3",
+   "metin": "Bugünden itibaren menüde Paşa latte!",
+   "bosluk": 0.25
+  },
+  {
+   "set": "bakkal",
+   "kamera": {
+    "zoom": [
+     1.18,
+     1.06
+    ],
+    "x": [
+     0.42,
+     0.42
+    ],
+    "y": [
+     0.5,
+     0.52
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.4,
+     "ifade": "normal"
+    }
+   ],
+   "konusan": "hayri",
+   "ses": "ses/06_hayri.mp3",
+   "metin": "Kedi maması rafta bitti. Defterde var.",
+   "bosluk": 0.35
+  },
+  {
+   "set": "berber",
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.56,
+     0.54
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "ifade": "mutlu",
+     "egim": 8,
+     "goz": "kapali",
+     "yukari": 0.03
+    }
+   ],
+   "konusan": "cemil",
+   "ses": "ses/07_cemil.mp3",
+   "metin": "Ben de uyusam... izlenir miyim?",
+   "bosluk": 0.4
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.25,
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.0
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": [
+      0.45,
+      1.25
+     ],
+     "olcek": 1.0
+    }
+   ],
+   "sure": 3.2,
+   "metin": "",
+   "kart": {
+    "metin": "1 izlenme",
+    "t": 0.9,
+    "y": 0.22,
+    "boy": 0.034
+   },
+   "efekt": [
+    {
+     "dosya": "ses/miyav.mp3",
+     "t": 0.1,
+     "ses": 0.6
+    }
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.6,
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.5,
+     0.5
+    ]
+   },
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "olcek": 0.8,
+     "ifade": "mutlu"
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "olcek": 0.8,
+     "ifade": "mutlu"
+    },
+    {
+     "id": "pasa",
+     "x": 0.8,
+     "olcek": 0.8
+    }
+   ],
+   "sure": 2.8,
+   "metin": "",
+   "kart": {
+    "metin": "Yarın: Mahalle borcunu sildi!",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}
