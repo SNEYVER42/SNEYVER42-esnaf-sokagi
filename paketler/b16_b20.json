@@ -1,0 +1,808 @@
+{
+ "bolumler": [
+  {
+   "ad": "b16_soguk_demleme",
+   "fps": 30,
+   "w": 1440,
+   "h": 2560,
+   "kapak": {"baslik": "SOĞUK DEMLEME", "alt": "ESNAF SOKAĞI · BÖLÜM 16"},
+   "aciklama": "Cold Brew'a 120 TL istendiğini duyan Çaycı Yusuf'un ticarete bakışı ☕🧊 Sizce soğuk kahveye bu para verilir mi, yoksa Yusuf haklı mı? 👇",
+   "beats": [
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": [0.16, 0.28], "gorunus": "yan", "ifade": "kizgin", "poz": "el"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "yusuf",
+     "metin": "Abla bu çay soğumuş, şeker de atmamışsın!",
+     "ses_metin": "[disgusted] Abla bu çay soğumuş, şeker de atmamışsın!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "O çay değil Yusuf, Cold Brew. Soğuk demleme kahve.",
+     "ses_metin": "[amused] O çay değil Yusuf, Cold Brew. Soğuk demleme kahve.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "yusuf",
+     "metin": "Soğuk demleme ne ya? Çaydanlığın altını mı açmayı unuttun?",
+     "ses_metin": "[confused] Soğuk demleme ne ya? Çaydanlığın altını mı açmayı unuttun?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "normal"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "poz": "el", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Hayır canım, özel çekirdek bu. Tam on sekiz saat soğuk suda bekliyor.",
+     "ses_metin": "[proud] Hayır canım, özel çekirdek bu. Tam on sekiz saat soğuk suda bekliyor.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "saskin", "poz": "el"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.93], "x": [0.28, 0.28], "y": [0.58, 0.57]},
+     "konusan": "yusuf",
+     "metin": "On sekiz saat mi?! Abla ben akşamdan kalan çayı sabaha bırakınca Hayri Usta kafama fırlatıyor!",
+     "ses_metin": "[shocked] On sekiz saat mi?! Abla ben akşamdan kalan çayı sabaha bırakınca Hayri Usta kafama fırlatıyor!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "normal"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Aynı şey değil, bunun aroması yoğun. Zaten yüz yirmi lira.",
+     "ses_metin": "[confident] Aynı şey değil, bunun aroması yoğun. Zaten yüz yirmi lira.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": [0.28, 0.23], "gorunus": "yan", "ifade": "saskin", "poz": "el"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "yusuf",
+     "metin": "Yüz yirmi mi?! Abla tüp yakmamışsın, elektrik yakmamışsın, buz atmışsın!",
+     "ses_metin": "[panicked] Yüz yirmi mi?! Abla tüp yakmamışsın, elektrik yakmamışsın, buz atmışsın!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.92, 1.88], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Sabır satıyorum Yusuf, zaman satıyorum.",
+     "ses_metin": "[teasing] Sabır satıyorum Yusuf, zaman satıyorum.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "normal"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "yusuf",
+     "metin": "Yani bir şey ne kadar çok beklerse o kadar mı pahalı oluyor?",
+     "ses_metin": "[skeptical] Yani bir şey ne kadar çok beklerse o kadar mı pahalı oluyor?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "normal"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "poz": "el", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Aynen öyle. Kalite bekleme ister.",
+     "ses_metin": "[cheerful] Aynen öyle. Kalite bekleme ister.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "on", "ifade": "normal"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "saskin", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.93], "x": [0.28, 0.28], "y": [0.58, 0.57]},
+     "konusan": "yusuf",
+     "metin": "O zaman ben ocağa gidiyorum abla. Dünden kalan yarım demlik çayı dolaba koyacağım.",
+     "ses_metin": "[deadpan] O zaman ben ocağa gidiyorum abla. Dünden kalan yarım demlik çayı dolaba koyacağım.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "saskin", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Kaça satacaksın?",
+     "ses_metin": "[amused] Kaça satacaksın?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "kahveci",
+     "karakterler": [
+      {"id": "cay", "x": 0.52, "olcek": 0.65, "yukari": 0.315},
+      {"id": "yusuf", "x": 0.28, "gorunus": "on", "ifade": "mutlu", "poz": "el"},
+      {"id": "zeynep", "x": 0.74, "gorunus": "yan", "ifade": "saskin", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.86, 1.95], "x": [0.28, 0.28], "y": [0.58, 0.56]},
+     "konusan": "yusuf",
+     "metin": "İki yüz! Üstelik benimki yirmi dört saatlik, seninkinden altı saat daha kaliteli!",
+     "ses_metin": "[proud] İki yüz! Üstelik benimki yirmi dört saatlik, seninkinden altı saat daha kaliteli!",
+     "bosluk": 0.5
+    },
+    {
+     "set": "sokak_gunduz",
+     "odak": 0.75,
+     "karakterler": [
+      {"id": "cemil", "x": 0.3, "gorunus": "on", "ifade": "saskin", "olcek": 0.8},
+      {"id": "nermin", "x": 0.7, "gorunus": "on", "ifade": "mutlu", "olcek": 0.8, "poz": "gozluk"}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.55, 0.55]},
+     "sure": 2.6,
+     "metin": "",
+     "kart": {"metin": "Sıradaki: Yüzde elli indirim!", "t": 0.15, "y": 0.2, "boy": 0.022}
+    }
+   ]
+  },
+  {
+   "ad": "b17_yuzde_elli_indirim",
+   "fps": 30,
+   "w": 1440,
+   "h": 2560,
+   "kapak": {"baslik": "YÜZDE ELLİ İNDİRİM", "alt": "ESNAF SOKAĞI · BÖLÜM 17"},
+   "aciklama": "Esnafın 'yüzde elli indirim' matematiği 🧦😂 Sizin de denk geldiğiniz en absürt indirim hangisiydi? 👇",
+   "beats": [
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": [0.14, 0.28], "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Nermin Abla, cama yüzde elli indirim yazmışsın, iki çift çorap ver!",
+     "ses_metin": "[cheerful] Nermin Abla, cama yüzde elli indirim yazmışsın, iki çift çorap ver!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "poz": "gozluk", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Hemen canım. Yüz lira.",
+     "ses_metin": "[cheerful] Hemen canım. Yüz lira.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "saskin", "poz": "el"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.93], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Ne yüz lirası abla, geçen hafta da yüz liraydı bu!",
+     "ses_metin": "[shocked] Ne yüz lirası abla, geçen hafta da yüz liraydı bu!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "poz": "el", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Geçen hafta iki yüz yapacaktım, yapmadım. İşte sana yüzde elli indirim.",
+     "ses_metin": "[confident] Geçen hafta iki yüz yapacaktım, yapmadım. İşte sana yüzde elli indirim.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "kizgin", "poz": "el"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Abla o indirim değil, zam yapmamışsın sadece!",
+     "ses_metin": "[annoyed] Abla o indirim değil, zam yapmamışsın sadece!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "kizgin"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Aynı şey Cemil. Cebinden çıkacak iki yüzü yüze düşürdüm, teşekkür edeceğine söyleniyorsun.",
+     "ses_metin": "[teasing] Aynı şey Cemil. Cebinden çıkacak iki yüzü yüze düşürdüm, teşekkür edeceğine söyleniyorsun.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "kizgin"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Öyle matematik mi olur ya? Benim berberde öyle şey yok.",
+     "ses_metin": "[sarcastic] Öyle matematik mi olur ya? Benim berberde öyle şey yok.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "poz": "gozluk", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Tabii canım. Sen geçen gün sakal düzeltmeye VIP bakım deyip üç yüz almadın mı?",
+     "ses_metin": "[amused] Tabii canım. Sen geçen gün sakal düzeltmeye VIP bakım deyip üç yüz almadın mı?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "kizgin", "poz": "el"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "O farklı abla, ona kolonya sıktım, fön çektim!",
+     "ses_metin": "[defensive] O farklı abla, ona kolonya sıktım, fön çektim!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "uzgun"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Ben de çorabı poşete koydum, gülümsedim. VIP hizmet.",
+     "ses_metin": "[deadpan] Ben de çorabı poşete koydum, gülümsedim. VIP hizmet.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "uzgun"},
+      {"id": "nermin", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Tamam abla, indirimliyi boş ver, normal fiyattan ver.",
+     "ses_metin": "[defeated] Tamam abla, indirimliyi boş ver, normal fiyattan ver.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "tuhafiye",
+     "karakterler": [
+      {"id": "dugme", "x": 0.75, "olcek": 0.85, "yukari": 0.315},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "nermin", "x": 0.74, "gorunus": "on", "ifade": "mutlu", "poz": "el"}
+     ],
+     "kamera": {"zoom": [1.86, 1.95], "x": [0.74, 0.74], "y": [0.58, 0.56]},
+     "konusan": "nermin",
+     "metin": "Normali iki yüz canım, indirim demin bitti.",
+     "ses_metin": "[cheerful] Normali iki yüz canım, indirim demin bitti.",
+     "bosluk": 0.5
+    },
+    {
+     "set": "sokak_gunduz",
+     "odak": 0.25,
+     "karakterler": [
+      {"id": "cemil", "x": 0.28, "gorunus": "on", "ifade": "mutlu", "olcek": 0.8, "poz": "telefon"},
+      {"id": "pasa", "x": 0.52, "olcek": 0.75},
+      {"id": "hayri", "x": 0.74, "gorunus": "on", "ifade": "normal", "olcek": 0.8}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.55, 0.55]},
+     "sure": 2.6,
+     "metin": "",
+     "kart": {"metin": "Sıradaki: Reels yıldızı Cemil!", "t": 0.15, "y": 0.2, "boy": 0.022}
+    }
+   ]
+  },
+  {
+   "ad": "b18_reels_yildizi",
+   "fps": 30,
+   "w": 1440,
+   "h": 2560,
+   "kapak": {"baslik": "REELS YILDIZI CEMİL", "alt": "ESNAF SOKAĞI · BÖLÜM 18"},
+   "aciklama": "Berber Cemil Reels fenomeni olmaya çalışırken rolü kediye kaptırdı 📱🐈 Sizce videonun gerçek yıldızı kim? 👇",
+   "beats": [
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "poz": "telefon", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Hayri Usta, iyi çektin mi? Yüz bin izlenir bu video!",
+     "ses_metin": "[excited] Hayri Usta, iyi çektin mi? Yüz bin izlenir bu video!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Çektim Cemil. Makası çevirirken neredeyse kulağını kesiyordun ama neyse.",
+     "ses_metin": "[deadpan] Çektim Cemil. Makası çevirirken neredeyse kulağını kesiyordun ama neyse.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu", "poz": "telefon"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Sanat o usta, sanat! Usta eller, jilet gibi tıraş yazdım, attım.",
+     "ses_metin": "[proud] Sanat o usta, sanat! Usta eller, jilet gibi tıraş yazdım, attım.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "At bakalım, yarın görürüz.",
+     "ses_metin": "[skeptical] At bakalım, yarın görürüz.",
+     "bosluk": 0.35
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": [0.16, 0.28], "gorunus": "yan", "ifade": "mutlu", "poz": "telefon"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Usta! Koş! Yüz bin olmuş! Telefon susmuyor!",
+     "ses_metin": "[excited] Usta! Koş! Yüz bin olmuş! Telefon susmuyor!",
+     "kart": {"metin": "ERTESİ GÜN", "t": 0.0, "bitis": 1.6, "y": 0.16, "boy": 0.03},
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Hayırlı olsun. Randevu mu istiyorlar?",
+     "ses_metin": "[deadpan] Hayırlı olsun. Randevu mu istiyorlar?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Tabii ki! Gördün mü karizma nasıl satıyor? Artık randevusuz müşteri almıyorum!",
+     "ses_metin": "[proud] Tabii ki! Gördün mü karizma nasıl satıyor? Artık randevusuz müşteri almıyorum!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "poz": "telefon", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Ver bakayım şu yorumlara bir.",
+     "ses_metin": "[calm] Ver bakayım şu yorumlara bir.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "poz": "telefon", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Oku usta oku, kesin ellerine sağlık kral yazmışlardır.",
+     "ses_metin": "[cheerful] Oku usta oku, kesin ellerine sağlık kral yazmışlardır.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "poz": "telefon", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Arkadaki turuncu kedi çok tatlı.",
+     "ses_metin": "[deadpan] Arkadaki turuncu kedi çok tatlı.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "poz": "telefon", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Ne? Öbürünü oku.",
+     "ses_metin": "[confused] Ne? Öbürünü oku.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "kizgin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "poz": "telefon", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Kediye zam yapın. Berber kenara çekilsin kedi görünmüyor.",
+     "ses_metin": "[deadpan] Kediye zam yapın. Berber kenara çekilsin kedi görünmüyor.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "kapali"},
+      {"id": "cemil", "x": 0.28, "gorunus": "on", "ifade": "kizgin", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.93], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "cemil",
+     "metin": "Ne demek kenara çekilsin?! Yıldız benim!",
+     "ses_metin": "[shocked] Ne demek kenara çekilsin?! Yıldız benim!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "berber",
+     "karakterler": [
+      {"id": "koltuk", "x": 0.5, "olcek": 0.9},
+      {"id": "pasa", "x": 0.52, "olcek": 0.55, "yukari": 0.035, "goz": "acik"},
+      {"id": "cemil", "x": 0.28, "gorunus": "yan", "ifade": "uzgun"},
+      {"id": "hayri", "x": 0.74, "gorunus": "on", "ifade": "mutlu"}
+     ],
+     "kamera": {"zoom": [1.0, 1.05], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Yüz binin doksan dokuz bini Paşa'ya gelmiş Cemil. Yarın sen kadraj dışı, koltuğa Paşa oturuyor.",
+     "ses_metin": "[amused] Yüz binin doksan dokuz bini Paşa'ya gelmiş Cemil. Yarın sen kadraj dışı, koltuğa Paşa oturuyor.",
+     "bosluk": 0.5
+    },
+    {
+     "set": "sokak_gunduz",
+     "odak": 0.0,
+     "karakterler": [
+      {"id": "zeynep", "x": 0.3, "gorunus": "on", "ifade": "mutlu", "olcek": 0.8},
+      {"id": "hayri", "x": 0.7, "gorunus": "on", "ifade": "normal", "olcek": 0.8}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.55, 0.55]},
+     "sure": 2.6,
+     "metin": "",
+     "kart": {"metin": "Sıradaki: Modern veresiye!", "t": 0.15, "y": 0.2, "boy": 0.022}
+    }
+   ]
+  },
+  {
+   "ad": "b19_modern_veresiye",
+   "fps": 30,
+   "w": 1440,
+   "h": 2560,
+   "kapak": {"baslik": "MODERN VERESİYE", "alt": "ESNAF SOKAĞI · BÖLÜM 19"},
+   "aciklama": "Zeynep modern veresiye defteri açtı ama mahalle gerçeğiyle tanıştı 📒☕ Sizin çevrenizde de 'yarın atarım' deyip kaybolan var mı? 👇",
+   "beats": [
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": [0.14, 0.28], "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Hayri Usta, bak! Ben de veresiye defteri açtım!",
+     "ses_metin": "[proud] Hayri Usta, bak! Ben de veresiye defteri açtım!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Hayırdır kızım, modern kahveciye yakışır mı?",
+     "ses_metin": "[amused] Hayırdır kızım, modern kahveciye yakışır mı?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "mutlu", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Benimki seninki gibi değil. Tarih, isim, tutar, renkli etiket... Her şey düzenli!",
+     "ses_metin": "[confident] Benimki seninki gibi değil. Tarih, isim, tutar, renkli etiket... Her şey düzenli!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "mutlu"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Defterin rengi borcu ödetmez kızım. İki gün sonra görüşürüz.",
+     "ses_metin": "[deadpan] Defterin rengi borcu ödetmez kızım. İki gün sonra görüşürüz.",
+     "bosluk": 0.35
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": [0.14, 0.28], "gorunus": "yan", "ifade": "uzgun", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Hayri Usta! Yetiş! Kimse borcunu ödemiyor!",
+     "ses_metin": "[panicked] Hayri Usta! Yetiş! Kimse borcunu ödemiyor!",
+     "kart": {"metin": "İKİ GÜN SONRA", "t": 0.0, "bitis": 1.6, "y": 0.16, "boy": 0.03},
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "uzgun"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "mutlu", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Ne oldu, renkli etiketler işe yaramadı mı?",
+     "ses_metin": "[amused] Ne oldu, renkli etiketler işe yaramadı mı?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "kizgin", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Yarın atarım, IBAN bozuk, kartı evde unuttum deyip gidiyorlar!",
+     "ses_metin": "[frustrated] Yarın atarım, IBAN bozuk, kartı evde unuttum deyip gidiyorlar!",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "poz": "el", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Bak kızım, veresiye defteri kibar açılmaz. Tezgâha şöyle sert vuracaksın.",
+     "ses_metin": "[calm] Bak kızım, veresiye defteri kibar açılmaz. Tezgâha şöyle sert vuracaksın.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Öyle yapınca ödüyorlar mı?",
+     "ses_metin": "[confused] Öyle yapınca ödüyorlar mı?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "uzgun"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "Yok, ödemiyorlar ama en azından korkuyorlar. İlk sayfaya kimi yazdın?",
+     "ses_metin": "[deadpan] Yok, ödemiyorlar ama en azından korkuyorlar. İlk sayfaya kimi yazdın?",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "uzgun"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.28, 0.28], "y": [0.58, 0.58]},
+     "konusan": "zeynep",
+     "metin": "Berber Cemil'i. Üç tane soğuk latte.",
+     "ses_metin": "[nervous] Berber Cemil'i. Üç tane soğuk latte.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.52, "olcek": 0.85, "yukari": 0.315},
+      {"id": "zeynep", "x": 0.28, "gorunus": "yan", "ifade": "saskin"},
+      {"id": "hayri", "x": 0.74, "gorunus": "on", "ifade": "mutlu"}
+     ],
+     "kamera": {"zoom": [1.86, 1.95], "x": [0.74, 0.74], "y": [0.58, 0.56]},
+     "konusan": "hayri",
+     "metin": "Geçmiş olsun kızım. O üç latteyi emekli ikramiyenle alırsın.",
+     "ses_metin": "[amused] Geçmiş olsun kızım. O üç latteyi emekli ikramiyenle alırsın.",
+     "bosluk": 0.5
+    },
+    {
+     "set": "sokak_gunduz",
+     "odak": 0.0,
+     "karakterler": [
+      {"id": "nermin", "x": 0.3, "gorunus": "on", "ifade": "kizgin", "olcek": 0.8},
+      {"id": "hayri", "x": 0.7, "gorunus": "on", "ifade": "normal", "olcek": 0.8}
+     ],
+     "kamera": {"zoom": [1.0, 1.03], "x": [0.5, 0.5], "y": [0.55, 0.55]},
+     "sure": 2.6,
+     "metin": "",
+     "kart": {"metin": "Sıradaki: POS çekmiyor!", "t": 0.15, "y": 0.2, "boy": 0.022}
+    }
+   ]
+  },
+  {
+   "ad": "b20_pos_cekmiyor",
+   "fps": 30,
+   "w": 1440,
+   "h": 2560,
+   "kapak": {"baslik": "POS ÇEKMİYOR", "alt": "ESNAF SOKAĞI · BÖLÜM 20"},
+   "aciklama": "'POS çekmiyor' bahanesi boşa düşünce Hayri Usta'nın savunması 💳😂 Sizin mahallede de POS makinesi sadece nakit yoksa mı çalışıyor? 👇",
+   "beats": [
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": [0.14, 0.28], "gorunus": "yan", "ifade": "normal", "poz": "el"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.0, 1.04], "x": [0.5, 0.5], "y": [0.58, 0.58]},
+     "konusan": "nermin",
+     "metin": "Hayri, şundan yüz lira çek bakalım.",
+     "ses_metin": "[normal] Hayri, şundan yüz lira çek bakalım.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0.315},
+      {"id": "nermin", "x": 0.28, "gorunus": "yan", "ifade": "normal"},
+      {"id": "hayri", "x": 0.74, "gorunus": "yan", "ifade": "normal", "ayna": true}
+     ],
+     "kamera": {"zoom": [1.88, 1.92], "x": [0.74, 0.74], "y": [0.58, 0.58]},
+     "konusan": "hayri",
+     "metin": "POS çekmiyor abla, nakit.",
+     "ses_metin": "[deadpan] POS çekmiyor abla, nakit.",
+     "bosluk": 0.2
+    },
+    {
+     "set": "bakkal",
+     "karakterler": [
+      {"id": "defter", "x": 0.78, "olcek": 0.85, "yukari": 0
