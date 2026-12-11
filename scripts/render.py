@@ -282,7 +282,8 @@ def main():
 
     # 4) video
     out = os.path.join(kok, "cikti", f"{ad}{'_onizleme' if mod == 'onizleme' else ''}.mp4")
-    br = ["-b:v", "4M"] if mod == "onizleme" else ["-b:v", "16M", "-maxrate", "20M", "-bufsize", "32M", "-profile:v", "high", "-level", "5.1"]
+    # CRF + tavan: düz kâğıt dokusu için yeterli kalite, 65 sn bile GitHub 50 MB sınırının altında kalır
+    br = ["-b:v", "4M"] if mod == "onizleme" else ["-crf", "20", "-maxrate", "6M", "-bufsize", "12M", "-profile:v", "high", "-level", "5.1"]
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
                            "-i", ses_yol, "-c:v", "libx264", "-preset", "veryfast", *br, "-pix_fmt", "yuv420p",
                            "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
