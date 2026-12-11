@@ -43,35 +43,8 @@ def meta(servis):
     return None
 
 
-def main():
-    kuru = "--kuru" in sys.argv
-    if "--kontrol" in sys.argv:  # paylaşmadan bağlantıyı dener
-        org = gql("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
-        print("Buffer bağlantısı tamam. Kanallar:", [k["service"] for k in gql(f"query {{ channels(input: {{ organizationId: {s(org)} }}) {{ id service }} }}")["channels"]])
-        return
-    kuyruk = json.load(open(KUYRUK))
-    sira = next((v for v in kuyruk if not v.get("paylasildi")), None)
-    if not sira:
-        print("Kuyrukta paylaşılacak video yok.")
-        return
-    if not os.path.exists(os.path.join(os.path.dirname(KUYRUK), "..", sira["dosya"])):
-        sys.exit(f"Video depoda yok: {sira['dosya']}")
-    url = REPO_RAW + sira["dosya"]
-    if kuru:
-        print("video:", url)
-        for sv in ("instagram", "tiktok"):
-            print(sv, meta(sv))
-        print(sira["aciklama"])
-        return
-    if not KEY:
-        sys.exit("BUFFER_API_KEY secret'ı eksik.")
-
-    org = gql("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
-    kanallar = [k for k in gql(f"query {{ channels(input: {{ organizationId: {s(org)} }}) {{ id service }} }}")["channels"] if meta(k["service"])]
-    if not kanallar:
-        sys.exit("Buffer'da Instagram/TikTok kanalı yok.")
-
-    asset = post(UPLOAD, {"url": url, "metadata": {"name": os.path.basename(sira["dosya"]), "organizationId": org}}, {"Prefer": "wait=60"})
+def yukle(org, dosya):
+    asset = post(UPLOAD, {"url": REPO_RAW + dosya, "metadata": {"name": os.path.basename(dosya), "organizationId": org}}, {"Prefer": "wait=60"})
     aid, bekle = asset["id"], 5
     while asset.get("status") != "ready":
         if asset.get("status") == "failed":
@@ -79,16 +52,72 @@ def main():
         time.sleep(bekle)
         bekle = min(bekle * 2, 60)
         asset = gql(f"query {{ assets(input: {{ organizationId: {s(org)}, ids: [{s(aid)}] }}) {{ edges {{ node {{ id status type }} }} }} }}")["assets"]["edges"][0]["node"]
+    return aid
 
+
+def gonder(kanallar, metin, aid, zaman=None):
+    mod = f"mode: customScheduled, dueAt: {s(zaman)}" if zaman else "mode: shareNow"
     sonuc = {}
     for k in kanallar:
-        m = f"""mutation {{ createPost(input: {{ text: {s(sira['aciklama'])}, channelId: {s(k['id'])}, schedulingType: automatic, mode: shareNow,
+        m = f"""mutation {{ createPost(input: {{ text: {s(metin)}, channelId: {s(k['id'])}, schedulingType: automatic, {mod},
             assets: [{{ video: {{ id: {s(aid)} }} }}], metadata: {meta(k['service'])} }}) {{
             ... on PostActionSuccess {{ post {{ id }} }} ... on MutationError {{ message }} }} }}"""
         r = gql(m)["createPost"]
         sonuc[k["service"]] = r.get("post", {}).get("id") or f"HATA: {r.get('message')}"
+    return sonuc
+
+
+def baglan():
+    org = gql("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+    kanallar = [k for k in gql(f"query {{ channels(input: {{ organizationId: {s(org)} }}) {{ id service }} }}")["channels"] if meta(k["service"])]
+    if not kanallar:
+        sys.exit("Buffer'da Instagram/TikTok kanalı yok.")
+    return org, kanallar
+
+
+def planla(kuyruk):
+    """Bekleyen tüm videoları Buffer'da günde bir, 20:00-22:00 arası rastgele saate planlar."""
+    import random
+    tr = timezone(timedelta(hours=3))
+    simdi = datetime.now(tr)
+    gun = simdi.date() if simdi.hour < 19 else simdi.date() + timedelta(days=1)
+    org, kanallar = baglan()
+    for v in kuyruk:
+        if v.get("paylasildi") or v.get("planlandi"):
+            continue
+        an = datetime(gun.year, gun.month, gun.day, 20, 0, tzinfo=tr) + timedelta(minutes=random.randint(0, 119))
+        sonuc = gonder(kanallar, v["aciklama"], yukle(org, v["dosya"]), an.isoformat(timespec="seconds"))
+        print(v["dosya"], an.strftime("%d.%m %H:%M"), sonuc)
+        if all(str(x).startswith("HATA") for x in sonuc.values()):
+            sys.exit("Planlama hatası, durdu.")
+        v.update(planlandi=an.strftime("%Y-%m-%d %H:%M"), buffer=sonuc)
+        json.dump(kuyruk, open(KUYRUK, "w"), ensure_ascii=False, indent=1)  # her adımda kaydet
+        gun += timedelta(days=1)
+
+
+def main():
+    kuru = "--kuru" in sys.argv
+    if "--kontrol" in sys.argv:  # paylaşmadan bağlantıyı dener
+        print("Buffer bağlantısı tamam. Kanallar:", [k["service"] for k in baglan()[1]])
+        return
+    kuyruk = json.load(open(KUYRUK))
+    if "--planla" in sys.argv:
+        return planla(kuyruk)
+    sira = next((v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi")), None)
+    if not sira:
+        print("Kuyrukta paylaşılacak video yok.")
+        return
+    if not os.path.exists(os.path.join(os.path.dirname(KUYRUK), "..", sira["dosya"])):
+        sys.exit(f"Video depoda yok: {sira['dosya']}")
+    if kuru:
+        print("video:", REPO_RAW + sira["dosya"], "\n", sira["aciklama"])
+        return
+    if not KEY:
+        sys.exit("BUFFER_API_KEY secret'ı eksik.")
+    org, kanallar = baglan()
+    sonuc = gonder(kanallar, sira["aciklama"], yukle(org, sira["dosya"]))
     print(sonuc)
-    if not any(not str(v).startswith("HATA") for v in sonuc.values()):
+    if all(str(v).startswith("HATA") for v in sonuc.values()):
         sys.exit("Hiçbir platformda paylaşılamadı.")
     sira.update(paylasildi=True, buffer=sonuc, tarih=datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d %H:%M"))
     json.dump(kuyruk, open(KUYRUK, "w"), ensure_ascii=False, indent=1)
