@@ -39,7 +39,7 @@ jobs:
               print(ad, os.path.getsize(yol))
           PY
             if [ "$MOD" = "final" ]; then python3 scripts/render.py $d/bolum.json; else python3 scripts/render.py $d/bolum.json --$MOD; fi
-            cp $d/cikti/* final/
+            mkdir -p final && cp $d/cikti/* final/
           done
       - name: Kaydet
         run: |
