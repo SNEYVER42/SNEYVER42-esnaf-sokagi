@@ -22,7 +22,8 @@ jobs:
         id: b
         run: |
           if [ -n "${{ github.event.inputs.bolum }}" ]; then echo "list=${{ github.event.inputs.bolum }}" >> $GITHUB_OUTPUT
-          else echo "list=$(git diff --name-only HEAD~1 HEAD -- bolumler | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+          elif git rev-parse -q --verify HEAD~1 >/dev/null; then echo "list=$(git diff --name-only HEAD~1 HEAD -- bolumler | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT
+          else echo "list=$(ls bolumler | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi  # ilk commit: hepsi
       - name: Ses indir + render
         run: |
           MOD="${{ github.event.inputs.mod || 'final' }}"
