@@ -1,0 +1,482 @@
+{
+ "ad": "b05_mucize_lazim",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "MUCİZE LAZIM",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 5"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.4,
+     1.2
+    ],
+    "x": [
+     0.3,
+     0.35
+    ],
+    "y": [
+     0.55,
+     0.57
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/01_cemil.mp3",
+   "metin": "Usta, bu kafaya berber değil, mucize lazım.",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.88,
+     1.36
+    ],
+    [
+     "bu",
+     1.84,
+     1.92
+    ],
+    [
+     "kafaya",
+     1.96,
+     2.32
+    ],
+    [
+     "berber",
+     2.4,
+     2.72
+    ],
+    [
+     "değil,",
+     2.8,
+     3.36
+    ],
+    [
+     "mucize",
+     3.4,
+     3.84
+    ],
+    [
+     "lazım.",
+     3.88,
+     4.56
+    ]
+   ],
+   "bosluk": 0.22,
+   "efekt": [
+    {
+     "dosya": "ses/makas.mp3",
+     "t": 0.0,
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/02_hayri.mp3",
+   "metin": "Kısa olsun ama kısa durmasın.",
+   "kelimeler": [
+    [
+     "Kısa",
+     0.08,
+     0.4
+    ],
+    [
+     "olsun",
+     0.52,
+     0.88
+    ],
+    [
+     "ama",
+     1.28,
+     1.52
+    ],
+    [
+     "kısa",
+     1.76,
+     2.0
+    ],
+    [
+     "durmasın.",
+     2.08,
+     2.88
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "poz": "el"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/03_cemil.mp3",
+   "metin": "Tamam usta, makası havada sallayayım.",
+   "kelimeler": [
+    [
+     "Tamam",
+     0.08,
+     0.4
+    ],
+    [
+     "usta,",
+     0.6,
+     1.04
+    ],
+    [
+     "makası",
+     1.28,
+     1.6
+    ],
+    [
+     "havada",
+     1.68,
+     2.0
+    ],
+    [
+     "sallayayım.",
+     2.04,
+     2.8
+    ]
+   ],
+   "bosluk": 0.22,
+   "efekt": [
+    {
+     "dosya": "ses/makas.mp3",
+     "t": 1.2,
+     "ses": 0.4
+    }
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/04_hayri.mp3",
+   "metin": "Bir de beni genç göstersin.",
+   "kelimeler": [
+    [
+     "Bir",
+     0.16,
+     0.24
+    ],
+    [
+     "de",
+     0.32,
+     0.4
+    ],
+    [
+     "beni",
+     0.48,
+     0.64
+    ],
+    [
+     "genç",
+     0.72,
+     0.96
+    ],
+    [
+     "göstersin.",
+     1.0,
+     1.92
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.32,
+     "olcek": 0.75,
+     "yukari": 0.2
+    },
+    {
+     "id": "cam",
+     "x": 0.32,
+     "olcek": 0.75,
+     "yukari": 0.08
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "x": [
+     0.45,
+     0.42
+    ],
+    "y": [
+     0.52,
+     0.5
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/05_hayri.mp3",
+   "metin": "Ooo! Kırk yaşındayım!",
+   "kelimeler": [
+    [
+     "Ooo!",
+     0.16,
+     0.88
+    ],
+    [
+     "Kırk",
+     1.04,
+     1.28
+    ],
+    [
+     "yaşındayım!",
+     1.36,
+     2.32
+    ]
+   ],
+   "bosluk": 0.3
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/06_cemil.mp3",
+   "metin": "Usta, o ayna değil, cam. Paşa'ya bakıyorsun.",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.08,
+     0.68
+    ],
+    [
+     "o",
+     0.88,
+     0.96
+    ],
+    [
+     "ayna",
+     1.04,
+     1.36
+    ],
+    [
+     "değil,",
+     1.44,
+     1.84
+    ],
+    [
+     "cam.",
+     2.0,
+     2.52
+    ],
+    [
+     "Paşa'ya",
+     2.72,
+     3.04
+    ],
+    [
+     "bakıyorsun.",
+     3.12,
+     3.92
+    ]
+   ],
+   "bosluk": 0.6,
+   "efekt": [
+    {
+     "dosya": "ses/miyav.mp3",
+     "t": 3.6,
+     "ses": 0.55
+    }
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "olcek": 0.75,
+     "ifade": "mutlu"
+    },
+    {
+     "id": "cemil",
+     "x": 0.4,
+     "olcek": 0.75,
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.6,
+     "olcek": 0.75,
+     "ifade": "mutlu"
+    },
+    {
+     "id": "pasa",
+     "x": 0.82,
+     "olcek": 0.75
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Takip et, sokak devam ediyor!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

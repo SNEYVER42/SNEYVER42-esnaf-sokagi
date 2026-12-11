@@ -140,7 +140,12 @@ def main():
             sure, rms = b.get("sure", 1.5), np.zeros(int(b.get("sure", 1.5) * fps) + 1)
         b["_bas"], b["_rms"] = t, rms
         b["_sure"] = b.get("sure", sure + b.get("bosluk", 0.25))
-        b["_kel"] = b.get("kelimeler") and [tuple(k) for k in b["kelimeler"]] or kelime_zamanlari(b.get("metin", ""), sure, rms, fps)
+        if b.get("kelimeler"):
+            b["_kel"] = [(t0, t1, k.strip(".,!?;:…\"'")) for k, t0, t1 in b["kelimeler"]]
+            # kelimeler arası boşlukta altyazı yanıp sönmesin: her kelime bir sonrakine kadar kalır
+            b["_kel"] = [(t0, b["_kel"][i + 1][0] if i + 1 < len(b["_kel"]) else t1 + 0.25, k) for i, (t0, t1, k) in enumerate(b["_kel"])]
+        else:
+            b["_kel"] = kelime_zamanlari(b.get("metin", ""), sure, rms, fps)
         b["_agiz"] = agiz_dizisi(rms)
         # ~0.3 sn'lik iki yönlü üstel yumuşatma (faz kaymasız)
         a, z = 1 / (0.3 * fps), np.zeros(len(rms))
@@ -200,12 +205,19 @@ def main():
         # ışık + grain
         c = c * vin * np.float32(b.get("isik", js.get("isik", 1.0)))
         c += grain[b["_no"] % 6]  # grain beat boyunca sabit: kare kare kaynama (titreme) yok
-        # ekran kartı (örn. "1 izlenme", "Yarın: …"): kâğıt etiket, yumuşak beliriş
-        if b.get("kart"):
-            kt = b["kart"]
-            if tl >= kt.get("t", 0):
+        # ekran kartları (kapak başlığı, "Yarın: …" vb.): kâğıt etiket, yumuşak beliriş
+        kartlar = b.get("kart") or []
+        if isinstance(kartlar, dict):
+            kartlar = [kartlar]
+        if b["_no"] == 0 and js.get("kapak"):
+            kp = js["kapak"]
+            kartlar = kartlar + [{"metin": kp["baslik"], "t": 0, "bitis": kp.get("sure", 1.8), "y": 0.14, "boy": 0.04},
+                                 {"metin": kp["alt"], "t": 0, "bitis": kp.get("sure", 1.8), "y": 0.215, "boy": 0.019}]
+        for kt in kartlar:
+            t0k, t1k = kt.get("t", 0), kt.get("bitis", 1e9)
+            if t0k <= tl < t1k:
                 e = etiket(kt["metin"], W, H, kt.get("boy", 0.034))
-                a = min(1.0, (tl - kt.get("t", 0)) / 0.25)
+                a = min(1.0, (tl - t0k) / 0.2, (t1k - tl) / 0.2)
                 yapistir(c, e * np.float32(a), W / 2 - e.shape[1] / 2, H * kt.get("y", 0.2))
         # altyazı
         for t0, t1, k in b["_kel"]:

@@ -1,0 +1,639 @@
+{
+ "ad": "b04_ters_pazarlik",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_tuhafiye.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "TERS PAZARLIK",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 4"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.35,
+     1.2
+    ],
+    "x": [
+     0.7,
+     0.68
+    ],
+    "y": [
+     0.56,
+     0.58
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/01_nermin.mp3",
+   "metin": "Zeynep, o ipe dokundun. Artık yarısı senin.",
+   "kelimeler": [
+    [
+     "Zeynep,",
+     0.16,
+     0.88
+    ],
+    [
+     "o",
+     1.04,
+     1.12
+    ],
+    [
+     "ipe",
+     1.2,
+     1.44
+    ],
+    [
+     "dokundun.",
+     1.48,
+     2.24
+    ],
+    [
+     "Artık",
+     2.4,
+     2.8
+    ],
+    [
+     "yarısı",
+     2.88,
+     3.2
+    ],
+    [
+     "senin.",
+     3.28,
+     3.92
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/02_zeynep.mp3",
+   "metin": "Kaç para abla?",
+   "kelimeler": [
+    [
+     "Kaç",
+     0.16,
+     0.32
+    ],
+    [
+     "para",
+     0.4,
+     0.64
+    ],
+    [
+     "abla?",
+     0.72,
+     1.36
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal",
+     "poz": "gozluk"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/03_nermin.mp3",
+   "metin": "Yirmi.",
+   "kelimeler": [
+    [
+     "Yirmi.",
+     0.24,
+     1.04
+    ]
+   ],
+   "bosluk": 0.3
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/04_zeynep.mp3",
+   "metin": "On beş?",
+   "kelimeler": [
+    [
+     "On",
+     0.08,
+     0.24
+    ],
+    [
+     "beş?",
+     0.32,
+     1.12
+    ]
+   ],
+   "bosluk": 0.3
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/05_nermin.mp3",
+   "metin": "Sana on sekiz.",
+   "kelimeler": [
+    [
+     "Sana",
+     0.16,
+     0.4
+    ],
+    [
+     "on",
+     0.48,
+     0.64
+    ],
+    [
+     "sekiz.",
+     0.72,
+     1.52
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/06_zeynep.mp3",
+   "metin": "Ama ben her gün geleceğim.",
+   "kelimeler": [
+    [
+     "Ama",
+     0.073,
+     0.24
+    ],
+    [
+     "ben",
+     0.36,
+     0.48
+    ],
+    [
+     "her",
+     0.64,
+     0.8
+    ],
+    [
+     "gün",
+     0.88,
+     1.04
+    ],
+    [
+     "geleceğim.",
+     1.12,
+     1.92
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu",
+     "poz": "gozluk"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/07_nermin.mp3",
+   "metin": "O zaman yirmi beş. Müdavime özel fiyat.",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "yirmi",
+     0.64,
+     0.84
+    ],
+    [
+     "beş.",
+     0.88,
+     1.36
+    ],
+    [
+     "Müdavime",
+     1.52,
+     2.08
+    ],
+    [
+     "özel",
+     2.16,
+     2.48
+    ],
+    [
+     "fiyat.",
+     2.56,
+     3.12
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/08_zeynep.mp3",
+   "metin": "Tamam, hiç gelmeyeceğim.",
+   "kelimeler": [
+    [
+     "Tamam,",
+     0.08,
+     0.64
+    ],
+    [
+     "hiç",
+     0.8,
+     0.96
+    ],
+    [
+     "gelmeyeceğim.",
+     1.04,
+     1.92
+    ]
+   ],
+   "bosluk": 0.3
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.75,
+     "olcek": 0.9,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/09_nermin.mp3",
+   "metin": "On lira. Arada bir gel ama.",
+   "kelimeler": [
+    [
+     "On",
+     0.08,
+     0.16
+    ],
+    [
+     "lira.",
+     0.24,
+     0.68
+    ],
+    [
+     "Arada",
+     0.88,
+     1.2
+    ],
+    [
+     "bir",
+     1.28,
+     1.36
+    ],
+    [
+     "gel",
+     1.44,
+     1.6
+    ],
+    [
+     "ama.",
+     1.76,
+     2.08
+    ]
+   ],
+   "bosluk": 0.5
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.25,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.35,
+     "olcek": 0.8,
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.65,
+     "olcek": 0.8,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Yarın: Mucize lazım!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}
