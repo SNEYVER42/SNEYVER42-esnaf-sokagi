@@ -1,0 +1,706 @@
+{
+ "ad": "b07_pasa_kimin",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_ogle.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "PAŞA KİMİN?",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 7"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.25,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "poz": "el"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.7,
+     1.15
+    ],
+    "x": [
+     0.5,
+     0.45
+    ],
+    "y": [
+     0.72,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/01_zeynep.mp3",
+   "metin": "Cemil, Paşa'yı bırak! O benim kedim!",
+   "kelimeler": [
+    [
+     "Cemil,",
+     0.08,
+     0.6
+    ],
+    [
+     "Paşa'yı",
+     0.72,
+     1.12
+    ],
+    [
+     "bırak!",
+     1.2,
+     1.68
+    ],
+    [
+     "O",
+     1.84,
+     1.92
+    ],
+    [
+     "benim",
+     2.0,
+     2.32
+    ],
+    [
+     "kedim!",
+     2.44,
+     2.96
+    ]
+   ],
+   "bosluk": 0.22,
+   "odak": 0.55,
+   "efekt": [
+    {
+     "dosya": "ses/miyav.mp3",
+     "t": 0.0,
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.25,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.75,
+     0.75
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/02_cemil.mp3",
+   "metin": "Hayır, benim! Öğlen benim koltuğumda uyuyor.",
+   "kelimeler": [
+    [
+     "Hayır,",
+     0.16,
+     0.72
+    ],
+    [
+     "benim!",
+     0.8,
+     1.32
+    ],
+    [
+     "Öğlen",
+     1.52,
+     1.84
+    ],
+    [
+     "benim",
+     2.0,
+     2.16
+    ],
+    [
+     "koltuğumda",
+     2.24,
+     2.72
+    ],
+    [
+     "uyuyor.",
+     2.8,
+     3.52
+    ]
+   ],
+   "bosluk": 0.22,
+   "odak": 0.55
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.25,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.25,
+     0.25
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/03_zeynep.mp3",
+   "metin": "Ben ona her gün süt veriyorum!",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.24
+    ],
+    [
+     "ona",
+     0.32,
+     0.48
+    ],
+    [
+     "her",
+     0.64,
+     0.8
+    ],
+    [
+     "gün",
+     0.88,
+     1.04
+    ],
+    [
+     "süt",
+     1.2,
+     1.36
+    ],
+    [
+     "veriyorum!",
+     1.44,
+     2.08
+    ]
+   ],
+   "bosluk": 0.22,
+   "odak": 0.55
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.25,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/04_cemil.mp3",
+   "metin": "Ben ona her gün fön çekiyorum!",
+   "kelimeler": [
+    [
+     "Ben",
+     0.24,
+     0.4
+    ],
+    [
+     "ona",
+     0.48,
+     0.72
+    ],
+    [
+     "her",
+     0.8,
+     1.04
+    ],
+    [
+     "gün",
+     1.12,
+     1.28
+    ],
+    [
+     "fön",
+     1.36,
+     1.52
+    ],
+    [
+     "çekiyorum!",
+     1.6,
+     2.4
+    ]
+   ],
+   "bosluk": 0.22,
+   "odak": 0.55
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.18,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "el"
+    },
+    {
+     "id": "pasa",
+     "x": 0.38,
+     "olcek": 0.7
+    },
+    {
+     "id": "cemil",
+     "x": 0.56,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.82,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/05_zeynep.mp3",
+   "metin": "Hayri Usta, sen söyle, Paşa kimin?",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.48
+    ],
+    [
+     "Usta,",
+     0.52,
+     0.96
+    ],
+    [
+     "sen",
+     1.12,
+     1.36
+    ],
+    [
+     "söyle,",
+     1.44,
+     2.0
+    ],
+    [
+     "Paşa",
+     2.08,
+     2.32
+    ],
+    [
+     "kimin?",
+     2.4,
+     3.12
+    ]
+   ],
+   "bosluk": 0.22,
+   "odak": 0.05
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.18,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "pasa",
+     "x": 0.38,
+     "olcek": 0.7
+    },
+    {
+     "id": "cemil",
+     "x": 0.56,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.82,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.82,
+     0.82
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/06_hayri.mp3",
+   "metin": "Paşa sabah sende, öğlen sende...",
+   "kelimeler": [
+    [
+     "Paşa",
+     0.08,
+     0.56
+    ],
+    [
+     "sabah",
+     1.04,
+     1.36
+    ],
+    [
+     "sende,",
+     1.44,
+     2.36
+    ],
+    [
+     "öğlen",
+     2.64,
+     3.04
+    ],
+    [
+     "sende...",
+     3.12,
+     3.92
+    ]
+   ],
+   "bosluk": 0.3,
+   "odak": 0.05
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.18,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "pasa",
+     "x": 0.38,
+     "olcek": 0.7
+    },
+    {
+     "id": "cemil",
+     "x": 0.56,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "hayri",
+     "x": 0.82,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.56,
+     0.56
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/07_cemil.mp3",
+   "metin": "Gördün mü!",
+   "kelimeler": [
+    [
+     "Gördün",
+     0.12,
+     0.48
+    ],
+    [
+     "mü!",
+     0.56,
+     1.12
+    ]
+   ],
+   "bosluk": 0.22,
+   "odak": 0.05
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.18,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "pasa",
+     "x": 0.38,
+     "olcek": 0.7
+    },
+    {
+     "id": "cemil",
+     "x": 0.56,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.82,
+     "olcek": 0.85,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.25
+    ],
+    "x": [
+     0.6,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/08_hayri.mp3",
+   "metin": "Akşam bende salam yiyor. Hanginiz sahibiyse gelsin şu dört yüz lirayı ödesin.",
+   "kelimeler": [
+    [
+     "Akşam",
+     0.08,
+     0.4
+    ],
+    [
+     "bende",
+     0.48,
+     0.72
+    ],
+    [
+     "salam",
+     0.8,
+     1.12
+    ],
+    [
+     "yiyor.",
+     1.227,
+     1.52
+    ],
+    [
+     "Hanginiz",
+     1.92,
+     2.32
+    ],
+    [
+     "sahibiyse",
+     2.4,
+     3.04
+    ],
+    [
+     "gelsin",
+     3.28,
+     3.6
+    ],
+    [
+     "şu",
+     3.64,
+     3.76
+    ],
+    [
+     "dört",
+     3.84,
+     4.0
+    ],
+    [
+     "yüz",
+     4.08,
+     4.16
+    ],
+    [
+     "lirayı",
+     4.2,
+     4.48
+    ],
+    [
+     "ödesin.",
+     4.52,
+     5.2
+    ]
+   ],
+   "bosluk": 0.4,
+   "odak": 0.05,
+   "efekt": [
+    {
+     "dosya": "ses/miyav.mp3",
+     "t": 5.2,
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.75,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "olcek": 0.8,
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "olcek": 0.8,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Yarın: Tek düğme!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

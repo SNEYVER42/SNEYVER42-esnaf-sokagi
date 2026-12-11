@@ -1,0 +1,648 @@
+{
+ "ad": "b09_wifi_sifresi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_kafe.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "WI-FI ŞİFRESİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 9"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "poz": "telefon"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.25,
+     1.1
+    ],
+    "x": [
+     0.3,
+     0.38
+    ],
+    "y": [
+     0.58,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/01_yusuf.mp3",
+   "metin": "Abla acil şifreni ver, internetim bitti!",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.48
+    ],
+    [
+     "acil",
+     0.64,
+     0.96
+    ],
+    [
+     "şifreni",
+     1.04,
+     1.4
+    ],
+    [
+     "ver,",
+     1.44,
+     1.76
+    ],
+    [
+     "internetim",
+     1.92,
+     2.48
+    ],
+    [
+     "bitti!",
+     2.587,
+     3.2
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/02_zeynep.mp3",
+   "metin": "Kahve alana söylüyorum Yusuf.",
+   "kelimeler": [
+    [
+     "Kahve",
+     0.08,
+     0.4
+    ],
+    [
+     "alana",
+     0.48,
+     0.72
+    ],
+    [
+     "söylüyorum",
+     0.8,
+     1.36
+    ],
+    [
+     "Yusuf.",
+     1.4,
+     2.08
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/03_yusuf.mp3",
+   "metin": "Abla ben çaycıyım, kahve alırsam sokaktan atarlar beni!",
+   "kelimeler": [
+    [
+     "Abla",
+     0.16,
+     0.56
+    ],
+    [
+     "ben",
+     0.68,
+     0.8
+    ],
+    [
+     "çaycıyım,",
+     0.88,
+     1.76
+    ],
+    [
+     "kahve",
+     1.92,
+     2.24
+    ],
+    [
+     "alırsam",
+     2.28,
+     2.64
+    ],
+    [
+     "sokaktan",
+     2.72,
+     3.2
+    ],
+    [
+     "atarlar",
+     3.36,
+     3.68
+    ],
+    [
+     "beni!",
+     3.76,
+     4.32
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "normal",
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/04_zeynep.mp3",
+   "metin": "Kural kuraldır. Kahve yoksa şifre yok.",
+   "kelimeler": [
+    [
+     "Kural",
+     0.08,
+     0.48
+    ],
+    [
+     "kuraldır.",
+     0.56,
+     1.36
+    ],
+    [
+     "Kahve",
+     1.52,
+     1.84
+    ],
+    [
+     "yoksa",
+     1.88,
+     2.24
+    ],
+    [
+     "şifre",
+     2.48,
+     2.8
+    ],
+    [
+     "yok.",
+     2.84,
+     3.36
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "telefon"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/05_yusuf.mp3",
+   "metin": "Neyse kalsın abla, bağlandım bile.",
+   "kelimeler": [
+    [
+     "Neyse",
+     0.24,
+     0.8
+    ],
+    [
+     "kalsın",
+     1.04,
+     1.44
+    ],
+    [
+     "abla,",
+     1.52,
+     2.04
+    ],
+    [
+     "bağlandım",
+     2.24,
+     2.72
+    ],
+    [
+     "bile.",
+     2.8,
+     3.28
+    ]
+   ],
+   "bosluk": 0.22,
+   "efekt": [
+    {
+     "dosya": "ses/bildirim.mp3",
+     "t": 1.0,
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/06_zeynep.mp3",
+   "metin": "Neye bağlandın?",
+   "kelimeler": [
+    [
+     "Neye",
+     0.24,
+     0.48
+    ],
+    [
+     "bağlandın?",
+     0.56,
+     1.6
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "telefon"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/07_yusuf.mp3",
+   "metin": "Hayri Bakkal ağına.",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.48
+    ],
+    [
+     "Bakkal",
+     0.56,
+     0.96
+    ],
+    [
+     "ağına.",
+     1.04,
+     1.84
+    ]
+   ],
+   "bosluk": 0.3,
+   "kart": {
+    "metin": "Wi-Fi: HAYRİ BAKKAL",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/08_zeynep.mp3",
+   "metin": "Şifresini nereden bildin?",
+   "kelimeler": [
+    [
+     "Şifresini",
+     0.24,
+     0.8
+    ],
+    [
+     "nereden",
+     0.88,
+     1.2
+    ],
+    [
+     "bildin?",
+     1.32,
+     2.0
+    ]
+   ],
+   "bosluk": 0.22
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "telefon"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ayna": true,
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.5
+    ],
+    "x": [
+     0.35,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/09_yusuf.mp3",
+   "metin": "Şifresi borcunu öde. Her bağlandığımda vicdan azabı çekiyorum.",
+   "kelimeler": [
+    [
+     "Şifresi",
+     1.04,
+     1.52
+    ],
+    [
+     "borcunu",
+     1.6,
+     2.0
+    ],
+    [
+     "öde.",
+     2.08,
+     2.88
+    ],
+    [
+     "Her",
+     3.0,
+     3.12
+    ],
+    [
+     "bağlandığımda",
+     3.2,
+     4.08
+    ],
+    [
+     "vicdan",
+     4.2,
+     4.48
+    ],
+    [
+     "azabı",
+     4.56,
+     4.8
+    ],
+    [
+     "çekiyorum.",
+     4.88,
+     5.68
+    ]
+   ],
+   "bosluk": 0.6,
+   "kart": {
+    "metin": "Şifre: borcunu_öde",
+    "t": 0.3,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.05,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.35,
+     "olcek": 0.8,
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "olcek": 0.8,
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Yarın: Çıraklık sınavı!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

@@ -417,7 +417,7 @@ def ciz(ad, gorunus="on", ifade="normal", agiz="kapali", goz="acik", poz="normal
     return k.sonuc()
 
 
-NESNELER = ["menu", "defter", "makara", "cay", "su", "cam"]
+NESNELER = ["menu", "defter", "makara", "cay", "su", "cam", "dugme", "ocak"]
 F_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 
@@ -464,6 +464,22 @@ def nesne(ad):
         k.parca("#eef6f8", lambda d, s: d.polygon(k.P([(215, 730), (285, 730), (270, 800), (285, 865), (215, 865), (230, 800)]), fill=255))
         k.parca(dolgu, lambda d, s: d.polygon(k.P([(219, 748), (281, 748), (267, 800), (281, 860), (219, 860), (233, 800)]), fill=255), golge=False)
         k.cizgi("#ffffff", lambda d, s, c: d.line([(226 * s, 755 * s), (236 * s, 850 * s)], fill=c, width=3 * s))
+    elif ad == "dugme":  # 12 düğmeli karton kart, tezgâh üstü
+        k.parca("#f1e6cc", lambda d, s: d.rounded_rectangle([120 * s, 700 * s, 380 * s, 876 * s], 10 * s, fill=255))
+        renkler = ["#c8553d", "#3f6f8a", "#e9c46a", "#6a8f4e"]
+        for i in range(12):
+            cx, cy = 160 + (i % 4) * 60, 735 + (i // 4) * 50
+            r = renkler[i // 3 % 4]
+            k.parca(r, lambda d, s, cx=cx, cy=cy: d.ellipse([(cx - 19) * s, (cy - 19) * s, (cx + 19) * s, (cy + 19) * s], fill=255), golge=False)
+            for dx, dy in ((-5, -5), (5, -5), (-5, 5), (5, 5)):
+                k.cizgi(_ton(r, 0.6), lambda d, s, c, cx=cx, cy=cy, dx=dx, dy=dy: d.ellipse([(cx + dx - 3) * s, (cy + dy - 3) * s, (cx + dx + 3) * s, (cy + dy + 3) * s], fill=c))
+    elif ad == "ocak":  # tüplü ocak + çaydanlık + mavi alev
+        k.parca("#4f6f8a", lambda d, s: d.rounded_rectangle([170 * s, 770 * s, 330 * s, 880 * s], 22 * s, fill=255))      # tüp
+        k.parca("#2e2a26", lambda d, s: d.rectangle([150 * s, 752 * s, 350 * s, 770 * s], fill=255))                      # ızgara
+        k.parca("#7ec8f0", lambda d, s: d.polygon(k.P([(215, 752), (230, 722), (245, 748), (255, 716), (268, 748), (282, 724), (288, 752)]), fill=255), golge=False)
+        k.parca("#b8461f", lambda d, s: d.rounded_rectangle([185 * s, 600 * s, 315 * s, 715 * s], 30 * s, fill=255))      # çaydanlık
+        k.parca("#d9a05b", lambda d, s: d.rounded_rectangle([210 * s, 545 * s, 290 * s, 605 * s], 18 * s, fill=255))      # demlik
+        k.cizgi("#2e2a26", lambda d, s, c: d.arc([218 * s, 515 * s, 282 * s, 585 * s], 200, 340, fill=c, width=6 * s))
     elif ad == "cam":  # dükkân camı: çerçeve + yarı saydam cam (arkası görünür)
         def cerceve(d, s):
             d.rectangle([40 * s, 160 * s, 460 * s, 880 * s], fill=255)

@@ -190,6 +190,14 @@ def main():
             x = kx * W - spr.shape[1] / 2
             y = zemin - 880 * px - nefes * 0.5 - vurgu - kar.get("yukari", 0) * H
             yapistir(c, spr, x, y)
+        # sıcak ışık halesi (fener/ocak): sahneye bağlı, kamerayla birlikte hareket eder
+        if b.get("parilti"):
+            if "_hale" not in b:
+                pr = b["parilti"]
+                hx, hy, hr = pr["x"] * W, pr["y"] * H, pr.get("r", 0.35) * W
+                b["_hale"] = (np.exp(-(((xx - hx) ** 2 + (yy - hy) ** 2) / (2 * hr * hr)))[..., None]
+                              * np.float32(pr.get("guc", 1.0)) * np.float32([1.0, 0.62, 0.25])).astype(np.float32)
+            c = c * (1 + b["_hale"] * 1.6) + b["_hale"] * 0.08
         # kamera (yumuşak, alt-piksel)
         kam = b.get("kamera", {})
         p = ease(tl / max(b["_sure"], 0.01))
@@ -203,7 +211,10 @@ def main():
         M = np.float32([[z, 0, W / 2 - z * cx], [0, z, H / 2 - z * cy]])
         c = cv2.warpAffine(c, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         # ışık + grain
-        c = c * vin * np.float32(b.get("isik", js.get("isik", 1.0)))
+        isik = b.get("isik", js.get("isik", 1.0))
+        if isinstance(isik, list):  # [önce, sonra, düşüş anı sn]: elektrik kesilmesi gibi ani geçiş
+            isik = isik[1] if tl >= (isik[2] if len(isik) > 2 else 0.4) else isik[0]
+        c = c * vin * np.float32(isik)
         c += grain[b["_no"] % 6]  # grain beat boyunca sabit: kare kare kaynama (titreme) yok
         # ekran kartları (kapak başlığı, "Yarın: …" vb.): kâğıt etiket, yumuşak beliriş
         kartlar = b.get("kart") or []
