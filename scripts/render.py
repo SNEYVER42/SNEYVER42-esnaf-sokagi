@@ -51,7 +51,7 @@ def agiz_dizisi(rms):
             yeni = "hafif"
         else:
             yeni = sira[(i // 2) % len(sira)] if v < 0.8 else "A"
-        son, tut = yeni, 1
+        son, tut = yeni, 2  # her ağız şekli en az 3 kare
         out.append(yeni)
     return out
 
@@ -142,6 +142,14 @@ def main():
         b["_sure"] = b.get("sure", sure + b.get("bosluk", 0.25))
         b["_kel"] = b.get("kelimeler") and [tuple(k) for k in b["kelimeler"]] or kelime_zamanlari(b.get("metin", ""), sure, rms, fps)
         b["_agiz"] = agiz_dizisi(rms)
+        # ~0.3 sn'lik iki yönlü üstel yumuşatma (faz kaymasız)
+        a, z = 1 / (0.3 * fps), np.zeros(len(rms))
+        for i in range(len(rms)):
+            z[i] = z[i - 1] + a * (min(rms[i], 1.0) - z[i - 1]) if i else 0
+        for i in range(len(rms) - 2, -1, -1):
+            z[i] = z[i + 1] + a * (z[i] - z[i + 1])
+        b["_zarf"] = z
+        b["_no"] = len(beats)
         beats.append(b)
         t += b["_sure"]
     toplam = t
@@ -170,7 +178,7 @@ def main():
             px = px_birim * kar.get("olcek", 1.0)
             spr = sprite(kar, agiz, goz, px)
             nefes = 0 if kar["id"] == "sayfa" else math.sin((b["_bas"] + tl) * (1.2 if kar["id"] == "pasa" else 2.1) + faz) * 2.0 * px
-            vurgu = (b["_rms"][fi] * 5 * px) if konusuyor else 0
+            vurgu = (b["_zarf"][fi] * 3 * px) if konusuyor else 0  # yumuşatılmış zarf: kare kare zıplama yok
             kx = kar.get("x", 0.5)
             if isinstance(kx, list):  # [başlangıç, bitiş]: beat boyunca yumuşak yürüme
                 kx = kx[0] + (kx[1] - kx[0]) * ease(tl / max(b["_sure"], 0.01))
@@ -191,7 +199,7 @@ def main():
         c = cv2.warpAffine(c, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         # ışık + grain
         c = c * vin * np.float32(b.get("isik", js.get("isik", 1.0)))
-        c += grain[int((b["_bas"] + tl) * 12) % 6]
+        c += grain[b["_no"] % 6]  # grain beat boyunca sabit: kare kare kaynama (titreme) yok
         # ekran kartı (örn. "1 izlenme", "Yarın: …"): kâğıt etiket, yumuşak beliriş
         if b.get("kart"):
             kt = b["kart"]

@@ -298,6 +298,8 @@ def ciz(ad, gorunus="on", ifade="normal", agiz="kapali", goz="acik", poz="normal
         return kedi(goz, ifade)
     if ad == "sayfa":
         return sayfa()
+    if ad in NESNELER:
+        return nesne(ad)
     c = KARAKTERLER[ad]
     yan = gorunus == "yan"
     k = Kagit()
@@ -412,6 +414,65 @@ def ciz(ad, gorunus="on", ifade="normal", agiz="kapali", goz="acik", poz="normal
     else:
         dx = 18 if yan else 14
         _kol(k, of, (of[0] + dx, omuz_y + 120), (of[0] + dx - 4, omuz_y + 205), 34, c["ust"], c["ten"])
+    return k.sonuc()
+
+
+NESNELER = ["menu", "defter", "makara", "cay", "su", "cam"]
+F_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+
+
+def _yazi_k(k, txt, x, y, boy, renk):
+    from PIL import ImageFont
+    def f(d, s, c):
+        fo = ImageFont.truetype(F_BOLD, int(boy * s))
+        tw = d.textlength(txt, font=fo)
+        d.text((x * s - tw / 2, y * s), txt, font=fo, fill=c)
+    k.cizgi(renk, f)
+
+
+@lru_cache(maxsize=16)
+def nesne(ad):
+    """Sahne nesneleri (500x900 tuval, taban y=880)."""
+    k = Kagit()
+    if ad == "menu":  # ayaklı kara tahta menü
+        for x0, x1 in ((150, 175), (325, 350)):
+            k.parca("#6a4a30", lambda d, s, x0=x0, x1=x1: d.polygon(k.P([(x0, 420), (x1, 420), (x1 + 10, 880), (x0 - 10, 880)]), fill=255))
+        k.parca("#6a4a30", lambda d, s: d.rounded_rectangle([110 * s, 300 * s, 390 * s, 700 * s], 10 * s, fill=255))
+        k.parca("#2f3a36", lambda d, s: d.rectangle([125 * s, 315 * s, 375 * s, 685 * s], fill=255), golge=False)
+        _yazi_k(k, "MENU", 250, 330, 40, "#f1e6cc")
+        for i, t in enumerate(["LATTE", "FLAT WHITE", "COLD BREW", "MATCHA", "MOCHA"]):
+            _yazi_k(k, t, 250, 400 + i * 54, 26, ["#e9c46a", "#f1e6cc", "#8fc0c8", "#b9d08a", "#e8a07a"][i])
+    elif ad == "defter":  # kalın veresiye defteri, tezgâh üstü
+        k.parca("#efe4c8", lambda d, s: d.rounded_rectangle([90 * s, 760 * s, 410 * s, 875 * s], 8 * s, fill=255))
+        for i in range(9):
+            k.cizgi("#cdbf9e", lambda d, s, c, i=i: d.line([(96 * s, (772 + i * 11) * s), (404 * s, (772 + i * 11) * s)], fill=c, width=2 * s))
+        k.parca("#7a2e22", lambda d, s: d.rounded_rectangle([80 * s, 730 * s, 420 * s, 772 * s], 8 * s, fill=255))
+        k.parca("#7a2e22", lambda d, s: d.rounded_rectangle([80 * s, 862 * s, 420 * s, 882 * s], 6 * s, fill=255))
+        k.parca("#e8c46a", lambda d, s: d.rectangle([180 * s, 736 * s, 320 * s, 764 * s], fill=255), golge=False)
+        _yazi_k(k, "VERESİYE", 250, 738, 20, "#5a2a1a")
+    elif ad == "makara":  # iki ip makarası
+        for cx, renk in ((200, "#c8553d"), (300, "#3f6f8a")):
+            k.parca("#c9a26a", lambda d, s, cx=cx: d.rectangle([(cx - 42) * s, 760 * s, (cx + 42) * s, 772 * s], fill=255))
+            k.parca(renk, lambda d, s, cx=cx: d.rounded_rectangle([(cx - 34) * s, 772 * s, (cx + 34) * s, 866 * s], 10 * s, fill=255))
+            for i in range(6):
+                k.cizgi(_ton(renk, 0.8), lambda d, s, c, cx=cx, i=i: d.line([((cx - 34) * s, (782 + i * 15) * s), ((cx + 34) * s, (786 + i * 15) * s)], fill=c, width=2 * s))
+            k.parca("#c9a26a", lambda d, s, cx=cx: d.rectangle([(cx - 42) * s, 866 * s, (cx + 42) * s, 880 * s], fill=255))
+        k.cizgi("#c8553d", lambda d, s, c: d.line([(234 * s, 820 * s), (270 * s, 860 * s), (330 * s, 872 * s)], fill=c, width=3 * s, joint="curve"))
+    elif ad in ("cay", "su"):  # ince belli bardak + tabak
+        k.parca("#e9e2d2", lambda d, s: d.ellipse([170 * s, 858 * s, 330 * s, 884 * s], fill=255))
+        dolgu = "#b8461f" if ad == "cay" else "#d6e9ee"
+        k.parca("#eef6f8", lambda d, s: d.polygon(k.P([(215, 730), (285, 730), (270, 800), (285, 865), (215, 865), (230, 800)]), fill=255))
+        k.parca(dolgu, lambda d, s: d.polygon(k.P([(219, 748), (281, 748), (267, 800), (281, 860), (219, 860), (233, 800)]), fill=255), golge=False)
+        k.cizgi("#ffffff", lambda d, s, c: d.line([(226 * s, 755 * s), (236 * s, 850 * s)], fill=c, width=3 * s))
+    elif ad == "cam":  # dükkân camı: çerçeve + yarı saydam cam (arkası görünür)
+        def cerceve(d, s):
+            d.rectangle([40 * s, 160 * s, 460 * s, 880 * s], fill=255)
+            d.rectangle([62 * s, 182 * s, 438 * s, 858 * s], fill=0)
+        k.parca("#6a4a30", cerceve)
+        cam = Image.new("RGBA", k.img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(cam).rectangle([62 * k.s, 182 * k.s, 438 * k.s, 858 * k.s], fill=(200, 228, 232, 70))
+        ImageDraw.Draw(cam).polygon([(90 * k.s, 182 * k.s), (160 * k.s, 182 * k.s), (90 * k.s, 330 * k.s)], fill=(255, 255, 255, 90))
+        k.img.alpha_composite(cam)
     return k.sonuc()
 
 
