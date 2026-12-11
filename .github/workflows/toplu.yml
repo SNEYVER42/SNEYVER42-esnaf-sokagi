@@ -1,0 +1,34 @@
+name: toplu_uret
+on:
+  push:
+    paths: ["paketler/*.json"]
+  workflow_dispatch:
+    inputs:
+      paket: {description: "paketler/ altındaki dosya adı (örn: b16_b20.json)", required: true}
+permissions:
+  contents: write
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Araçlar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q numpy pillow opencv-python-headless
+      - name: Paketleri bul
+        id: p
+        run: |
+          if [ -n "${{ github.event.inputs.paket }}" ]; then echo "list=paketler/${{ github.event.inputs.paket }}" >> $GITHUB_OUTPUT
+          else echo "list=$(git diff --name-only HEAD~1 HEAD -- paketler | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+      - name: Seslendir ve render al
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 scripts/toplu_uret.py ${{ steps.p.outputs.list }}
+      - name: Kaydet
+        run: |
+          git config user.name "esnaf-toplu" && git config user.email "actions@github.com"
+          git add bolumler final paylasim/kuyruk.json && git commit -m "toplu üretim" || exit 0
+          git pull -q --rebase && git push
