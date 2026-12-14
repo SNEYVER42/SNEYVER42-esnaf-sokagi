@@ -1,0 +1,1074 @@
+{
+ "ad": "b25_sira_kimde",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "SIRA KİMDE?",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 25"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Cemil, sıra bende. Torunum gelecek.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Sandalyede bir çanta...",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_nermin.mp3",
+   "kelimeler": [
+    [
+     "Cemil,",
+     0.16,
+     0.72
+    ],
+    [
+     "sıra",
+     0.88,
+     1.04
+    ],
+    [
+     "bende.",
+     1.12,
+     1.72
+    ],
+    [
+     "Torunum",
+     1.92,
+     2.24
+    ],
+    [
+     "gelecek.",
+     2.32,
+     3.12
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.48,
+     0.48
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Nermin, ben senden önce geldim.",
+   "bosluk": 0.25,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Nermin,",
+     0.16,
+     0.64
+    ],
+    [
+     "ben",
+     1.04,
+     1.2
+    ],
+    [
+     "senden",
+     1.28,
+     1.6
+    ],
+    [
+     "önce",
+     1.64,
+     1.84
+    ],
+    [
+     "geldim.",
+     1.92,
+     2.56
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ama çantam senden önce geldi.",
+   "bosluk": 0.25,
+   "ses": "ses/03_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ama",
+     0.08,
+     0.4
+    ],
+    [
+     "çantam",
+     0.64,
+     1.04
+    ],
+    [
+     "senden",
+     1.12,
+     1.44
+    ],
+    [
+     "önce",
+     1.48,
+     1.68
+    ],
+    [
+     "geldi.",
+     1.76,
+     2.56
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.48,
+     0.48
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "O çanta senin değil ki.",
+   "bosluk": 0.25,
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "çanta",
+     0.24,
+     0.56
+    ],
+    [
+     "senin",
+     0.64,
+     0.88
+    ],
+    [
+     "değil",
+     0.96,
+     1.12
+    ],
+    [
+     "ki.",
+     1.2,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kimin peki?",
+   "bosluk": 0.25,
+   "ses": "ses/05_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kimin",
+     0.16,
+     0.48
+    ],
+    [
+     "peki?",
+     0.56,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.78,
+     0.78
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Arkadaşlar, sıra çantanın.",
+   "bosluk": 0.25,
+   "ses": "ses/06_cemil.mp3",
+   "kelimeler": [
+    [
+     "Arkadaşlar,",
+     0.16,
+     1.04
+    ],
+    [
+     "sıra",
+     1.12,
+     1.36
+    ],
+    [
+     "çantanın.",
+     1.4,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Çanta tıraş mı olacak?",
+   "bosluk": 0.25,
+   "ses": "ses/07_hayri.mp3",
+   "kelimeler": [
+    [
+     "Çanta",
+     0.16,
+     0.48
+    ],
+    [
+     "tıraş",
+     0.56,
+     0.84
+    ],
+    [
+     "mı",
+     0.88,
+     0.96
+    ],
+    [
+     "olacak?",
+     1.04,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.78,
+     0.78
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Hayat dersi usta: sıra yer tutanındır.",
+   "bosluk": 0.25,
+   "ses": "ses/08_cemil.mp3",
+   "kelimeler": [
+    [
+     "Hayat",
+     0.08,
+     0.32
+    ],
+    [
+     "dersi",
+     0.4,
+     0.72
+    ],
+    [
+     "usta:",
+     0.92,
+     1.4
+    ],
+    [
+     "sıra",
+     1.68,
+     2.0
+    ],
+    [
+     "yer",
+     2.16,
+     2.32
+    ],
+    [
+     "tutanındır.",
+     2.4,
+     3.28
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O zaman ben de atkımı koyuyorum.",
+   "bosluk": 0.25,
+   "ses": "ses/09_nermin.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.2,
+     0.56
+    ],
+    [
+     "ben",
+     0.8,
+     0.96
+    ],
+    [
+     "de",
+     1.04,
+     1.12
+    ],
+    [
+     "atkımı",
+     1.24,
+     1.52
+    ],
+    [
+     "koyuyorum.",
+     1.6,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.48,
+     0.48
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Ben de defterimi.",
+   "bosluk": 0.25,
+   "ses": "ses/10_hayri.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.24,
+     0.4
+    ],
+    [
+     "de",
+     0.48,
+     0.56
+    ],
+    [
+     "defterimi.",
+     0.68,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Çanta... kıpırdıyor.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Çantadan Paşa çıktı!",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/11_cemil.mp3",
+   "kelimeler": [
+    [
+     "Çanta...",
+     0.16,
+     1.04
+    ],
+    [
+     "kıpırdıyor.",
+     1.12,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Paşa! Sabahtan beri orada mıymış?",
+   "bosluk": 0.25,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Paşa!",
+     0.08,
+     0.76
+    ],
+    [
+     "Sabahtan",
+     0.96,
+     1.44
+    ],
+    [
+     "beri",
+     1.52,
+     1.68
+    ],
+    [
+     "orada",
+     1.76,
+     2.0
+    ],
+    [
+     "mıymış?",
+     2.08,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.48,
+     0.48
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "En önden o gelmiş.",
+   "bosluk": 0.25,
+   "ses": "ses/13_hayri.mp3",
+   "kelimeler": [
+    [
+     "En",
+     0.08,
+     0.24
+    ],
+    [
+     "önden",
+     0.28,
+     0.64
+    ],
+    [
+     "o",
+     0.72,
+     0.8
+    ],
+    [
+     "gelmiş.",
+     0.92,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.78,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.78
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Dağılın, sıra Paşa'da. Ense tıraşı istemedi, sadece bıyıkları düzelteceğiz.",
+   "bosluk": 0.6,
+   "ses": "ses/14_cemil.mp3",
+   "kelimeler": [
+    [
+     "Dağılın,",
+     0.16,
+     0.72
+    ],
+    [
+     "sıra",
+     0.88,
+     1.04
+    ],
+    [
+     "Paşa'da.",
+     1.12,
+     1.84
+    ],
+    [
+     "Ense",
+     2.08,
+     2.4
+    ],
+    [
+     "tıraşı",
+     2.44,
+     2.72
+    ],
+    [
+     "istemedi,",
+     2.84,
+     3.48
+    ],
+    [
+     "sadece",
+     3.68,
+     4.08
+    ],
+    [
+     "bıyıkları",
+     4.12,
+     4.48
+    ],
+    [
+     "düzelteceğiz.",
+     4.56,
+     5.52
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.48,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Muhtarlik Seçi̇mi̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06
+}

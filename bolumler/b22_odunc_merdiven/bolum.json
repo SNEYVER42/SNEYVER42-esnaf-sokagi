@@ -1,0 +1,1127 @@
+{
+ "ad": "b22_odunc_merdiven",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "ÖDÜNÇ MERDİVEN",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 22"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta! Paşa tentede kaldı, merdiven lazım!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Paşa tentede kaldı!",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Usta!",
+     0.137,
+     0.56
+    ],
+    [
+     "Paşa",
+     0.72,
+     0.96
+    ],
+    [
+     "tentede",
+     1.04,
+     1.44
+    ],
+    [
+     "kaldı,",
+     1.52,
+     1.96
+    ],
+    [
+     "merdiven",
+     2.08,
+     2.48
+    ],
+    [
+     "lazım!",
+     2.56,
+     3.28
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Var. Arkada duruyor.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Var.",
+     0.24,
+     0.64
+    ],
+    [
+     "Arkada",
+     1.12,
+     1.52
+    ],
+    [
+     "duruyor.",
+     1.6,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Ver usta, acil!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/03_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Ver",
+     0.08,
+     0.32
+    ],
+    [
+     "usta,",
+     0.48,
+     1.04
+    ],
+    [
+     "acil!",
+     1.2,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Veririm. Deftere yazıyorum.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "Veririm.",
+     0.24,
+     0.8
+    ],
+    [
+     "Deftere",
+     1.2,
+     1.6
+    ],
+    [
+     "yazıyorum.",
+     1.653,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Merdiven de mi veresiye?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/05_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Merdiven",
+     0.16,
+     0.64
+    ],
+    [
+     "de",
+     0.68,
+     0.72
+    ],
+    [
+     "mi",
+     0.8,
+     0.88
+    ],
+    [
+     "veresiye?",
+     0.96,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Dur! O merdivenin yarısı benim.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "Dur!",
+     0.16,
+     0.48
+    ],
+    [
+     "O",
+     0.8,
+     0.88
+    ],
+    [
+     "merdivenin",
+     1.0,
+     1.44
+    ],
+    [
+     "yarısı",
+     1.52,
+     1.84
+    ],
+    [
+     "benim.",
+     1.92,
+     2.56
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Nermin, merdiven benim.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/07_hayri.mp3",
+   "kelimeler": [
+    [
+     "Nermin,",
+     0.16,
+     0.96
+    ],
+    [
+     "merdiven",
+     1.04,
+     1.44
+    ],
+    [
+     "benim.",
+     1.52,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Üst basamaklar benim. Geçen yıl tamir ettirdim.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Üst",
+     0.08,
+     0.24
+    ],
+    [
+     "basamaklar",
+     0.36,
+     0.96
+    ],
+    [
+     "benim.",
+     1.08,
+     1.56
+    ],
+    [
+     "Geçen",
+     1.76,
+     2.08
+    ],
+    [
+     "yıl",
+     2.12,
+     2.24
+    ],
+    [
+     "tamir",
+     2.36,
+     2.56
+    ],
+    [
+     "ettirdim.",
+     2.64,
+     3.36
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla, kedi düşecek!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/09_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.6
+    ],
+    [
+     "kedi",
+     0.72,
+     0.96
+    ],
+    [
+     "düşecek!",
+     1.04,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Basamak başı beş lira. Üst beş basamak benim.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Basamak",
+     0.08,
+     0.48
+    ],
+    [
+     "başı",
+     0.56,
+     0.8
+    ],
+    [
+     "beş",
+     0.88,
+     1.12
+    ],
+    [
+     "lira.",
+     1.2,
+     1.52
+    ],
+    [
+     "Üst",
+     1.92,
+     2.16
+    ],
+    [
+     "beş",
+     2.24,
+     2.44
+    ],
+    [
+     "basamak",
+     2.48,
+     2.96
+    ],
+    [
+     "benim.",
+     3.04,
+     3.6
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla... Paşa indi. Ben kaldım.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Basamak başı 5 TL",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/11_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla...",
+     0.16,
+     1.12
+    ],
+    [
+     "Paşa",
+     1.2,
+     1.44
+    ],
+    [
+     "indi.",
+     1.64,
+     2.08
+    ],
+    [
+     "Ben",
+     2.32,
+     2.48
+    ],
+    [
+     "kaldım.",
+     2.56,
+     3.2
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Merdiveni Nermin'e verdim, kirası bitti.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/12_hayri.mp3",
+   "kelimeler": [
+    [
+     "Merdiveni",
+     0.16,
+     0.72
+    ],
+    [
+     "Nermin'e",
+     0.76,
+     1.12
+    ],
+    [
+     "verdim,",
+     1.2,
+     2.0
+    ],
+    [
+     "kirası",
+     2.08,
+     2.48
+    ],
+    [
+     "bitti.",
+     2.613,
+     3.2
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla, indir beni!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/13_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.6
+    ],
+    [
+     "indir",
+     0.72,
+     1.04
+    ],
+    [
+     "beni!",
+     1.12,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.65,
+     "olcek": 0.65,
+     "yukari": 0.3
+    },
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.8
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Çıkış bedavaydı Yusuf. İniş tarifesi akşamüstüne denk geldi, yüzde elli zamlı.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "ses": "ses/14_nermin.mp3",
+   "kelimeler": [
+    [
+     "Çıkış",
+     0.08,
+     0.4
+    ],
+    [
+     "bedavaydı",
+     0.48,
+     1.04
+    ],
+    [
+     "Yusuf.",
+     1.12,
+     1.72
+    ],
+    [
+     "İniş",
+     1.92,
+     2.2
+    ],
+    [
+     "tarifesi",
+     2.24,
+     2.8
+    ],
+    [
+     "akşamüstüne",
+     2.88,
+     3.44
+    ],
+    [
+     "denk",
+     3.52,
+     3.72
+    ],
+    [
+     "geldi,",
+     3.76,
+     4.4
+    ],
+    [
+     "yüzde",
+     4.44,
+     4.72
+    ],
+    [
+     "elli",
+     4.84,
+     4.96
+    ],
+    [
+     "zamlı.",
+     5.04,
+     5.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Fatura Geldi̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_sokak.mp3",
+ "fon_ses": 0.06
+}

@@ -1,0 +1,909 @@
+{
+ "ad": "b30_kar_kureme",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "KAR KÜREME",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 30"
+ },
+ "beats": [
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Yusuf! Kapının önü kapanmış!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Kapının önü: kar duvarı ❄",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_hayri.mp3",
+   "kelimeler": [
+    [
+     "Yusuf!",
+     0.08,
+     0.64
+    ],
+    [
+     "Kapının",
+     0.8,
+     1.12
+    ],
+    [
+     "önü",
+     1.2,
+     1.36
+    ],
+    [
+     "kapanmış!",
+     1.467,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta, küreğim hazır!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/02_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.137,
+     0.56
+    ],
+    [
+     "küreğim",
+     0.72,
+     1.04
+    ],
+    [
+     "hazır!",
+     1.12,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Aferin. Kür bakalım.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/03_hayri.mp3",
+   "kelimeler": [
+    [
+     "Aferin.",
+     0.16,
+     0.72
+    ],
+    [
+     "Kür",
+     1.12,
+     1.28
+    ],
+    [
+     "bakalım.",
+     1.36,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Kaç para?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/04_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Kaç",
+     0.16,
+     0.36
+    ],
+    [
+     "para?",
+     0.4,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Deftere yazarım.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/05_hayri.mp3",
+   "kelimeler": [
+    [
+     "Deftere",
+     0.24,
+     0.64
+    ],
+    [
+     "yazarım.",
+     0.68,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta, kar küreme nakit iştir.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/06_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.08,
+     0.68
+    ],
+    [
+     "kar",
+     0.88,
+     1.04
+    ],
+    [
+     "küreme",
+     1.12,
+     1.52
+    ],
+    [
+     "nakit",
+     1.76,
+     2.0
+    ],
+    [
+     "iştir.",
+     2.08,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kar da veresiye yağdı, ben de veresiye öderim.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/07_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kar",
+     0.16,
+     0.32
+    ],
+    [
+     "da",
+     0.4,
+     0.48
+    ],
+    [
+     "veresiye",
+     0.6,
+     1.04
+    ],
+    [
+     "yağdı,",
+     1.12,
+     1.6
+    ],
+    [
+     "ben",
+     2.0,
+     2.16
+    ],
+    [
+     "de",
+     2.2,
+     2.24
+    ],
+    [
+     "veresiye",
+     2.32,
+     2.72
+    ],
+    [
+     "öderim.",
+     2.8,
+     3.36
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Peki. Başlıyorum.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/08_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Peki.",
+     0.08,
+     0.84
+    ],
+    [
+     "Başlıyorum.",
+     1.12,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Yusuf, kar nereye gidiyor?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Kar ➜ Cemil'in kapısına",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_hayri.mp3",
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.08,
+     0.64
+    ],
+    [
+     "kar",
+     0.8,
+     1.04
+    ],
+    [
+     "nereye",
+     1.08,
+     1.36
+    ],
+    [
+     "gidiyor?",
+     1.44,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Cemil abinin önüne.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/10_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Cemil",
+     0.16,
+     0.4
+    ],
+    [
+     "abinin",
+     0.48,
+     0.8
+    ],
+    [
+     "önüne.",
+     0.88,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Bu küremek değil, taşımak!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/11_hayri.mp3",
+   "kelimeler": [
+    [
+     "Bu",
+     0.08,
+     0.16
+    ],
+    [
+     "küremek",
+     0.24,
+     0.64
+    ],
+    [
+     "değil,",
+     0.72,
+     1.24
+    ],
+    [
+     "taşımak!",
+     1.36,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Sizin önünüz temiz mi?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/12_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Sizin",
+     0.16,
+     0.48
+    ],
+    [
+     "önünüz",
+     0.56,
+     0.96
+    ],
+    [
+     "temiz",
+     1.04,
+     1.36
+    ],
+    [
+     "mi?",
+     1.44,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Temiz.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/13_hayri.mp3",
+   "kelimeler": [
+    [
+     "Temiz.",
+     0.16,
+     0.96
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta, belediye gelene kadar kar senin değil Cemil abinin derdi. Bana sadece nakliye yaz.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "ses": "ses/14_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.08,
+     0.68
+    ],
+    [
+     "belediye",
+     0.88,
+     1.28
+    ],
+    [
+     "gelene",
+     1.36,
+     1.6
+    ],
+    [
+     "kadar",
+     1.68,
+     1.92
+    ],
+    [
+     "kar",
+     2.08,
+     2.24
+    ],
+    [
+     "senin",
+     2.32,
+     2.64
+    ],
+    [
+     "değil",
+     2.68,
+     2.88
+    ],
+    [
+     "Cemil",
+     2.92,
+     3.2
+    ],
+    [
+     "abinin",
+     3.36,
+     3.6
+    ],
+    [
+     "derdi.",
+     3.68,
+     4.4
+    ],
+    [
+     "Bana",
+     4.44,
+     4.64
+    ],
+    [
+     "sadece",
+     4.72,
+     5.12
+    ],
+    [
+     "nakliye",
+     5.24,
+     5.52
+    ],
+    [
+     "yaz.",
+     5.6,
+     6.16
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Saat Kaç?!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kar.mp3",
+ "fon_ses": 0.06
+}
