@@ -1,0 +1,1327 @@
+{
+ "ad": "b18_bes_yildiz",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_kafe.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "BEŞ YILDIZ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 18"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "telefon"
+    },
+    {
+     "id": "nermin",
+     "x": [
+      0.95,
+      0.72
+     ],
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/01_zeynep.mp3",
+   "metin": "Abla, Google'da yorum yazar mısın?",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.56
+    ],
+    [
+     "Google'da",
+     0.96,
+     1.36
+    ],
+    [
+     "yorum",
+     1.4,
+     1.6
+    ],
+    [
+     "yazar",
+     1.64,
+     1.92
+    ],
+    [
+     "mısın?",
+     1.96,
+     2.64
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true,
+     "poz": "gozluk"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/02_nermin.mp3",
+   "metin": "Ne vereceksin?",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "vereceksin?",
+     0.32,
+     1.36
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/03_zeynep.mp3",
+   "metin": "Kahve ısmarlarım.",
+   "kelimeler": [
+    [
+     "Kahve",
+     0.08,
+     0.4
+    ],
+    [
+     "ısmarlarım.",
+     0.48,
+     1.44
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/04_nermin.mp3",
+   "metin": "Beş yıldız, beş kahve.",
+   "kelimeler": [
+    [
+     "Beş",
+     0.217,
+     0.32
+    ],
+    [
+     "yıldız,",
+     0.4,
+     1.0
+    ],
+    [
+     "beş",
+     1.12,
+     1.32
+    ],
+    [
+     "kahve.",
+     1.36,
+     2.0
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/05_zeynep.mp3",
+   "metin": "Abla, yıldız taneyle olmaz!",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.76
+    ],
+    [
+     "yıldız",
+     0.96,
+     1.36
+    ],
+    [
+     "taneyle",
+     1.4,
+     1.84
+    ],
+    [
+     "olmaz!",
+     1.92,
+     2.72
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.6,
+     0.6
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/06_nermin.mp3",
+   "metin": "Pazarlıkta her şey taneyle olur. Dört yıldız, dört kahve.",
+   "kelimeler": [
+    [
+     "Pazarlıkta",
+     0.08,
+     0.8
+    ],
+    [
+     "her",
+     0.92,
+     1.04
+    ],
+    [
+     "şey",
+     1.12,
+     1.36
+    ],
+    [
+     "taneyle",
+     1.44,
+     1.92
+    ],
+    [
+     "olur.",
+     2.0,
+     2.52
+    ],
+    [
+     "Dört",
+     2.72,
+     2.96
+    ],
+    [
+     "yıldız,",
+     3.04,
+     3.76
+    ],
+    [
+     "dört",
+     3.8,
+     4.0
+    ],
+    [
+     "kahve.",
+     4.08,
+     4.72
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/07_zeynep.mp3",
+   "metin": "Peki, üç kahve.",
+   "kelimeler": [
+    [
+     "Peki,",
+     0.08,
+     0.88
+    ],
+    [
+     "üç",
+     1.12,
+     1.36
+    ],
+    [
+     "kahve.",
+     1.44,
+     2.08
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/08_nermin.mp3",
+   "metin": "Üç yıldız.",
+   "kelimeler": [
+    [
+     "Üç",
+     0.16,
+     0.32
+    ],
+    [
+     "yıldız.",
+     0.4,
+     1.12
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/09_zeynep.mp3",
+   "metin": "Abla, üç yıldız beni batırır!",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.88
+    ],
+    [
+     "üç",
+     0.96,
+     1.12
+    ],
+    [
+     "yıldız",
+     1.16,
+     1.44
+    ],
+    [
+     "beni",
+     1.52,
+     1.68
+    ],
+    [
+     "batırır!",
+     1.8,
+     2.64
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/10_nermin.mp3",
+   "metin": "O zaman beş kahve.",
+   "kelimeler": [
+    [
+     "O",
+     0.16,
+     0.24
+    ],
+    [
+     "zaman",
+     0.48,
+     0.88
+    ],
+    [
+     "beş",
+     0.96,
+     1.2
+    ],
+    [
+     "kahve.",
+     1.28,
+     2.08
+    ]
+   ],
+   "bosluk": 0.4
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true,
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/11_nermin.mp3",
+   "metin": "Kahvesi güzel, kızı tatlı...",
+   "kelimeler": [
+    [
+     "Kahvesi",
+     0.16,
+     0.72
+    ],
+    [
+     "güzel,",
+     0.8,
+     1.64
+    ],
+    [
+     "kızı",
+     1.84,
+     2.08
+    ],
+    [
+     "tatlı...",
+     2.24,
+     3.04
+    ]
+   ],
+   "bosluk": 0.2,
+   "kart": {
+    "metin": "★★★★★ Kahvesi güzel, kızı tatlı",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true,
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/12_zeynep.mp3",
+   "metin": "Çok güzel abla!",
+   "kelimeler": [
+    [
+     "Çok",
+     0.08,
+     0.32
+    ],
+    [
+     "güzel",
+     0.4,
+     0.72
+    ],
+    [
+     "abla!",
+     0.8,
+     1.52
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/13_nermin.mp3",
+   "metin": "...yandaki Nermin Tuhafiye'de yumak yüzde yirmi indirimde.",
+   "kelimeler": [
+    [
+     "...yandaki",
+     0.071,
+     0.48
+    ],
+    [
+     "Nermin",
+     0.56,
+     0.88
+    ],
+    [
+     "Tuhafiye'de",
+     0.96,
+     1.68
+    ],
+    [
+     "yumak",
+     1.76,
+     2.08
+    ],
+    [
+     "yüzde",
+     2.16,
+     2.4
+    ],
+    [
+     "yirmi",
+     2.48,
+     2.68
+    ],
+    [
+     "indirimde.",
+     2.72,
+     3.6
+    ]
+   ],
+   "bosluk": 0.2,
+   "kart": {
+    "metin": "Nermin Tuhafiye: yumakta %20 indirim!",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.5,
+     1.8
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.55,
+     0.52
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/14_zeynep.mp3",
+   "metin": "Abla, kendi reklamını yazdın!",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.68
+    ],
+    [
+     "kendi",
+     0.8,
+     1.12
+    ],
+    [
+     "reklamını",
+     1.2,
+     1.6
+    ],
+    [
+     "yazdın!",
+     1.64,
+     2.4
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/15_nermin.mp3",
+   "metin": "Yorum serbest, kızım.",
+   "kelimeler": [
+    [
+     "Yorum",
+     0.16,
+     0.4
+    ],
+    [
+     "serbest,",
+     0.48,
+     1.16
+    ],
+    [
+     "kızım.",
+     1.28,
+     1.92
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/16_zeynep.mp3",
+   "metin": "Sil şunu!",
+   "kelimeler": [
+    [
+     "Sil",
+     0.16,
+     0.4
+    ],
+    [
+     "şunu!",
+     0.44,
+     1.12
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.6,
+     0.6
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/17_nermin.mp3",
+   "metin": "Silmek ayrı ücret. İki kahve.",
+   "kelimeler": [
+    [
+     "Silmek",
+     0.16,
+     0.64
+    ],
+    [
+     "ayrı",
+     0.72,
+     0.96
+    ],
+    [
+     "ücret.",
+     1.04,
+     1.72
+    ],
+    [
+     "İki",
+     1.92,
+     2.08
+    ],
+    [
+     "kahve.",
+     2.16,
+     2.88
+    ]
+   ],
+   "bosluk": 0.4
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "poz": "telefon"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/18_zeynep.mp3",
+   "metin": "Abla... yorumuna on kişi faydalı demiş.",
+   "kelimeler": [
+    [
+     "Abla...",
+     0.08,
+     0.96
+    ],
+    [
+     "yorumuna",
+     1.0,
+     1.52
+    ],
+    [
+     "on",
+     1.6,
+     1.76
+    ],
+    [
+     "kişi",
+     1.84,
+     2.08
+    ],
+    [
+     "faydalı",
+     2.12,
+     2.52
+    ],
+    [
+     "demiş.",
+     2.56,
+     3.28
+    ]
+   ],
+   "bosluk": 0.2,
+   "kart": {
+    "metin": "Yorum: 10 kişi faydalı buldu",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.7
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.6,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/19_nermin.mp3",
+   "metin": "Görüyor musun? Beş yıldızı bana vermişler kızım. Sen dükkânı devret.",
+   "kelimeler": [
+    [
+     "Görüyor",
+     0.16,
+     0.64
+    ],
+    [
+     "musun?",
+     0.76,
+     1.24
+    ],
+    [
+     "Beş",
+     1.44,
+     1.6
+    ],
+    [
+     "yıldızı",
+     1.68,
+     2.04
+    ],
+    [
+     "bana",
+     2.08,
+     2.32
+    ],
+    [
+     "vermişler",
+     2.4,
+     2.88
+    ],
+    [
+     "kızım.",
+     2.96,
+     3.48
+    ],
+    [
+     "Sen",
+     3.68,
+     3.84
+    ],
+    [
+     "dükkânı",
+     3.92,
+     4.24
+    ],
+    [
+     "devret.",
+     4.32,
+     5.04
+    ]
+   ],
+   "bosluk": 0.6
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.4,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8,
+     "poz": "telefon"
+    },
+    {
+     "id": "cemil",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Konum at!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}
