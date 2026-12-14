@@ -25,7 +25,7 @@ jobs:
           else echo "list=$(git diff --name-only HEAD~1 HEAD -- paketler | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
       - name: Seslendir ve render al
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.YENI }}
         run: python3 scripts/toplu_uret.py ${{ steps.p.outputs.list }}
       - name: Kaydet
         run: |
