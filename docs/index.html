@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Esnaf Sokağı Videoları</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#f4ead8;color:#3b2516}
+h1{margin:0;padding:18px 16px 4px;font-size:22px}
+#ozet{padding:0 16px 12px;font-size:14px;opacity:.75}
+#liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;padding:0 16px 24px}
+.k{background:#fffaf0;border-radius:12px;box-shadow:0 1px 4px #0002;overflow:hidden}
+video{width:100%;aspect-ratio:9/16;background:#2a1a10;display:block}
+.b{padding:10px}.t{font-weight:700;font-size:15px}
+.d{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:9px;font-size:12px;color:#fff}
+.paylasildi{background:#5b8c51}.planli{background:#c98a2b}.sira{background:#8a7a6a}
+.a{font-size:12px;margin-top:6px;white-space:pre-wrap;opacity:.8;max-height:4.5em;overflow:hidden}
+</style></head><body>
+<h1>Esnaf Sokağı Videoları</h1><div id="ozet">Yükleniyor…</div><div id="liste"></div>
+<script>
+const R="https://raw.githubusercontent.com/SNEYVER42/SNEYVER42-esnaf-sokagi/main/";
+fetch(R+"paylasim/kuyruk.json?"+Date.now()).then(r=>r.json()).then(k=>{
+  const L=document.getElementById("liste"),say={paylasildi:0,planli:0,sira:0};
+  k.forEach(v=>{
+    const ad=v.dosya.replace("final/","").replace(".mp4",""),no=+ad.slice(1,3);
+    const durum=v.paylasildi?["paylasildi","Paylaşıldı "+(v.tarih||"")]:v.planlandi?["planli","Planlı "+v.planlandi]:["sira","Sırada"+(v.tarih?" ("+v.tarih+" sonrası)":"")];
+    say[durum[0]]++;
+    const baslik=ad.slice(4).replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase());
+    const d=document.createElement("div");d.className="k";
+    d.innerHTML=`<video controls preload="none" playsinline src="${R+v.dosya}"></video><div class="b"><div class="t">${no}. ${baslik}</div><span class="d ${durum[0]}">${durum[1]}</span><div class="a"></div></div>`;
+    d.querySelector(".a").textContent=v.aciklama.split("\n")[0];
+    L.appendChild(d);
+  });
+  document.getElementById("ozet").textContent=`${k.length} video · ${say.paylasildi} paylaşıldı · ${say.planli} planlı · ${say.sira} sırada`;
+}).catch(e=>document.getElementById("ozet").textContent="Yüklenemedi: "+e);
+</script></body></html>
