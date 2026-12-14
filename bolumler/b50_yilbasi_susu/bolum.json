@@ -1,0 +1,866 @@
+{
+ "ad": "b50_yilbasi_susu",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "YILBAŞI SÜSÜ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 50"
+ },
+ "beats": [
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hayri amca, yılbaşı süsü getirdim!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YILBAŞI SÜSÜ 🎄",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.08,
+     0.32
+    ],
+    [
+     "amca,",
+     0.4,
+     0.88
+    ],
+    [
+     "yılbaşı",
+     1.04,
+     1.44
+    ],
+    [
+     "süsü",
+     1.48,
+     1.68
+    ],
+    [
+     "getirdim!",
+     1.76,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Bakkalda süs olmaz kızım.",
+   "bosluk": 0.25,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Bakkalda",
+     0.24,
+     0.72
+    ],
+    [
+     "süs",
+     0.8,
+     0.96
+    ],
+    [
+     "olmaz",
+     1.04,
+     1.36
+    ],
+    [
+     "kızım.",
+     1.44,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Biraz ışık, biraz renk.",
+   "bosluk": 0.25,
+   "ses": "ses/03_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Biraz",
+     0.08,
+     0.4
+    ],
+    [
+     "ışık,",
+     0.48,
+     1.04
+    ],
+    [
+     "biraz",
+     1.44,
+     1.76
+    ],
+    [
+     "renk.",
+     1.92,
+     2.48
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Elektriği kim ödeyecek?",
+   "bosluk": 0.25,
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "Elektriği",
+     0.08,
+     0.56
+    ],
+    [
+     "kim",
+     0.64,
+     0.8
+    ],
+    [
+     "ödeyecek?",
+     0.84,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Pille çalışıyor.",
+   "bosluk": 0.25,
+   "ses": "ses/05_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Pille",
+     0.16,
+     0.4
+    ],
+    [
+     "çalışıyor.",
+     0.56,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Pili kim alacak?",
+   "bosluk": 0.25,
+   "ses": "ses/06_hayri.mp3",
+   "kelimeler": [
+    [
+     "Pili",
+     0.08,
+     0.32
+    ],
+    [
+     "kim",
+     0.4,
+     0.48
+    ],
+    [
+     "alacak?",
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Senin raftan aldım.",
+   "bosluk": 0.25,
+   "ses": "ses/07_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Senin",
+     0.24,
+     0.48
+    ],
+    [
+     "raftan",
+     0.56,
+     0.88
+    ],
+    [
+     "aldım.",
+     0.96,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Benim pilimi mi?",
+   "bosluk": 0.25,
+   "ses": "ses/08_hayri.mp3",
+   "kelimeler": [
+    [
+     "Benim",
+     0.16,
+     0.4
+    ],
+    [
+     "pilimi",
+     0.48,
+     0.8
+    ],
+    [
+     "mi?",
+     0.92,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Deftere yazdım amca.",
+   "bosluk": 0.25,
+   "ses": "ses/09_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Deftere",
+     0.16,
+     0.56
+    ],
+    [
+     "yazdım",
+     0.6,
+     0.96
+    ],
+    [
+     "amca.",
+     1.08,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Bak sen. Öğrenmişsin.",
+   "bosluk": 0.25,
+   "ses": "ses/10_hayri.mp3",
+   "kelimeler": [
+    [
+     "Bak",
+     0.16,
+     0.4
+    ],
+    [
+     "sen.",
+     0.6,
+     1.0
+    ],
+    [
+     "Öğrenmişsin.",
+     1.2,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Işıklar yandı! Ne güzel oldu!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Her yanıp sönme: 1 pil",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/11_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Işıklar",
+     0.137,
+     0.48
+    ],
+    [
+     "yandı!",
+     0.56,
+     1.12
+    ],
+    [
+     "Ne",
+     1.28,
+     1.36
+    ],
+    [
+     "güzel",
+     1.44,
+     1.68
+    ],
+    [
+     "oldu!",
+     1.76,
+     2.56
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Güzel oldu. Ama ışık her yanıp söndüğünde bir pil gidiyor. Yeni yılın ilk borcu senden Zeynep.",
+   "bosluk": 0.6,
+   "ses": "ses/12_hayri.mp3",
+   "kelimeler": [
+    [
+     "Güzel",
+     0.08,
+     0.4
+    ],
+    [
+     "oldu.",
+     0.48,
+     0.88
+    ],
+    [
+     "Ama",
+     1.36,
+     1.6
+    ],
+    [
+     "ışık",
+     1.84,
+     2.16
+    ],
+    [
+     "her",
+     2.24,
+     2.4
+    ],
+    [
+     "yanıp",
+     2.48,
+     2.64
+    ],
+    [
+     "söndüğünde",
+     2.72,
+     3.28
+    ],
+    [
+     "bir",
+     3.36,
+     3.44
+    ],
+    [
+     "pil",
+     3.52,
+     3.68
+    ],
+    [
+     "gidiyor.",
+     3.76,
+     4.44
+    ],
+    [
+     "Yeni",
+     4.72,
+     4.88
+    ],
+    [
+     "yılın",
+     4.96,
+     5.2
+    ],
+    [
+     "ilk",
+     5.28,
+     5.44
+    ],
+    [
+     "borcu",
+     5.52,
+     5.76
+    ],
+    [
+     "senden",
+     5.84,
+     6.16
+    ],
+    [
+     "Zeynep.",
+     6.24,
+     6.88
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Takip et, sokak devam ediyor!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_bakkal.mp3",
+ "fon_ses": 0.06
+}

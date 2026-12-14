@@ -1,0 +1,806 @@
+{
+ "ad": "b45_kahve_fali",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "KAHVE FALI",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 45"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Zeynep, kahvemin falına bak!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "FAL: BEDAVA (KAHVE HARİÇ)",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_nermin.mp3",
+   "kelimeler": [
+    [
+     "Zeynep,",
+     0.16,
+     0.76
+    ],
+    [
+     "kahvemin",
+     0.88,
+     1.28
+    ],
+    [
+     "falına",
+     1.36,
+     1.68
+    ],
+    [
+     "bak!",
+     1.76,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abla, ben fal bakmam.",
+   "bosluk": 0.25,
+   "ses": "ses/02_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.8
+    ],
+    [
+     "ben",
+     0.88,
+     1.04
+    ],
+    [
+     "fal",
+     1.12,
+     1.28
+    ],
+    [
+     "bakmam.",
+     1.4,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Bir kere bak.",
+   "bosluk": 0.25,
+   "ses": "ses/03_nermin.mp3",
+   "kelimeler": [
+    [
+     "Bir",
+     0.16,
+     0.24
+    ],
+    [
+     "kere",
+     0.32,
+     0.56
+    ],
+    [
+     "bak.",
+     0.64,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Peki... Bir yol görüyorum.",
+   "bosluk": 0.25,
+   "ses": "ses/04_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Peki...",
+     0.08,
+     1.28
+    ],
+    [
+     "Bir",
+     1.52,
+     1.6
+    ],
+    [
+     "yol",
+     1.68,
+     1.84
+    ],
+    [
+     "görüyorum.",
+     1.92,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Yolculuk mu var?",
+   "bosluk": 0.25,
+   "ses": "ses/05_nermin.mp3",
+   "kelimeler": [
+    [
+     "Yolculuk",
+     0.08,
+     0.56
+    ],
+    [
+     "mu",
+     0.64,
+     0.72
+    ],
+    [
+     "var?",
+     0.8,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hayır, sokağın yolu.",
+   "bosluk": 0.25,
+   "ses": "ses/06_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hayır,",
+     0.16,
+     0.72
+    ],
+    [
+     "sokağın",
+     1.2,
+     1.68
+    ],
+    [
+     "yolu.",
+     1.76,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Başka?",
+   "bosluk": 0.25,
+   "ses": "ses/07_nermin.mp3",
+   "kelimeler": [
+    [
+     "Başka?",
+     0.16,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Bir kuş var.",
+   "bosluk": 0.25,
+   "ses": "ses/08_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Bir",
+     0.24,
+     0.32
+    ],
+    [
+     "kuş",
+     0.48,
+     0.72
+    ],
+    [
+     "var.",
+     0.92,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Haber mi gelecek?",
+   "bosluk": 0.25,
+   "ses": "ses/09_nermin.mp3",
+   "kelimeler": [
+    [
+     "Haber",
+     0.08,
+     0.4
+    ],
+    [
+     "mi",
+     0.48,
+     0.56
+    ],
+    [
+     "gelecek?",
+     0.64,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Haber değil abla, fatura.",
+   "bosluk": 0.25,
+   "ses": "ses/10_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Haber",
+     0.16,
+     0.48
+    ],
+    [
+     "değil",
+     0.56,
+     0.72
+    ],
+    [
+     "abla,",
+     0.8,
+     1.4
+    ],
+    [
+     "fatura.",
+     1.6,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kimin faturası?",
+   "bosluk": 0.25,
+   "ses": "ses/11_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kimin",
+     0.08,
+     0.32
+    ],
+    [
+     "faturası?",
+     0.4,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Bu kahvenin. Fincanın dibinde yazıyor: seksen lira, nakit.",
+   "bosluk": 0.6,
+   "kart": {
+    "metin": "Fincanın dibinde: 80 TL",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/12_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Bu",
+     0.16,
+     0.24
+    ],
+    [
+     "kahvenin.",
+     0.36,
+     1.12
+    ],
+    [
+     "Fincanın",
+     1.36,
+     1.76
+    ],
+    [
+     "dibinde",
+     1.84,
+     2.16
+    ],
+    [
+     "yazıyor:",
+     2.2,
+     2.96
+    ],
+    [
+     "seksen",
+     3.04,
+     3.36
+    ],
+    [
+     "lira,",
+     3.44,
+     3.76
+    ],
+    [
+     "nakit.",
+     4.0,
+     4.64
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Elektri̇k Kesi̇ldi̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kahve.mp3",
+ "fon_ses": 0.06
+}

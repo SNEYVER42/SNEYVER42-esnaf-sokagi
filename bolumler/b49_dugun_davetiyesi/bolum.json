@@ -1,0 +1,871 @@
+{
+ "ad": "b49_dugun_davetiyesi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "DÜĞÜN DAVETİYESİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 49"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla, düğünüm var! Davetiye getirdim!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "DAVETİYE · Gelin: belli değil",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.56
+    ],
+    [
+     "düğünüm",
+     0.64,
+     0.96
+    ],
+    [
+     "var!",
+     1.04,
+     1.4
+    ],
+    [
+     "Davetiye",
+     1.52,
+     2.0
+    ],
+    [
+     "getirdim!",
+     2.12,
+     2.88
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Hayırlı olsun! Kiminle?",
+   "bosluk": 0.25,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Hayırlı",
+     0.08,
+     0.48
+    ],
+    [
+     "olsun!",
+     0.56,
+     1.12
+    ],
+    [
+     "Kiminle?",
+     1.28,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Daha bilmiyorum abla.",
+   "bosluk": 0.25,
+   "ses": "ses/03_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Daha",
+     0.24,
+     0.48
+    ],
+    [
+     "bilmiyorum",
+     0.72,
+     1.2
+    ],
+    [
+     "abla.",
+     1.28,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Gelin yok mu?",
+   "bosluk": 0.25,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "Gelin",
+     0.16,
+     0.48
+    ],
+    [
+     "yok",
+     0.52,
+     0.72
+    ],
+    [
+     "mu?",
+     0.8,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Önce davetiye, sonra gelin.",
+   "bosluk": 0.25,
+   "ses": "ses/05_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Önce",
+     0.16,
+     0.4
+    ],
+    [
+     "davetiye,",
+     0.48,
+     1.44
+    ],
+    [
+     "sonra",
+     1.68,
+     2.0
+    ],
+    [
+     "gelin.",
+     2.08,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Neden?",
+   "bosluk": 0.25,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "Neden?",
+     0.16,
+     0.96
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Takılar önceden toplanırsa düğün kolay olur.",
+   "bosluk": 0.25,
+   "ses": "ses/07_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Takılar",
+     0.08,
+     0.48
+    ],
+    [
+     "önceden",
+     0.64,
+     1.04
+    ],
+    [
+     "toplanırsa",
+     1.12,
+     1.84
+    ],
+    [
+     "düğün",
+     2.16,
+     2.4
+    ],
+    [
+     "kolay",
+     2.48,
+     2.72
+    ],
+    [
+     "olur.",
+     2.8,
+     3.36
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Oğlum, böyle düğün olmaz.",
+   "bosluk": 0.25,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Oğlum,",
+     0.16,
+     0.72
+    ],
+    [
+     "böyle",
+     0.88,
+     1.12
+    ],
+    [
+     "düğün",
+     1.2,
+     1.44
+    ],
+    [
+     "olmaz.",
+     1.52,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla, sen bir bilezik yaz yeter.",
+   "bosluk": 0.25,
+   "ses": "ses/09_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.64
+    ],
+    [
+     "sen",
+     0.96,
+     1.12
+    ],
+    [
+     "bir",
+     1.2,
+     1.28
+    ],
+    [
+     "bilezik",
+     1.32,
+     1.68
+    ],
+    [
+     "yaz",
+     1.76,
+     1.92
+    ],
+    [
+     "yeter.",
+     2.0,
+     2.72
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ben sana bir şey yazayım.",
+   "bosluk": 0.25,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "sana",
+     0.4,
+     0.56
+    ],
+    [
+     "bir",
+     0.64,
+     0.72
+    ],
+    [
+     "şey",
+     0.76,
+     0.88
+    ],
+    [
+     "yazayım.",
+     0.96,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Ne yazdın abla?",
+   "bosluk": 0.25,
+   "ses": "ses/11_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.08,
+     0.16
+    ],
+    [
+     "yazdın",
+     0.24,
+     0.64
+    ],
+    [
+     "abla?",
+     0.72,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "zarf",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kendi adresini. Gelin bulunca gel, bilezik o zaman. Şimdilik bir düğme veriyorum.",
+   "bosluk": 0.6,
+   "kart": {
+    "metin": "Takı: 1 düğme",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kendi",
+     0.08,
+     0.4
+    ],
+    [
+     "adresini.",
+     0.48,
+     1.4
+    ],
+    [
+     "Gelin",
+     1.68,
+     1.92
+    ],
+    [
+     "bulunca",
+     2.0,
+     2.32
+    ],
+    [
+     "gel,",
+     2.4,
+     2.8
+    ],
+    [
+     "bilezik",
+     2.96,
+     3.28
+    ],
+    [
+     "o",
+     3.36,
+     3.4
+    ],
+    [
+     "zaman.",
+     3.44,
+     3.96
+    ],
+    [
+     "Şimdilik",
+     4.16,
+     4.56
+    ],
+    [
+     "bir",
+     4.6,
+     4.64
+    ],
+    [
+     "düğme",
+     4.72,
+     4.96
+    ],
+    [
+     "veriyorum.",
+     5.04,
+     5.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Yilbaşi Süsü!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_tuhafiye.mp3",
+ "fon_ses": 0.06
+}

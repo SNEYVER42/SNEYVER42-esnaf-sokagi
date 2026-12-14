@@ -1,0 +1,811 @@
+{
+ "ad": "b42_indirim_tabelasi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "İNDİRİM TABELASI",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 42"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Abla, camda yüzde elli indirim yazıyor.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "%50 İNDİRİM",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_cemil.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.56
+    ],
+    [
+     "camda",
+     0.72,
+     1.04
+    ],
+    [
+     "yüzde",
+     1.12,
+     1.36
+    ],
+    [
+     "elli",
+     1.44,
+     1.6
+    ],
+    [
+     "indirim",
+     1.68,
+     2.0
+    ],
+    [
+     "yazıyor.",
+     2.04,
+     2.72
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Doğru yazıyor.",
+   "bosluk": 0.25,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Doğru",
+     0.24,
+     0.48
+    ],
+    [
+     "yazıyor.",
+     0.56,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "O zaman şu atkıyı alayım!",
+   "bosluk": 0.25,
+   "ses": "ses/03_cemil.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "zaman",
+     0.16,
+     0.48
+    ],
+    [
+     "şu",
+     0.64,
+     0.72
+    ],
+    [
+     "atkıyı",
+     0.8,
+     1.16
+    ],
+    [
+     "alayım!",
+     1.2,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "İki yüz lira.",
+   "bosluk": 0.25,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "İki",
+     0.16,
+     0.32
+    ],
+    [
+     "yüz",
+     0.4,
+     0.48
+    ],
+    [
+     "lira.",
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "İndirimli mi?",
+   "bosluk": 0.25,
+   "ses": "ses/05_cemil.mp3",
+   "kelimeler": [
+    [
+     "İndirimli",
+     0.08,
+     0.56
+    ],
+    [
+     "mi?",
+     0.64,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "İndirimli.",
+   "bosluk": 0.25,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "İndirimli.",
+     0.16,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Dünkü fiyatı neydi?",
+   "bosluk": 0.25,
+   "ses": "ses/07_cemil.mp3",
+   "kelimeler": [
+    [
+     "Dünkü",
+     0.16,
+     0.4
+    ],
+    [
+     "fiyatı",
+     0.48,
+     0.8
+    ],
+    [
+     "neydi?",
+     0.92,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Yüz lira.",
+   "bosluk": 0.25,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Yüz",
+     0.24,
+     0.4
+    ],
+    [
+     "lira.",
+     0.48,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Abla, bu zam!",
+   "bosluk": 0.25,
+   "ses": "ses/09_cemil.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.6
+    ],
+    [
+     "bu",
+     0.72,
+     0.8
+    ],
+    [
+     "zam!",
+     0.88,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Önce yüzde yüz zam yaptım.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Önce %100 zam!",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Önce",
+     0.08,
+     0.48
+    ],
+    [
+     "yüzde",
+     0.72,
+     1.04
+    ],
+    [
+     "yüz",
+     1.12,
+     1.2
+    ],
+    [
+     "zam",
+     1.36,
+     1.52
+    ],
+    [
+     "yaptım.",
+     1.6,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Sonra?",
+   "bosluk": 0.25,
+   "ses": "ses/11_cemil.mp3",
+   "kelimeler": [
+    [
+     "Sonra?",
+     0.24,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Sonra yüzde elli indirim. Matematik bu Cemil, ben suçlu değilim.",
+   "bosluk": 0.6,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Sonra",
+     0.16,
+     0.64
+    ],
+    [
+     "yüzde",
+     0.88,
+     1.2
+    ],
+    [
+     "elli",
+     1.32,
+     1.44
+    ],
+    [
+     "indirim.",
+     1.56,
+     2.24
+    ],
+    [
+     "Matematik",
+     2.48,
+     2.96
+    ],
+    [
+     "bu",
+     3.04,
+     3.12
+    ],
+    [
+     "Cemil,",
+     3.16,
+     3.68
+    ],
+    [
+     "ben",
+     3.76,
+     3.92
+    ],
+    [
+     "suçlu",
+     4.0,
+     4.24
+    ],
+    [
+     "değilim.",
+     4.32,
+     4.96
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Paşa Kayip!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_tuhafiye.mp3",
+ "fon_ses": 0.06
+}

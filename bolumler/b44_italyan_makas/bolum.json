@@ -1,0 +1,819 @@
+{
+ "ad": "b44_italyan_makas",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "İTALYAN MAKAS",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 44"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Yusuf, yeni makas aldım! İtalyan!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YENİ: İTALYAN MAKAS",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_cemil.mp3",
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.08,
+     0.6
+    ],
+    [
+     "yeni",
+     0.72,
+     0.88
+    ],
+    [
+     "makas",
+     0.96,
+     1.2
+    ],
+    [
+     "aldım!",
+     1.36,
+     1.76
+    ],
+    [
+     "İtalyan!",
+     1.92,
+     2.88
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Ne farkı var abi?",
+   "bosluk": 0.25,
+   "ses": "ses/02_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "farkı",
+     0.32,
+     0.64
+    ],
+    [
+     "var",
+     0.72,
+     0.8
+    ],
+    [
+     "abi?",
+     0.88,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Sessiz keser. Müşteri uyur.",
+   "bosluk": 0.25,
+   "ses": "ses/03_cemil.mp3",
+   "kelimeler": [
+    [
+     "Sessiz",
+     0.16,
+     0.56
+    ],
+    [
+     "keser.",
+     0.64,
+     1.36
+    ],
+    [
+     "Müşteri",
+     1.6,
+     2.08
+    ],
+    [
+     "uyur.",
+     2.16,
+     2.72
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Bir dene bakalım.",
+   "bosluk": 0.25,
+   "ses": "ses/04_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Bir",
+     0.16,
+     0.32
+    ],
+    [
+     "dene",
+     0.36,
+     0.56
+    ],
+    [
+     "bakalım.",
+     0.68,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Otur koltuğa.",
+   "bosluk": 0.25,
+   "ses": "ses/05_cemil.mp3",
+   "kelimeler": [
+    [
+     "Otur",
+     0.08,
+     0.4
+    ],
+    [
+     "koltuğa.",
+     0.44,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abi, başladın mı?",
+   "bosluk": 0.25,
+   "ses": "ses/06_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abi,",
+     0.16,
+     0.64
+    ],
+    [
+     "başladın",
+     0.8,
+     1.28
+    ],
+    [
+     "mı?",
+     1.36,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Bitirdim bile.",
+   "bosluk": 0.25,
+   "ses": "ses/07_cemil.mp3",
+   "kelimeler": [
+    [
+     "Bitirdim",
+     0.24,
+     0.64
+    ],
+    [
+     "bile.",
+     0.68,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Hiçbir şey hissetmedim!",
+   "bosluk": 0.25,
+   "ses": "ses/08_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Hiçbir",
+     0.08,
+     0.48
+    ],
+    [
+     "şey",
+     0.533,
+     0.64
+    ],
+    [
+     "hissetmedim!",
+     0.68,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "İşte İtalyan kalitesi.",
+   "bosluk": 0.25,
+   "ses": "ses/09_cemil.mp3",
+   "kelimeler": [
+    [
+     "İşte",
+     0.08,
+     0.48
+    ],
+    [
+     "İtalyan",
+     0.8,
+     1.28
+    ],
+    [
+     "kalitesi.",
+     1.36,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Aynada bir değişiklik yok ama.",
+   "bosluk": 0.25,
+   "ses": "ses/10_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Aynada",
+     0.16,
+     0.56
+    ],
+    [
+     "bir",
+     0.64,
+     0.72
+    ],
+    [
+     "değişiklik",
+     0.76,
+     1.36
+    ],
+    [
+     "yok",
+     1.44,
+     1.6
+    ],
+    [
+     "ama.",
+     1.68,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Makas sessiz Yusuf.",
+   "bosluk": 0.25,
+   "ses": "ses/11_cemil.mp3",
+   "kelimeler": [
+    [
+     "Makas",
+     0.16,
+     0.56
+    ],
+    [
+     "sessiz",
+     0.72,
+     1.04
+    ],
+    [
+     "Yusuf.",
+     1.08,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "O kadar sessiz ki daha kutusundan çıkmadı. Yüz lira, kasaya.",
+   "bosluk": 0.6,
+   "kart": {
+    "metin": "Makas hâlâ kutusunda",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/12_cemil.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "kadar",
+     0.16,
+     0.48
+    ],
+    [
+     "sessiz",
+     0.56,
+     0.96
+    ],
+    [
+     "ki",
+     1.04,
+     1.2
+    ],
+    [
+     "daha",
+     1.44,
+     1.6
+    ],
+    [
+     "kutusundan",
+     1.68,
+     2.16
+    ],
+    [
+     "çıkmadı.",
+     2.24,
+     2.96
+    ],
+    [
+     "Yüz",
+     3.2,
+     3.36
+    ],
+    [
+     "lira,",
+     3.4,
+     3.8
+    ],
+    [
+     "kasaya.",
+     3.92,
+     4.56
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "yusuf",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Kahve Fali!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06
+}

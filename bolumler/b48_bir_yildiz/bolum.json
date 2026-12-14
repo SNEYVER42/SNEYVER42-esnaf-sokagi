@@ -1,0 +1,759 @@
+{
+ "ad": "b48_bir_yildiz",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "BİR YILDIZ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 48"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abi, kafeme bir yıldız vermişsin!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YORUM: ⭐ · Cemil",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abi,",
+     0.274,
+     0.72
+    ],
+    [
+     "kafeme",
+     0.88,
+     1.2
+    ],
+    [
+     "bir",
+     1.28,
+     1.36
+    ],
+    [
+     "yıldız",
+     1.4,
+     1.76
+    ],
+    [
+     "vermişsin!",
+     1.88,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Evet, yorum yazdım.",
+   "bosluk": 0.25,
+   "ses": "ses/02_cemil.mp3",
+   "kelimeler": [
+    [
+     "Evet,",
+     0.08,
+     0.48
+    ],
+    [
+     "yorum",
+     0.88,
+     1.12
+    ],
+    [
+     "yazdım.",
+     1.16,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Neden bir yıldız?",
+   "bosluk": 0.25,
+   "ses": "ses/03_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Neden",
+     0.16,
+     0.56
+    ],
+    [
+     "bir",
+     0.64,
+     0.72
+    ],
+    [
+     "yıldız?",
+     0.76,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Kahve çok sıcaktı.",
+   "bosluk": 0.25,
+   "ses": "ses/04_cemil.mp3",
+   "kelimeler": [
+    [
+     "Kahve",
+     0.16,
+     0.56
+    ],
+    [
+     "çok",
+     0.8,
+     0.96
+    ],
+    [
+     "sıcaktı.",
+     1.04,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Kahve sıcak olur abi.",
+   "bosluk": 0.25,
+   "ses": "ses/05_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Kahve",
+     0.16,
+     0.48
+    ],
+    [
+     "sıcak",
+     0.72,
+     0.96
+    ],
+    [
+     "olur",
+     1.04,
+     1.2
+    ],
+    [
+     "abi.",
+     1.28,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Bıyığım kıvrıldı.",
+   "bosluk": 0.25,
+   "ses": "ses/06_cemil.mp3",
+   "kelimeler": [
+    [
+     "Bıyığım",
+     0.24,
+     0.64
+    ],
+    [
+     "kıvrıldı.",
+     0.72,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Başka?",
+   "bosluk": 0.25,
+   "ses": "ses/07_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Başka?",
+     0.16,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Ayna yoktu. Saçıma bakamadım.",
+   "bosluk": 0.25,
+   "ses": "ses/08_cemil.mp3",
+   "kelimeler": [
+    [
+     "Ayna",
+     0.08,
+     0.4
+    ],
+    [
+     "yoktu.",
+     0.44,
+     1.08
+    ],
+    [
+     "Saçıma",
+     1.28,
+     1.68
+    ],
+    [
+     "bakamadım.",
+     1.76,
+     2.48
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Burası kafe abi.",
+   "bosluk": 0.25,
+   "ses": "ses/09_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Burası",
+     0.08,
+     0.56
+    ],
+    [
+     "kafe",
+     0.8,
+     1.04
+    ],
+    [
+     "abi.",
+     1.12,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Ben de berberim. Sana beş yıldız verdim.",
+   "bosluk": 0.25,
+   "ses": "ses/10_cemil.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "de",
+     0.36,
+     0.4
+    ],
+    [
+     "berberim.",
+     0.48,
+     1.2
+    ],
+    [
+     "Sana",
+     1.44,
+     1.68
+    ],
+    [
+     "beş",
+     1.76,
+     1.92
+    ],
+    [
+     "yıldız",
+     2.0,
+     2.32
+    ],
+    [
+     "verdim.",
+     2.4,
+     2.96
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Nereye?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Berbere ⭐⭐⭐⭐⭐",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/11_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Nereye?",
+     0.16,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Kendi dükkânıma. Kafede ayna yok, berberde kahve bedava. Müşteri karar versin.",
+   "bosluk": 0.6,
+   "ses": "ses/12_cemil.mp3",
+   "kelimeler": [
+    [
+     "Kendi",
+     0.08,
+     0.4
+    ],
+    [
+     "dükkânıma.",
+     0.48,
+     1.32
+    ],
+    [
+     "Kafede",
+     1.6,
+     1.92
+    ],
+    [
+     "ayna",
+     2.0,
+     2.24
+    ],
+    [
+     "yok,",
+     2.32,
+     2.8
+    ],
+    [
+     "berberde",
+     2.92,
+     3.36
+    ],
+    [
+     "kahve",
+     3.44,
+     3.68
+    ],
+    [
+     "bedava.",
+     3.8,
+     4.56
+    ],
+    [
+     "Müşteri",
+     4.613,
+     4.92
+    ],
+    [
+     "karar",
+     4.96,
+     5.2
+    ],
+    [
+     "versin.",
+     5.28,
+     5.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Düğün Daveti̇yesi̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kahve.mp3",
+ "fon_ses": 0.06
+}
