@@ -1,0 +1,883 @@
+{
+ "ad": "b39_sifre_uzun",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "ŞİFRE UZUN",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 39"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abi, ne yapıyorsun?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/01_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abi,",
+     0.08,
+     0.64
+    ],
+    [
+     "ne",
+     0.8,
+     0.88
+    ],
+    [
+     "yapıyorsun?",
+     0.96,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Senin internet çekiyor mu diye bakıyorum.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/02_cemil.mp3",
+   "kelimeler": [
+    [
+     "Senin",
+     0.16,
+     0.4
+    ],
+    [
+     "internet",
+     0.56,
+     0.96
+    ],
+    [
+     "çekiyor",
+     1.04,
+     1.36
+    ],
+    [
+     "mu",
+     1.44,
+     1.52
+    ],
+    [
+     "diye",
+     1.56,
+     1.68
+    ],
+    [
+     "bakıyorum.",
+     1.76,
+     2.56
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Şifre bir kahve.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/03_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Şifre",
+     0.24,
+     0.72
+    ],
+    [
+     "bir",
+     1.12,
+     1.28
+    ],
+    [
+     "kahve.",
+     1.4,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Al. Söyle şifreyi.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/04_cemil.mp3",
+   "kelimeler": [
+    [
+     "Al.",
+     0.08,
+     0.48
+    ],
+    [
+     "Söyle",
+     0.8,
+     1.04
+    ],
+    [
+     "şifreyi.",
+     1.12,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Zeynep Kahve Sokağın Bir Numarası. Bitişik.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Şifre: ZeynepKahveSokagin1Numarasi",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Zeynep",
+     0.16,
+     0.56
+    ],
+    [
+     "Kahve",
+     1.04,
+     1.28
+    ],
+    [
+     "Sokağın",
+     1.36,
+     1.84
+    ],
+    [
+     "Bir",
+     1.92,
+     2.0
+    ],
+    [
+     "Numarası.",
+     2.08,
+     2.84
+    ],
+    [
+     "Bitişik.",
+     3.04,
+     3.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Bu ne biçim şifre!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/06_cemil.mp3",
+   "kelimeler": [
+    [
+     "Bu",
+     0.16,
+     0.24
+    ],
+    [
+     "ne",
+     0.32,
+     0.4
+    ],
+    [
+     "biçim",
+     0.48,
+     0.72
+    ],
+    [
+     "şifre!",
+     0.8,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Yaz abi.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/07_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Yaz",
+     0.16,
+     0.4
+    ],
+    [
+     "abi.",
+     0.6,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Zeynep... Kahve... Sokağın...",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/08_cemil.mp3",
+   "kelimeler": [
+    [
+     "Zeynep...",
+     0.16,
+     1.2
+    ],
+    [
+     "Kahve...",
+     1.28,
+     2.24
+    ],
+    [
+     "Sokağın...",
+     2.28,
+     3.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Biraz daha yüksek.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/09_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Biraz",
+     0.16,
+     0.48
+    ],
+    [
+     "daha",
+     0.52,
+     0.72
+    ],
+    [
+     "yüksek.",
+     0.84,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Neden?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/10_cemil.mp3",
+   "kelimeler": [
+    [
+     "Neden?",
+     0.24,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Yanlış yazarsan baştan.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/11_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Yanlış",
+     0.08,
+     0.48
+    ],
+    [
+     "yazarsan",
+     0.52,
+     1.2
+    ],
+    [
+     "baştan.",
+     1.52,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "SOKAĞIN BİR NUMARASI!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/12_cemil.mp3",
+   "kelimeler": [
+    [
+     "SOKAĞIN",
+     0.16,
+     0.64
+    ],
+    [
+     "BİR",
+     0.72,
+     0.88
+    ],
+    [
+     "NUMARASI!",
+     0.96,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abi, üç müşteri geldi.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/13_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abi,",
+     0.08,
+     0.8
+    ],
+    [
+     "üç",
+     0.88,
+     1.0
+    ],
+    [
+     "müşteri",
+     1.04,
+     1.4
+    ],
+    [
+     "geldi.",
+     1.44,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abi şifreyi ezberleyene kadar iki kahve daha içersin. Pazarlama böyle yapılır.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "ses": "ses/14_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abi",
+     0.16,
+     0.48
+    ],
+    [
+     "şifreyi",
+     0.8,
+     1.2
+    ],
+    [
+     "ezberleyene",
+     1.28,
+     1.84
+    ],
+    [
+     "kadar",
+     1.92,
+     2.24
+    ],
+    [
+     "iki",
+     2.4,
+     2.56
+    ],
+    [
+     "kahve",
+     2.64,
+     2.88
+    ],
+    [
+     "daha",
+     2.96,
+     3.12
+    ],
+    [
+     "içersin.",
+     3.2,
+     3.96
+    ],
+    [
+     "Pazarlama",
+     4.16,
+     4.72
+    ],
+    [
+     "böyle",
+     4.76,
+     5.04
+    ],
+    [
+     "yapılır.",
+     5.093,
+     5.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Esnaf Toplantisi!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_sokak.mp3",
+ "fon_ses": 0.06
+}

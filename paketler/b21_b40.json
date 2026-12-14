@@ -9785,7 +9785,7 @@
      },
      "konusan": "yusuf",
      "metin": "Çay... çay...",
-     "ses_metin": "[calm] Çay... çay...",
+     "ses_metin": "[whispering] Çay... çay...",
      "bosluk": 0.25
     },
     {
@@ -9869,7 +9869,7 @@
      },
      "konusan": "yusuf",
      "metin": "Kimse duymuyor abla.",
-     "ses_metin": "[calm] Kimse duymuyor abla.",
+     "ses_metin": "[whispering] Kimse duymuyor abla.",
      "bosluk": 0.25
     },
     {

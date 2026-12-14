@@ -1,0 +1,992 @@
+{
+ "ad": "b32_fiyat_sormak",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "FİYAT SORMAK",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 32"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Latte kaç?",
+   "bosluk": 0.25,
+   "ses": "ses/01_nermin.mp3",
+   "kelimeler": [
+    [
+     "Latte",
+     0.16,
+     0.48
+    ],
+    [
+     "kaç?",
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Yüz otuz abla.",
+   "bosluk": 0.25,
+   "ses": "ses/02_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Yüz",
+     0.16,
+     0.24
+    ],
+    [
+     "otuz",
+     0.32,
+     0.56
+    ],
+    [
+     "abla.",
+     0.72,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Filtre?",
+   "bosluk": 0.25,
+   "ses": "ses/03_nermin.mp3",
+   "kelimeler": [
+    [
+     "Filtre?",
+     0.16,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Doksan.",
+   "bosluk": 0.25,
+   "ses": "ses/04_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Doksan.",
+     0.24,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Su?",
+   "bosluk": 0.25,
+   "ses": "ses/05_nermin.mp3",
+   "kelimeler": [
+    [
+     "Su?",
+     0.24,
+     0.88
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Yirmi. Ne alacaksın abla?",
+   "bosluk": 0.25,
+   "ses": "ses/06_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Yirmi.",
+     0.16,
+     0.8
+    ],
+    [
+     "Ne",
+     1.04,
+     1.12
+    ],
+    [
+     "alacaksın",
+     1.2,
+     1.68
+    ],
+    [
+     "abla?",
+     1.76,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Bakıyorum.",
+   "bosluk": 0.25,
+   "ses": "ses/07_nermin.mp3",
+   "kelimeler": [
+    [
+     "Bakıyorum.",
+     0.24,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abla on fiyat sordun, hiçbir şey almadın.",
+   "bosluk": 0.25,
+   "ses": "ses/08_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.48
+    ],
+    [
+     "on",
+     0.8,
+     0.96
+    ],
+    [
+     "fiyat",
+     1.04,
+     1.28
+    ],
+    [
+     "sordun,",
+     1.36,
+     2.08
+    ],
+    [
+     "hiçbir",
+     2.16,
+     2.4
+    ],
+    [
+     "şey",
+     2.48,
+     2.56
+    ],
+    [
+     "almadın.",
+     2.64,
+     3.36
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Bu ne?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "FİYAT SORMAK: 5 TL",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_nermin.mp3",
+   "kelimeler": [
+    [
+     "Bu",
+     0.24,
+     0.32
+    ],
+    [
+     "ne?",
+     0.4,
+     0.96
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Yeni kural. Her soru beş lira.",
+   "bosluk": 0.25,
+   "ses": "ses/10_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Yeni",
+     0.16,
+     0.32
+    ],
+    [
+     "kural.",
+     0.4,
+     1.0
+    ],
+    [
+     "Her",
+     1.2,
+     1.36
+    ],
+    [
+     "soru",
+     1.44,
+     1.76
+    ],
+    [
+     "beş",
+     1.92,
+     2.08
+    ],
+    [
+     "lira.",
+     2.16,
+     2.72
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O zaman borcum elli lira mı?",
+   "bosluk": 0.25,
+   "ses": "ses/11_nermin.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "zaman",
+     0.16,
+     0.56
+    ],
+    [
+     "borcum",
+     0.8,
+     1.28
+    ],
+    [
+     "elli",
+     1.44,
+     1.6
+    ],
+    [
+     "lira",
+     1.68,
+     1.92
+    ],
+    [
+     "mı?",
+     2.0,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Elli lira!",
+   "bosluk": 0.25,
+   "ses": "ses/12_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Elli",
+     0.08,
+     0.32
+    ],
+    [
+     "lira!",
+     0.4,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Peki. Elli liralık ne var?",
+   "bosluk": 0.25,
+   "ses": "ses/13_nermin.mp3",
+   "kelimeler": [
+    [
+     "Peki.",
+     0.08,
+     0.72
+    ],
+    [
+     "Elli",
+     1.12,
+     1.36
+    ],
+    [
+     "liralık",
+     1.4,
+     1.84
+    ],
+    [
+     "ne",
+     1.92,
+     2.0
+    ],
+    [
+     "var?",
+     2.08,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Sade kahve.",
+   "bosluk": 0.25,
+   "ses": "ses/14_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Sade",
+     0.24,
+     0.56
+    ],
+    [
+     "kahve.",
+     0.72,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.28
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Tamam, bir sade kahve. Parasını sorduğum fiyatlardan düş, kızım, sen bana kırk lira borçlusun.",
+   "bosluk": 0.6,
+   "ses": "ses/15_nermin.mp3",
+   "kelimeler": [
+    [
+     "Tamam,",
+     0.08,
+     0.8
+    ],
+    [
+     "bir",
+     0.88,
+     0.96
+    ],
+    [
+     "sade",
+     1.0,
+     1.28
+    ],
+    [
+     "kahve.",
+     1.36,
+     1.96
+    ],
+    [
+     "Parasını",
+     2.16,
+     2.56
+    ],
+    [
+     "sorduğum",
+     2.6,
+     2.96
+    ],
+    [
+     "fiyatlardan",
+     3.04,
+     3.68
+    ],
+    [
+     "düş,",
+     3.76,
+     4.32
+    ],
+    [
+     "kızım,",
+     4.36,
+     4.8
+    ],
+    [
+     "sen",
+     4.88,
+     5.04
+    ],
+    [
+     "bana",
+     5.08,
+     5.28
+    ],
+    [
+     "kırk",
+     5.36,
+     5.52
+    ],
+    [
+     "lira",
+     5.56,
+     5.76
+    ],
+    [
+     "borçlusun.",
+     5.88,
+     6.64
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Kayip Anahtar!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kahve.mp3",
+ "fon_ses": 0.06
+}

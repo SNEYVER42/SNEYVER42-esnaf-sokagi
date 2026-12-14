@@ -1,0 +1,975 @@
+{
+ "ad": "b34_tatil",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "TATİL",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 34"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Cemil, sen buradasın!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "CAMDA: TATİLDEYİM",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_nermin.mp3",
+   "kelimeler": [
+    [
+     "Cemil,",
+     0.08,
+     0.68
+    ],
+    [
+     "sen",
+     0.8,
+     0.96
+    ],
+    [
+     "buradasın!",
+     1.04,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Değilim abla. Tatildeyim.",
+   "bosluk": 0.25,
+   "ses": "ses/02_cemil.mp3",
+   "kelimeler": [
+    [
+     "Değilim",
+     0.16,
+     0.48
+    ],
+    [
+     "abla.",
+     0.56,
+     1.08
+    ],
+    [
+     "Tatildeyim.",
+     1.28,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Koltukta oturuyorsun!",
+   "bosluk": 0.25,
+   "ses": "ses/03_nermin.mp3",
+   "kelimeler": [
+    [
+     "Koltukta",
+     0.08,
+     0.64
+    ],
+    [
+     "oturuyorsun!",
+     0.72,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Burası benim tatil yerim. Her şey dahil.",
+   "bosluk": 0.25,
+   "ses": "ses/04_cemil.mp3",
+   "kelimeler": [
+    [
+     "Burası",
+     0.08,
+     0.48
+    ],
+    [
+     "benim",
+     0.64,
+     0.88
+    ],
+    [
+     "tatil",
+     1.04,
+     1.28
+    ],
+    [
+     "yerim.",
+     1.36,
+     1.8
+    ],
+    [
+     "Her",
+     2.0,
+     2.16
+    ],
+    [
+     "şey",
+     2.24,
+     2.4
+    ],
+    [
+     "dahil.",
+     2.48,
+     3.12
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Torunumun saçı uzadı.",
+   "bosluk": 0.25,
+   "ses": "ses/05_nermin.mp3",
+   "kelimeler": [
+    [
+     "Torunumun",
+     0.16,
+     0.64
+    ],
+    [
+     "saçı",
+     0.72,
+     1.04
+    ],
+    [
+     "uzadı.",
+     1.12,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Tatildeyim abla, kesemem.",
+   "bosluk": 0.25,
+   "ses": "ses/06_cemil.mp3",
+   "kelimeler": [
+    [
+     "Tatildeyim",
+     0.08,
+     0.64
+    ],
+    [
+     "abla,",
+     0.72,
+     1.2
+    ],
+    [
+     "kesemem.",
+     1.36,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ben de tatile çıktım.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Nermin de tatilde!",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/07_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.24,
+     0.4
+    ],
+    [
+     "de",
+     0.48,
+     0.56
+    ],
+    [
+     "tatile",
+     0.6,
+     0.96
+    ],
+    [
+     "çıktım.",
+     1.04,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Benim dükkânımda mı?",
+   "bosluk": 0.25,
+   "ses": "ses/08_cemil.mp3",
+   "kelimeler": [
+    [
+     "Benim",
+     0.16,
+     0.4
+    ],
+    [
+     "dükkânımda",
+     0.48,
+     0.96
+    ],
+    [
+     "mı?",
+     1.08,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Her şey dahil dedin.",
+   "bosluk": 0.25,
+   "ses": "ses/09_nermin.mp3",
+   "kelimeler": [
+    [
+     "Her",
+     0.16,
+     0.32
+    ],
+    [
+     "şey",
+     0.4,
+     0.64
+    ],
+    [
+     "dahil",
+     0.72,
+     1.12
+    ],
+    [
+     "dedin.",
+     1.2,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Abla, burası doldu.",
+   "bosluk": 0.25,
+   "ses": "ses/10_cemil.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.16,
+     0.76
+    ],
+    [
+     "burası",
+     0.96,
+     1.28
+    ],
+    [
+     "doldu.",
+     1.32,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ben de çay istiyorum. Her şey dahil.",
+   "bosluk": 0.25,
+   "ses": "ses/11_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "de",
+     0.4,
+     0.48
+    ],
+    [
+     "çay",
+     0.52,
+     0.64
+    ],
+    [
+     "istiyorum.",
+     0.76,
+     1.36
+    ],
+    [
+     "Her",
+     1.52,
+     1.68
+    ],
+    [
+     "şey",
+     1.76,
+     1.92
+    ],
+    [
+     "dahil.",
+     2.0,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Çay dahil değil!",
+   "bosluk": 0.25,
+   "ses": "ses/12_cemil.mp3",
+   "kelimeler": [
+    [
+     "Çay",
+     0.16,
+     0.32
+    ],
+    [
+     "dahil",
+     0.4,
+     0.8
+    ],
+    [
+     "değil!",
+     0.88,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O zaman tatilin eksik, puan veririm.",
+   "bosluk": 0.25,
+   "ses": "ses/13_nermin.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "tatilin",
+     0.8,
+     1.28
+    ],
+    [
+     "eksik,",
+     1.36,
+     2.0
+    ],
+    [
+     "puan",
+     2.16,
+     2.4
+    ],
+    [
+     "veririm.",
+     2.48,
+     3.2
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.55,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Abla, ben şu an Bodrum'dayım. Fön çektirirsen ekstra tura girer.",
+   "bosluk": 0.6,
+   "ses": "ses/14_cemil.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.68
+    ],
+    [
+     "ben",
+     0.88,
+     1.04
+    ],
+    [
+     "şu",
+     1.12,
+     1.2
+    ],
+    [
+     "an",
+     1.28,
+     1.36
+    ],
+    [
+     "Bodrum'dayım.",
+     1.4,
+     2.28
+    ],
+    [
+     "Fön",
+     2.48,
+     2.64
+    ],
+    [
+     "çektirirsen",
+     2.72,
+     3.44
+    ],
+    [
+     "ekstra",
+     3.52,
+     3.92
+    ],
+    [
+     "tura",
+     3.96,
+     4.16
+    ],
+    [
+     "girer.",
+     4.2,
+     4.8
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Hesap Maki̇nesi̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06
+}

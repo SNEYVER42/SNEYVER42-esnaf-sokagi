@@ -1,0 +1,894 @@
+{
+ "ad": "b31_saat_kac",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "SAAT KAÇ?",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 31"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla, saat kaç?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "3 saat · 3 farklı saat",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.68
+    ],
+    [
+     "saat",
+     0.88,
+     1.12
+    ],
+    [
+     "kaç?",
+     1.2,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Hangisini istersin?",
+   "bosluk": 0.25,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Hangisini",
+     0.16,
+     0.64
+    ],
+    [
+     "istersin?",
+     0.88,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Doğru olanı.",
+   "bosluk": 0.25,
+   "ses": "ses/03_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Doğru",
+     0.24,
+     0.48
+    ],
+    [
+     "olanı.",
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Bu ileri, bu geri, bu durmuş.",
+   "bosluk": 0.25,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "Bu",
+     0.16,
+     0.24
+    ],
+    [
+     "ileri,",
+     0.32,
+     1.08
+    ],
+    [
+     "bu",
+     1.28,
+     1.36
+    ],
+    [
+     "geri,",
+     1.44,
+     1.92
+    ],
+    [
+     "bu",
+     2.32,
+     2.4
+    ],
+    [
+     "durmuş.",
+     2.48,
+     3.28
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Doğrusu hangisi?",
+   "bosluk": 0.25,
+   "ses": "ses/05_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Doğrusu",
+     0.16,
+     0.72
+    ],
+    [
+     "hangisi?",
+     0.88,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ne alacaksın, ona göre.",
+   "bosluk": 0.25,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "alacaksın,",
+     0.32,
+     1.2
+    ],
+    [
+     "ona",
+     1.32,
+     1.44
+    ],
+    [
+     "göre.",
+     1.48,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Bir düğme alacağım.",
+   "bosluk": 0.25,
+   "ses": "ses/07_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Bir",
+     0.16,
+     0.32
+    ],
+    [
+     "düğme",
+     0.4,
+     0.72
+    ],
+    [
+     "alacağım.",
+     0.8,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O zaman ileri olan. Dükkân kapanmak üzere, acele et.",
+   "bosluk": 0.25,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "zaman",
+     0.16,
+     0.48
+    ],
+    [
+     "ileri",
+     0.56,
+     0.88
+    ],
+    [
+     "olan.",
+     1.04,
+     1.36
+    ],
+    [
+     "Dükkân",
+     1.52,
+     1.84
+    ],
+    [
+     "kapanmak",
+     1.92,
+     2.32
+    ],
+    [
+     "üzere,",
+     2.4,
+     2.88
+    ],
+    [
+     "acele",
+     3.0,
+     3.2
+    ],
+    [
+     "et.",
+     3.28,
+     3.76
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla, gerçek saati söyle!",
+   "bosluk": 0.25,
+   "ses": "ses/09_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.56
+    ],
+    [
+     "gerçek",
+     0.72,
+     1.12
+    ],
+    [
+     "saati",
+     1.2,
+     1.44
+    ],
+    [
+     "söyle!",
+     1.52,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Gerçek saat ayrı ücret.",
+   "bosluk": 0.25,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Gerçek",
+     0.16,
+     0.56
+    ],
+    [
+     "saat",
+     0.64,
+     1.04
+    ],
+    [
+     "ayrı",
+     1.2,
+     1.44
+    ],
+    [
+     "ücret.",
+     1.52,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Durmuş olanı satar mısın?",
+   "bosluk": 0.25,
+   "ses": "ses/11_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Durmuş",
+     0.16,
+     0.48
+    ],
+    [
+     "olanı",
+     0.56,
+     0.8
+    ],
+    [
+     "satar",
+     0.88,
+     1.2
+    ],
+    [
+     "mısın?",
+     1.24,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Neden?",
+   "bosluk": 0.25,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Neden?",
+     0.16,
+     0.96
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Günde iki kere doğru gösteriyor, bana yeter.",
+   "bosluk": 0.25,
+   "ses": "ses/13_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Günde",
+     0.08,
+     0.4
+    ],
+    [
+     "iki",
+     0.48,
+     0.64
+    ],
+    [
+     "kere",
+     0.72,
+     0.96
+    ],
+    [
+     "doğru",
+     1.04,
+     1.2
+    ],
+    [
+     "gösteriyor,",
+     1.28,
+     2.24
+    ],
+    [
+     "bana",
+     2.28,
+     2.48
+    ],
+    [
+     "yeter.",
+     2.52,
+     3.2
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Doğru saati satmam Yusuf. Esnaf saati bilirse mesaiden çalar.",
+   "bosluk": 0.6,
+   "ses": "ses/14_nermin.mp3",
+   "kelimeler": [
+    [
+     "Doğru",
+     0.16,
+     0.4
+    ],
+    [
+     "saati",
+     0.48,
+     0.72
+    ],
+    [
+     "satmam",
+     0.8,
+     1.2
+    ],
+    [
+     "Yusuf.",
+     1.28,
+     1.88
+    ],
+    [
+     "Esnaf",
+     2.08,
+     2.4
+    ],
+    [
+     "saati",
+     2.48,
+     2.72
+    ],
+    [
+     "bilirse",
+     2.8,
+     3.28
+    ],
+    [
+     "mesaiden",
+     3.36,
+     4.0
+    ],
+    [
+     "çalar.",
+     4.04,
+     4.64
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Fi̇yat Sormak!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_tuhafiye.mp3",
+ "fon_ses": 0.06
+}
