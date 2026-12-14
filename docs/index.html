@@ -20,7 +20,8 @@ fetch(R+"paylasim/kuyruk.json?"+Date.now()).then(r=>r.json()).then(k=>{
   const L=document.getElementById("liste"),say={paylasildi:0,planli:0,sira:0};
   k.forEach(v=>{
     const ad=v.dosya.replace("final/","").replace(".mp4",""),no=+ad.slice(1,3);
-    const durum=v.paylasildi?["paylasildi","Paylaşıldı "+(v.tarih||"")]:v.planlandi?["planli","Planlı "+v.planlandi]:["sira","Sırada"+(v.tarih?" ("+v.tarih+" sonrası)":"")];
+    const gecti=v.planlandi&&new Date(v.planlandi.replace(" ","T")+":00+03:00")<new Date();
+    const durum=(v.paylasildi||gecti)?["paylasildi","Paylaşıldı "+(v.planlandi||v.tarih||"")]:v.planlandi?["planli","Planlı "+v.planlandi]:["sira","Sırada"+(v.tarih?" ("+v.tarih+" sonrası)":"")];
     say[durum[0]]++;
     const baslik=ad.slice(4).replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase());
     const d=document.createElement("div");d.className="k";
