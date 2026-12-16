@@ -2,7 +2,7 @@ name: paylas
 on:
   schedule:
     - cron: "0 17 * * *"   # 20:00 Türkiye; iş rastgele 0-90 dk bekler, 20:00-22:00 arası paylaşır
-    - cron: "17 9 */3 * *"  # 3 günde bir 12:17 Türkiye: Buffer'da boşalan yere yeni videoları planla
+    - cron: "17 9 * * *"  # her gün 12:17 Türkiye: Buffer'da boşalan yere yeni videoları planla
   workflow_dispatch:
     inputs:
       bekleme: {description: "Rastgele bekleme yapılsın mı (evet/hayır)", default: "hayır"}
@@ -23,7 +23,7 @@ jobs:
       - name: Sıradaki videoyu Buffer ile Instagram + TikTok'a paylaş (AI etiketi açık)
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: git pull -q && python3 scripts/paylas.py ${{ github.event.inputs.kontrol == 'evet' && '--kontrol' || '' }} ${{ (github.event.inputs.planla == 'evet' || github.event.schedule == '17 9 */3 * *') && '--planla' || '' }}
+        run: git pull -q && python3 scripts/paylas.py ${{ github.event.inputs.kontrol == 'evet' && '--kontrol' || '' }} ${{ (github.event.inputs.planla == 'evet' || github.event.schedule == '17 9 * * *') && '--planla' || '' }}
       - name: Kuyruğu kaydet
         run: |
           git config user.name "esnaf-paylas" && git config user.email "actions@github.com"

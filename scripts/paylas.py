@@ -80,7 +80,7 @@ LIMIT = 10  # Buffer ücretsiz plan: kanal başına en fazla 10 planlı gönderi
 
 def planla(kuyruk):
     """Bekleyen videoları Buffer'da günde bir, 20:00-22:00 arası rastgele saate planlar.
-    Buffer'daki planlı gönderi sayısı LIMIT'i geçmez; kalanlar sonraki çalışmaya (3 günde bir) kalır.
+    Buffer'daki planlı gönderi sayısı LIMIT'i geçmez; kalanlar ertesi günün çalışmasına kalır.
     Kuyruk kaydında "tarih" (YYYY-MM-DD) varsa video o günden önce planlanmaz."""
     import random
     tr = timezone(timedelta(hours=3))
