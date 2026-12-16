@@ -1,0 +1,487 @@
+{
+ "ad": "b68_kampanya_savasi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_pazar.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "KAMPANYA SAVAŞI",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 68"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      1.1,
+      1.1
+     ],
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/01_zeynep.mp3",
+   "metin": "İkinci kahve bedava!",
+   "kelimeler": [
+    [
+     "İkinci",
+     0.08,
+     0.48
+    ],
+    [
+     "kahve",
+     0.56,
+     0.88
+    ],
+    [
+     "bedava!",
+     1.04,
+     2.0
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.875,
+   "kart": {
+    "metin": "2. KAHVE BEDAVA",
+    "t": 1.9,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      1.1,
+      1.1
+     ],
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/02_nermin.mp3",
+   "metin": "İkinci düğme bedava!",
+   "kelimeler": [
+    [
+     "İkinci",
+     0.082,
+     0.482
+    ],
+    [
+     "düğme",
+     0.562,
+     0.882
+    ],
+    [
+     "bedava!",
+     1.042,
+     1.922
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.875,
+   "kart": {
+    "metin": "2. DÜĞME BEDAVA",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      1.1,
+      1.1
+     ],
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.8,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/03_zeynep.mp3",
+   "metin": "Üçüncü kahve yarı fiyat!",
+   "kelimeler": [
+    [
+     "Üçüncü",
+     0.08,
+     0.48
+    ],
+    [
+     "kahve",
+     0.6,
+     0.88
+    ],
+    [
+     "yarı",
+     1.04,
+     1.24
+    ],
+    [
+     "fiyat!",
+     1.28,
+     2.0
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.875,
+   "kart": {
+    "metin": "3. KAHVE YARI FİYAT",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      1.1,
+      1.1
+     ],
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/04_nermin.mp3",
+   "metin": "Üçüncü düğmeye makara hediye!",
+   "kelimeler": [
+    [
+     "Üçüncü",
+     0.16,
+     0.48
+    ],
+    [
+     "düğmeye",
+     0.56,
+     0.96
+    ],
+    [
+     "makara",
+     1.04,
+     1.44
+    ],
+    [
+     "hediye!",
+     1.48,
+     2.0
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.875,
+   "kart": {
+    "metin": "3. DÜĞMEYE MAKARA",
+    "t": 0.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": [
+      1.1,
+      0.5
+     ],
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/05_yusuf.mp3",
+   "metin": "Abla ben bir kahve, bir düğme alacağım.",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.48
+    ],
+    [
+     "ben",
+     0.8,
+     1.04
+    ],
+    [
+     "bir",
+     1.28,
+     1.44
+    ],
+    [
+     "kahve,",
+     1.52,
+     2.32
+    ],
+    [
+     "bir",
+     2.4,
+     2.48
+    ],
+    [
+     "düğme",
+     2.56,
+     2.88
+    ],
+    [
+     "alacağım.",
+     2.96,
+     3.68
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.875
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.8,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.35
+    ],
+    "x": [
+     0.44,
+     0.5
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/06_zeynep.mp3",
+   "metin": "İkincisini al!",
+   "kelimeler": [
+    [
+     "İkincisini",
+     0.08,
+     0.8
+    ],
+    [
+     "al!",
+     0.88,
+     1.52
+    ]
+   ],
+   "bosluk": 0.6,
+   "odak": 0.875,
+   "efekt": [
+    {
+     "dosya": "ses/ikinci.mp3",
+     "t": 0.0,
+     "ses": 0.9
+    }
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "odak": 0.0,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Hayri'nin emekliliği!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "ad": "b64_tadim_gunu",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_kafe_tadim.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "TADIM GÜNÜ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 64"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/01_zeynep.mp3",
+   "metin": "Yeni kahvem, söyleyin bakalım nasıl?",
+   "kelimeler": [
+    [
+     "Yeni",
+     0.08,
+     0.24
+    ],
+    [
+     "kahvem,",
+     0.32,
+     0.96
+    ],
+    [
+     "söyleyin",
+     1.12,
+     1.52
+    ],
+    [
+     "bakalım",
+     1.6,
+     1.92
+    ],
+    [
+     "nasıl?",
+     2.04,
+     2.64
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/02_cemil.mp3",
+   "metin": "Çok... kişilikli.",
+   "kelimeler": [
+    [
+     "Çok...",
+     0.24,
+     0.96
+    ],
+    [
+     "kişilikli.",
+     1.2,
+     2.24
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.78,
+     0.78
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/03_zeynep.mp3",
+   "metin": "Hayri Usta?",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.48
+    ],
+    [
+     "Usta?",
+     0.56,
+     1.12
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/04_hayri.mp3",
+   "metin": "Kızım, güzel olmuş.",
+   "kelimeler": [
+    [
+     "Kızım,",
+     0.08,
+     0.72
+    ],
+    [
+     "güzel",
+     0.8,
+     1.04
+    ],
+    [
+     "olmuş.",
+     1.12,
+     1.92
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.78,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.78,
+     0.78
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/05_zeynep.mp3",
+   "metin": "Gerçekten mi?",
+   "kelimeler": [
+    [
+     "Gerçekten",
+     0.16,
+     0.8
+    ],
+    [
+     "mi?",
+     0.88,
+     1.44
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "menu",
+     "x": 0.08,
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.78,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.4
+    ],
+    "x": [
+     0.46,
+     0.52
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/06_hayri.mp3",
+   "metin": "Evet. Çaya benzemiş.",
+   "kelimeler": [
+    [
+     "Evet.",
+     0.16,
+     0.84
+    ],
+    [
+     "Çaya",
+     1.12,
+     1.36
+    ],
+    [
+     "benzemiş.",
+     1.44,
+     2.32
+    ]
+   ],
+   "bosluk": 0.6
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.25,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "pasa",
+     "x": 0.6,
+     "olcek": 0.7
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Ayna ayna!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

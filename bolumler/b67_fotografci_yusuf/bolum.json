@@ -1,0 +1,473 @@
+{
+ "ad": "b67_fotografci_yusuf",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_ogleden_sonra.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "FOTOĞRAFÇI YUSUF",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 67"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/01_zeynep.mp3",
+   "metin": "Yusuf, kafe için güzel bir fotoğraf çeker misin?",
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.069,
+     0.64
+    ],
+    [
+     "kafe",
+     0.8,
+     1.04
+    ],
+    [
+     "için",
+     1.08,
+     1.28
+    ],
+    [
+     "güzel",
+     1.36,
+     1.6
+    ],
+    [
+     "bir",
+     1.68,
+     1.76
+    ],
+    [
+     "fotoğraf",
+     1.88,
+     2.16
+    ],
+    [
+     "çeker",
+     2.24,
+     2.56
+    ],
+    [
+     "misin?",
+     2.68,
+     3.2
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "telefon"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/02_yusuf.mp3",
+   "metin": "Çektim abla!",
+   "kelimeler": [
+    [
+     "Çektim",
+     0.08,
+     0.48
+    ],
+    [
+     "abla!",
+     0.56,
+     1.04
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/deklansor.mp3",
+     "t": 0.0,
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/03_nermin.mp3",
+   "metin": "Benim vitrini de çek.",
+   "kelimeler": [
+    [
+     "Benim",
+     0.16,
+     0.4
+    ],
+    [
+     "vitrini",
+     0.44,
+     0.8
+    ],
+    [
+     "de",
+     0.88,
+     0.96
+    ],
+    [
+     "çek.",
+     1.04,
+     1.68
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "telefon"
+    },
+    {
+     "id": "nermin",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/04_yusuf.mp3",
+   "metin": "Çektim!",
+   "kelimeler": [
+    [
+     "Çektim!",
+     0.16,
+     1.04
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/deklansor.mp3",
+     "t": 0.0,
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.22,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "poz": "telefon"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/05_zeynep.mp3",
+   "metin": "Yusuf, bütün fotoğraflarda bir pembe leke var.",
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.16,
+     0.8
+    ],
+    [
+     "bütün",
+     0.96,
+     1.28
+    ],
+    [
+     "fotoğraflarda",
+     1.4,
+     2.08
+    ],
+    [
+     "bir",
+     2.2,
+     2.32
+    ],
+    [
+     "pembe",
+     2.36,
+     2.64
+    ],
+    [
+     "leke",
+     2.72,
+     2.96
+    ],
+    [
+     "var.",
+     3.04,
+     3.6
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.875,
+   "kart": {
+    "metin": "Fotoğraf 1/48: pembe leke",
+    "t": 0.4,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.22,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.8,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.4
+    ],
+    "x": [
+     0.74,
+     0.8
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/06_yusuf.mp3",
+   "metin": "O benim parmağım abla, imzam.",
+   "kelimeler": [
+    [
+     "O",
+     0.151,
+     0.16
+    ],
+    [
+     "benim",
+     0.24,
+     0.48
+    ],
+    [
+     "parmağım",
+     0.6,
+     0.96
+    ],
+    [
+     "abla,",
+     1.04,
+     1.52
+    ],
+    [
+     "imzam.",
+     1.68,
+     2.4
+    ]
+   ],
+   "bosluk": 0.6,
+   "odak": 0.875
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.875,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Kampanya savaşı!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

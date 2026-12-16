@@ -1,0 +1,584 @@
+{
+ "ad": "b63_sessiz_mod",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_tuhafiye_makine.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "SESSİZ MOD",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 63"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "poz": "telefon"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.45,
+     0.45
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/01_nermin.mp3",
+   "metin": "Yusuf, bu telefon her çaldığında bütün sokak duyuyor!",
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.08,
+     0.68
+    ],
+    [
+     "bu",
+     0.8,
+     0.88
+    ],
+    [
+     "telefon",
+     0.96,
+     1.36
+    ],
+    [
+     "her",
+     1.44,
+     1.6
+    ],
+    [
+     "çaldığında",
+     1.68,
+     2.16
+    ],
+    [
+     "bütün",
+     2.24,
+     2.56
+    ],
+    [
+     "sokak",
+     2.6,
+     2.88
+    ],
+    [
+     "duyuyor!",
+     2.96,
+     3.84
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/zil.mp3",
+     "t": 0.0,
+     "ses": 0.35
+    }
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/02_yusuf.mp3",
+   "metin": "Abla sessize alayım.",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.48
+    ],
+    [
+     "sessize",
+     0.72,
+     1.12
+    ],
+    [
+     "alayım.",
+     1.2,
+     1.84
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true,
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/03_nermin.mp3",
+   "metin": "Al bakalım.",
+   "kelimeler": [
+    [
+     "Al",
+     1.04,
+     1.2
+    ],
+    [
+     "bakalım.",
+     1.32,
+     2.08
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true,
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/04_yusuf.mp3",
+   "metin": "Abla zil sesin ne bu?",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.48
+    ],
+    [
+     "zil",
+     0.88,
+     1.12
+    ],
+    [
+     "sesin",
+     1.2,
+     1.52
+    ],
+    [
+     "ne",
+     1.6,
+     1.68
+    ],
+    [
+     "bu?",
+     1.8,
+     2.08
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/zil.mp3",
+     "t": 0.0,
+     "ses": 0.3
+    }
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/05_nermin.mp3",
+   "metin": "Bilmem, torunum koydu.",
+   "kelimeler": [
+    [
+     "Bilmem,",
+     0.16,
+     0.8
+    ],
+    [
+     "torunum",
+     0.96,
+     1.36
+    ],
+    [
+     "koydu.",
+     1.44,
+     2.0
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "ayna": true,
+     "poz": "telefon"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/06_yusuf.mp3",
+   "metin": "Abla bu benim sesim! Çay geldi diye bağırırken kaydetmiş!",
+   "kelimeler": [
+    [
+     "Abla",
+     0.08,
+     0.4
+    ],
+    [
+     "bu",
+     0.48,
+     0.56
+    ],
+    [
+     "benim",
+     0.64,
+     0.88
+    ],
+    [
+     "sesim!",
+     1.0,
+     1.52
+    ],
+    [
+     "Çay",
+     1.76,
+     1.92
+    ],
+    [
+     "geldi",
+     2.0,
+     2.32
+    ],
+    [
+     "diye",
+     2.36,
+     2.48
+    ],
+    [
+     "bağırırken",
+     2.56,
+     3.12
+    ],
+    [
+     "kaydetmiş!",
+     3.16,
+     4.08
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.84,
+     "olcek": 0.8,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "el"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "kizgin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.4
+    ],
+    "x": [
+     0.29,
+     0.35
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/07_nermin.mp3",
+   "metin": "O yüzden mi her aradıklarında sana çay sipariş ediyorum...",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "yüzden",
+     0.2,
+     0.56
+    ],
+    [
+     "mi",
+     0.64,
+     0.72
+    ],
+    [
+     "her",
+     0.8,
+     0.88
+    ],
+    [
+     "aradıklarında",
+     0.96,
+     1.6
+    ],
+    [
+     "sana",
+     1.68,
+     1.92
+    ],
+    [
+     "çay",
+     1.96,
+     2.08
+    ],
+    [
+     "sipariş",
+     2.16,
+     2.64
+    ],
+    [
+     "ediyorum...",
+     2.72,
+     3.36
+    ]
+   ],
+   "bosluk": 0.6
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 1.0,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Tadım günü!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

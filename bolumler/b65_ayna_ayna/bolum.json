@@ -1,0 +1,483 @@
+{
+ "ad": "b65_ayna_ayna",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_berber_radyo.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "AYNA AYNA",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 65"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.5,
+     "olcek": 1.0
+    },
+    {
+     "id": "pasa",
+     "x": 0.53,
+     "olcek": 0.6,
+     "yukari": 0.035
+    },
+    {
+     "id": "cemil",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": [
+      0.98,
+      0.8
+     ],
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/01_cemil.mp3",
+   "metin": "Nermin Abla, yeni aynam geldi, tam boy!",
+   "kelimeler": [
+    [
+     "Nermin",
+     0.08,
+     0.4
+    ],
+    [
+     "Abla,",
+     0.48,
+     0.96
+    ],
+    [
+     "yeni",
+     1.12,
+     1.28
+    ],
+    [
+     "aynam",
+     1.36,
+     1.68
+    ],
+    [
+     "geldi,",
+     1.72,
+     2.2
+    ],
+    [
+     "tam",
+     2.32,
+     2.56
+    ],
+    [
+     "boy!",
+     2.64,
+     3.2
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.5,
+     "olcek": 1.0
+    },
+    {
+     "id": "pasa",
+     "x": 0.53,
+     "olcek": 0.6,
+     "yukari": 0.035
+    },
+    {
+     "id": "cemil",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/02_nermin.mp3",
+   "metin": "Ee, nasıl?",
+   "kelimeler": [
+    [
+     "Ee,",
+     0.16,
+     0.64
+    ],
+    [
+     "nasıl?",
+     0.8,
+     1.6
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.5,
+     "olcek": 1.0
+    },
+    {
+     "id": "pasa",
+     "x": 0.53,
+     "olcek": 0.6,
+     "yukari": 0.035
+    },
+    {
+     "id": "cemil",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/03_cemil.mp3",
+   "metin": "Bilmiyorum, sabahtan beri sıram gelmedi.",
+   "kelimeler": [
+    [
+     "Bilmiyorum,",
+     0.16,
+     1.04
+    ],
+    [
+     "sabahtan",
+     1.28,
+     1.84
+    ],
+    [
+     "beri",
+     1.92,
+     2.04
+    ],
+    [
+     "sıram",
+     2.08,
+     2.4
+    ],
+    [
+     "gelmedi.",
+     2.52,
+     3.2
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.5,
+     "olcek": 1.0
+    },
+    {
+     "id": "pasa",
+     "x": 0.53,
+     "olcek": 0.6,
+     "yukari": 0.035
+    },
+    {
+     "id": "cemil",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.8,
+     0.8
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/04_nermin.mp3",
+   "metin": "Kim bakıyor?",
+   "kelimeler": [
+    [
+     "Kim",
+     0.16,
+     0.32
+    ],
+    [
+     "bakıyor?",
+     0.44,
+     1.12
+    ]
+   ],
+   "bosluk": 0.2
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.5,
+     "olcek": 1.0
+    },
+    {
+     "id": "pasa",
+     "x": 0.53,
+     "olcek": 0.6,
+     "yukari": 0.035
+    },
+    {
+     "id": "cemil",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.3,
+     1.8
+    ],
+    "x": [
+     0.45,
+     0.53
+    ],
+    "y": [
+     0.62,
+     0.7
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/05_cemil.mp3",
+   "metin": "Paşa. Üç saattir kendine bakıyor.",
+   "kelimeler": [
+    [
+     "Paşa.",
+     0.08,
+     0.76
+    ],
+    [
+     "Üç",
+     0.96,
+     1.12
+    ],
+    [
+     "saattir",
+     1.2,
+     1.68
+    ],
+    [
+     "kendine",
+     1.72,
+     2.08
+    ],
+    [
+     "bakıyor.",
+     2.16,
+     2.88
+    ]
+   ],
+   "bosluk": 0.2,
+   "efekt": [
+    {
+     "dosya": "ses/miyav.mp3",
+     "t": 1.2,
+     "ses": 0.4
+    }
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.5,
+     "olcek": 1.0
+    },
+    {
+     "id": "pasa",
+     "x": 0.53,
+     "olcek": 0.6,
+     "yukari": 0.035
+    },
+    {
+     "id": "cemil",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.8,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "gozluk"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.4
+    ],
+    "x": [
+     0.74,
+     0.8
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/06_nermin.mp3",
+   "metin": "Sana benzemiş Cemil.",
+   "kelimeler": [
+    [
+     "Sana",
+     0.24,
+     0.48
+    ],
+    [
+     "benzemiş",
+     0.56,
+     1.12
+    ],
+    [
+     "Cemil.",
+     1.16,
+     1.92
+    ]
+   ],
+   "bosluk": 0.6
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.4,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Yedek anahtar!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

@@ -1,0 +1,519 @@
+{
+ "ad": "b69_hayrinin_emekliligi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_aksam_cay.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "HAYRİ'NİN EMEKLİLİĞİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 69"
+ },
+ "beats": [
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    },
+    {
+     "id": "nermin",
+     "x": 0.38,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    },
+    {
+     "id": "zeynep",
+     "x": 0.62,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "x": [
+     0.5,
+     0.6
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/01_hayri.mp3",
+   "metin": "Arkadaşlar, ben emekli oluyorum.",
+   "kelimeler": [
+    [
+     "Arkadaşlar,",
+     0.16,
+     1.28
+    ],
+    [
+     "ben",
+     1.36,
+     1.68
+    ],
+    [
+     "emekli",
+     1.76,
+     2.08
+    ],
+    [
+     "oluyorum.",
+     2.16,
+     2.8
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.78,
+     "poz": "el"
+    },
+    {
+     "id": "nermin",
+     "x": 0.38,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.78
+    },
+    {
+     "id": "zeynep",
+     "x": 0.62,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.78
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.14,
+     0.14
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "ses": "ses/02_cemil.mp3",
+   "metin": "Ne? Sokak sensiz olur mu usta?",
+   "kelimeler": [
+    [
+     "Ne?",
+     0.16,
+     0.64
+    ],
+    [
+     "Sokak",
+     0.88,
+     1.2
+    ],
+    [
+     "sensiz",
+     1.28,
+     1.68
+    ],
+    [
+     "olur",
+     1.76,
+     1.92
+    ],
+    [
+     "mu",
+     2.0,
+     2.08
+    ],
+    [
+     "usta?",
+     2.28,
+     2.8
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.78
+    },
+    {
+     "id": "nermin",
+     "x": 0.38,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.78
+    },
+    {
+     "id": "zeynep",
+     "x": 0.62,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.78
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.38,
+     0.38
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "ses": "ses/03_nermin.mp3",
+   "metin": "Defter ne olacak Hayri?",
+   "kelimeler": [
+    [
+     "Defter",
+     0.16,
+     0.56
+    ],
+    [
+     "ne",
+     0.64,
+     0.72
+    ],
+    [
+     "olacak",
+     0.76,
+     1.12
+    ],
+    [
+     "Hayri?",
+     1.2,
+     1.92
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    },
+    {
+     "id": "nermin",
+     "x": 0.38,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.78
+    },
+    {
+     "id": "zeynep",
+     "x": 0.62,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.78,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.86,
+     0.86
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/04_hayri.mp3",
+   "metin": "Merak etmeyin.",
+   "kelimeler": [
+    [
+     "Merak",
+     0.24,
+     0.56
+    ],
+    [
+     "etmeyin.",
+     0.64,
+     1.44
+    ]
+   ],
+   "bosluk": 0.35,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    },
+    {
+     "id": "nermin",
+     "x": 0.38,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "olcek": 0.78
+    },
+    {
+     "id": "zeynep",
+     "x": 0.62,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.78
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.78
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.62,
+     0.62
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "ses": "ses/05_zeynep.mp3",
+   "metin": "Kime devrediyorsun?",
+   "kelimeler": [
+    [
+     "Kime",
+     0.08,
+     0.32
+    ],
+    [
+     "devrediyorsun?",
+     0.44,
+     1.52
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.14,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.78
+    },
+    {
+     "id": "nermin",
+     "x": 0.38,
+     "gorunus": "on",
+     "ifade": "kizgin",
+     "olcek": 0.78
+    },
+    {
+     "id": "zeynep",
+     "x": 0.62,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.78
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.78
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.76,
+     0.82
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/06_hayri.mp3",
+   "metin": "Kimseye. Ben emekli oluyorum, defter açık kalıyor.",
+   "kelimeler": [
+    [
+     "Kimseye.",
+     0.08,
+     1.12
+    ],
+    [
+     "Ben",
+     1.2,
+     1.28
+    ],
+    [
+     "emekli",
+     1.36,
+     1.68
+    ],
+    [
+     "oluyorum,",
+     1.76,
+     2.4
+    ],
+    [
+     "defter",
+     2.52,
+     2.8
+    ],
+    [
+     "açık",
+     2.84,
+     3.04
+    ],
+    [
+     "kalıyor.",
+     3.12,
+     3.76
+    ]
+   ],
+   "bosluk": 0.6,
+   "odak": 0.0,
+   "kart": {
+    "metin": "VERESİYE DEFTERİ: AÇIK",
+    "t": 1.2,
+    "y": 0.2,
+    "boy": 0.024
+   }
+  },
+  {
+   "set": "sokak_aksam",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "olcek": 0.8
+    },
+    {
+     "id": "pasa",
+     "x": 0.55,
+     "olcek": 0.7,
+     "goz": "kapali"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Kış uykusu!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

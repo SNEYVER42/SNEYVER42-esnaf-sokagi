@@ -1,0 +1,549 @@
+{
+ "ad": "b66_yedek_anahtar",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "fon": "ses/fon_sabah_kepenk.mp3",
+ "fon_ses": 0.06,
+ "kapak": {
+  "baslik": "YEDEK ANAHTAR",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 66"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": [
+      0.05,
+      0.3
+     ],
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "poz": "el"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.45,
+     0.45
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/01_yusuf.mp3",
+   "metin": "Usta, dükkânın kapısı kilitli, anahtarı unuttum!",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.08,
+     0.56
+    ],
+    [
+     "dükkânın",
+     0.72,
+     1.12
+    ],
+    [
+     "kapısı",
+     1.2,
+     1.52
+    ],
+    [
+     "kilitli,",
+     1.56,
+     2.16
+    ],
+    [
+     "anahtarı",
+     2.32,
+     2.72
+    ],
+    [
+     "unuttum!",
+     2.8,
+     3.6
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.5
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true,
+     "poz": "el"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/02_hayri.mp3",
+   "metin": "Yedeği bende.",
+   "kelimeler": [
+    [
+     "Yedeği",
+     0.24,
+     0.56
+    ],
+    [
+     "bende.",
+     0.6,
+     1.36
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.5,
+   "efekt": [
+    {
+     "dosya": "ses/anahtar.mp3",
+     "t": 0.2,
+     "ses": 0.45
+    }
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/03_yusuf.mp3",
+   "metin": "Sende mi? Ben sana hiç vermedim ki.",
+   "kelimeler": [
+    [
+     "Sende",
+     0.24,
+     0.56
+    ],
+    [
+     "mi?",
+     0.68,
+     1.04
+    ],
+    [
+     "Ben",
+     1.28,
+     1.44
+    ],
+    [
+     "sana",
+     1.52,
+     1.68
+    ],
+    [
+     "hiç",
+     1.76,
+     1.92
+    ],
+    [
+     "vermedim",
+     2.0,
+     2.4
+    ],
+    [
+     "ki.",
+     2.48,
+     2.88
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.5
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.2,
+     1.28
+    ],
+    "x": [
+     0.55,
+     0.55
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/04_hayri.mp3",
+   "metin": "Bütün sokağın yedeği bende oğlum.",
+   "kelimeler": [
+    [
+     "Bütün",
+     0.16,
+     0.48
+    ],
+    [
+     "sokağın",
+     0.52,
+     0.88
+    ],
+    [
+     "yedeği",
+     0.96,
+     1.28
+    ],
+    [
+     "bende",
+     1.36,
+     1.68
+    ],
+    [
+     "oğlum.",
+     1.76,
+     2.4
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.5,
+   "efekt": [
+    {
+     "dosya": "ses/anahtar.mp3",
+     "t": 0.0,
+     "ses": 0.4
+    }
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "poz": "el"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/05_yusuf.mp3",
+   "metin": "Usta, sen niye dükkânı açmıyorsun?",
+   "kelimeler": [
+    [
+     "Usta,",
+     0.08,
+     0.68
+    ],
+    [
+     "sen",
+     0.88,
+     1.12
+    ],
+    [
+     "niye",
+     1.2,
+     1.36
+    ],
+    [
+     "dükkânı",
+     1.44,
+     1.8
+    ],
+    [
+     "açmıyorsun?",
+     1.84,
+     2.72
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/06_hayri.mp3",
+   "metin": "Benim anahtarım kayıp.",
+   "kelimeler": [
+    [
+     "Benim",
+     0.24,
+     0.64
+    ],
+    [
+     "anahtarım",
+     0.72,
+     1.28
+    ],
+    [
+     "kayıp.",
+     1.32,
+     2.08
+    ]
+   ],
+   "bosluk": 0.2,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "uzgun",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "ses": "ses/07_yusuf.mp3",
+   "metin": "Yedeği?",
+   "kelimeler": [
+    [
+     "Yedeği?",
+     0.24,
+     1.12
+    ]
+   ],
+   "bosluk": 0.3,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.68,
+     "gorunus": "on",
+     "ifade": "uzgun",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.4
+    ],
+    "x": [
+     0.6200000000000001,
+     0.68
+    ],
+    "y": [
+     0.58,
+     0.57
+    ]
+   },
+   "konusan": "hayri",
+   "ses": "ses/08_hayri.mp3",
+   "metin": "Hatırlamıyorum, kime verdim?",
+   "kelimeler": [
+    [
+     "Hatırlamıyorum,",
+     0.16,
+     1.44
+    ],
+    [
+     "kime",
+     1.48,
+     1.68
+    ],
+    [
+     "verdim?",
+     1.76,
+     2.56
+    ]
+   ],
+   "bosluk": 0.6,
+   "odak": 0.0
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.9,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.35,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8,
+     "poz": "telefon"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Fotoğrafçı Yusuf!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ]
+}

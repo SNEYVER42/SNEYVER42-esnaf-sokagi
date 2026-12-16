@@ -153,6 +153,8 @@ def main():
     vin = 1 - 0.24 * (((xx - W / 2) / (W * 0.78)) ** 2 + ((yy - H / 2) / (H * 0.72)) ** 2)
     vin = np.clip(vin, 0.65, 1)[..., None].astype(np.float32)
     rng = np.random.default_rng(3)
+    kr = np.random.default_rng(7)
+    KAR = [(kr.random(), kr.random(), 3 + kr.random() * 8, 50 + kr.random() * 120, kr.random() * 6.28) for _ in range(140)]
     grain = [cv2.GaussianBlur(rng.normal(0, 0.012, (H, W)).astype(np.float32), (0, 0), 0.7)[..., None] for _ in range(6)]
     px_birim = 1.5 * H / 2560
 
@@ -202,6 +204,12 @@ def main():
             isik = isik[1] if tl >= (isik[2] if len(isik) > 2 else 0.4) else isik[0]
         c = c * vin * np.float32(isik)
         c += grain[b["_no"] % 6]
+        if b.get("kar_yag"):  # yağan kar: sahneler arası kesintisiz (genel zamana bağlı), kâğıt beyazı yuvarlaklar
+            T = b["_bas"] + tl
+            for fx_, fy_, fr, fv, fs in KAR:
+                x = (fx_ * W + math.sin(T * 0.8 + fs) * 18) % W
+                y = (fy_ * H + fv * T) % (H + 40) - 20
+                cv2.circle(c, (int(x), int(y)), int(fr), (0.97, 0.96, 0.93), -1, cv2.LINE_AA)
         kartlar = b.get("kart") or []
         if isinstance(kartlar, dict):
             kartlar = [kartlar]
