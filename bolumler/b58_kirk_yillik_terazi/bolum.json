@@ -1,0 +1,836 @@
+{
+ "ad": "b58_kirk_yillik_terazi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "KIRK YILLIK TERAZİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 58"
+ },
+ "beats": [
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Hayri, yarım kilo peynir ver.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YARIM KİLO PEYNİR",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_nermin.mp3",
+   "kelimeler": [
+    [
+     "Hayri,",
+     0.16,
+     0.76
+    ],
+    [
+     "yarım",
+     0.96,
+     1.2
+    ],
+    [
+     "kilo",
+     1.28,
+     1.44
+    ],
+    [
+     "peynir",
+     1.52,
+     1.84
+    ],
+    [
+     "ver.",
+     1.92,
+     2.48
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Tartıyorum abla.",
+   "bosluk": 0.25,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Tartıyorum",
+     0.16,
+     0.72
+    ],
+    [
+     "abla.",
+     0.8,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kaç geldi?",
+   "bosluk": 0.25,
+   "ses": "ses/03_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kaç",
+     0.16,
+     0.4
+    ],
+    [
+     "geldi?",
+     0.48,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Altı yüz gram.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Terazi: 600 gram",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "Altı",
+     0.24,
+     0.44
+    ],
+    [
+     "yüz",
+     0.48,
+     0.56
+    ],
+    [
+     "gram.",
+     0.64,
+     1.28
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Yarım kilo dedim.",
+   "bosluk": 0.25,
+   "ses": "ses/05_nermin.mp3",
+   "kelimeler": [
+    [
+     "Yarım",
+     0.24,
+     0.48
+    ],
+    [
+     "kilo",
+     0.56,
+     0.8
+    ],
+    [
+     "dedim.",
+     0.88,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kesince fazla gitti.",
+   "bosluk": 0.25,
+   "ses": "ses/06_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kesince",
+     0.24,
+     0.72
+    ],
+    [
+     "fazla",
+     0.8,
+     1.12
+    ],
+    [
+     "gitti.",
+     1.16,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Fazlasını alır mısın?",
+   "bosluk": 0.25,
+   "ses": "ses/07_nermin.mp3",
+   "kelimeler": [
+    [
+     "Fazlasını",
+     0.16,
+     0.72
+    ],
+    [
+     "alır",
+     0.8,
+     0.96
+    ],
+    [
+     "mısın?",
+     1.0,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kesilen peynir geri yapışmaz abla.",
+   "bosluk": 0.25,
+   "ses": "ses/08_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kesilen",
+     0.08,
+     0.56
+    ],
+    [
+     "peynir",
+     0.64,
+     1.04
+    ],
+    [
+     "geri",
+     1.28,
+     1.48
+    ],
+    [
+     "yapışmaz",
+     1.52,
+     2.0
+    ],
+    [
+     "abla.",
+     2.08,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O zaman terazin bozuk.",
+   "bosluk": 0.25,
+   "ses": "ses/09_nermin.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "terazin",
+     0.8,
+     1.28
+    ],
+    [
+     "bozuk.",
+     1.36,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kırk yıllık terazi!",
+   "bosluk": 0.25,
+   "ses": "ses/10_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kırk",
+     0.08,
+     0.32
+    ],
+    [
+     "yıllık",
+     0.4,
+     0.72
+    ],
+    [
+     "terazi!",
+     0.84,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kaç yıldır kalibre edilmedi?",
+   "bosluk": 0.25,
+   "ses": "ses/11_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kaç",
+     0.08,
+     0.32
+    ],
+    [
+     "yıldır",
+     0.4,
+     0.72
+    ],
+    [
+     "kalibre",
+     0.8,
+     1.12
+    ],
+    [
+     "edilmedi?",
+     1.2,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kırk yıl. Ama hep bir tarafa yanılıyor, benim tarafıma. Güvenilir terazi.",
+   "bosluk": 0.6,
+   "ses": "ses/12_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kırk",
+     0.08,
+     0.32
+    ],
+    [
+     "yıl.",
+     0.4,
+     0.96
+    ],
+    [
+     "Ama",
+     1.2,
+     1.44
+    ],
+    [
+     "hep",
+     1.52,
+     1.76
+    ],
+    [
+     "bir",
+     1.84,
+     1.92
+    ],
+    [
+     "tarafa",
+     2.0,
+     2.24
+    ],
+    [
+     "yanılıyor,",
+     2.32,
+     3.04
+    ],
+    [
+     "benim",
+     3.12,
+     3.28
+    ],
+    [
+     "tarafıma.",
+     3.36,
+     4.24
+    ],
+    [
+     "Güvenilir",
+     4.28,
+     4.8
+    ],
+    [
+     "terazi.",
+     4.92,
+     5.6
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Çay Ocaği Taşindi!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_bakkal.mp3",
+ "fon_ses": 0.06
+}

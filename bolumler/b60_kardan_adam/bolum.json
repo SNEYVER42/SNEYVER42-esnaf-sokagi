@@ -1,0 +1,801 @@
+{
+ "ad": "b60_kardan_adam",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "KARDAN ADAM",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 60"
+ },
+ "beats": [
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abla, kar yağıyor! Kardan adam yapalım!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "KAR YAĞIYOR ❄",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.137,
+     0.6
+    ],
+    [
+     "kar",
+     0.72,
+     0.96
+    ],
+    [
+     "yağıyor!",
+     1.04,
+     1.6
+    ],
+    [
+     "Kardan",
+     1.76,
+     2.08
+    ],
+    [
+     "adam",
+     2.2,
+     2.32
+    ],
+    [
+     "yapalım!",
+     2.36,
+     3.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ben üşürüm oğlum.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.24,
+     0.4
+    ],
+    [
+     "üşürüm",
+     0.48,
+     0.88
+    ],
+    [
+     "oğlum.",
+     0.96,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Sen sadece atkı ver.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/03_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Sen",
+     0.16,
+     0.4
+    ],
+    [
+     "sadece",
+     0.48,
+     0.96
+    ],
+    [
+     "atkı",
+     1.04,
+     1.36
+    ],
+    [
+     "ver.",
+     1.52,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Hangi atkı?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "Hangi",
+     0.16,
+     0.48
+    ],
+    [
+     "atkı?",
+     0.56,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Vitrindeki kırmızı.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/05_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Vitrindeki",
+     0.16,
+     0.8
+    ],
+    [
+     "kırmızı.",
+     0.88,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O satılık!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "satılık!",
+     0.24,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Kardan adam reklam yapar abla.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/07_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Kardan",
+     0.16,
+     0.48
+    ],
+    [
+     "adam",
+     0.64,
+     0.8
+    ],
+    [
+     "reklam",
+     1.04,
+     1.36
+    ],
+    [
+     "yapar",
+     1.44,
+     1.68
+    ],
+    [
+     "abla.",
+     1.76,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Nasıl reklam?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Nasıl",
+     0.16,
+     0.48
+    ],
+    [
+     "reklam?",
+     0.56,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Herkes görür, sorar: bu atkı nereden?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/09_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Herkes",
+     0.08,
+     0.48
+    ],
+    [
+     "görür,",
+     0.56,
+     1.2
+    ],
+    [
+     "sorar:",
+     1.36,
+     2.08
+    ],
+    [
+     "bu",
+     2.32,
+     2.4
+    ],
+    [
+     "atkı",
+     2.48,
+     2.76
+    ],
+    [
+     "nereden?",
+     2.8,
+     3.52
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Peki, ver bakalım.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Peki,",
+     0.16,
+     0.88
+    ],
+    [
+     "ver",
+     0.96,
+     1.12
+    ],
+    [
+     "bakalım.",
+     1.24,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Bak! Kardan adam hazır!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Kardan adam · kırmızı atkı",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/11_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Bak!",
+     0.08,
+     0.56
+    ],
+    [
+     "Kardan",
+     0.72,
+     1.04
+    ],
+    [
+     "adam",
+     1.12,
+     1.28
+    ],
+    [
+     "hazır!",
+     1.36,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Güzel. Kar erirse atkıyı geri getir. Erimezse kira yazıyorum, kardan adam da müşteri sayılır.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Güzel.",
+     0.133,
+     0.76
+    ],
+    [
+     "Kar",
+     0.96,
+     1.12
+    ],
+    [
+     "erirse",
+     1.2,
+     1.68
+    ],
+    [
+     "atkıyı",
+     1.76,
+     2.16
+    ],
+    [
+     "geri",
+     2.24,
+     2.4
+    ],
+    [
+     "getir.",
+     2.52,
+     3.0
+    ],
+    [
+     "Erimezse",
+     3.2,
+     3.76
+    ],
+    [
+     "kira",
+     3.84,
+     4.08
+    ],
+    [
+     "yazıyorum,",
+     4.16,
+     4.88
+    ],
+    [
+     "kardan",
+     4.96,
+     5.28
+    ],
+    [
+     "adam",
+     5.4,
+     5.52
+    ],
+    [
+     "da",
+     5.6,
+     5.68
+    ],
+    [
+     "müşteri",
+     5.76,
+     6.04
+    ],
+    [
+     "sayılır.",
+     6.08,
+     6.8
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Takip et, sokak devam ediyor!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_sokak.mp3",
+ "fon_ses": 0.06
+}

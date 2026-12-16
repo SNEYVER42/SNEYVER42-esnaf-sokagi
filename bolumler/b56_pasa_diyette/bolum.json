@@ -1,0 +1,846 @@
+{
+ "ad": "b56_pasa_diyette",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "PAŞA DİYETTE",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 56"
+ },
+ "beats": [
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hayri amca, Paşa şişmanlamış mı?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "PAŞA: KIŞ KİLOSU 🐈",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.48
+    ],
+    [
+     "amca,",
+     0.6,
+     1.2
+    ],
+    [
+     "Paşa",
+     1.28,
+     1.52
+    ],
+    [
+     "şişmanlamış",
+     1.6,
+     2.24
+    ],
+    [
+     "mı?",
+     2.32,
+     2.88
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kış kilosu.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kış",
+     0.08,
+     0.32
+    ],
+    [
+     "kilosu.",
+     0.4,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Diyete sokalım.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/03_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Diyete",
+     0.16,
+     0.48
+    ],
+    [
+     "sokalım.",
+     0.56,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Ben bir kap mama veriyorum.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.24,
+     0.4
+    ],
+    [
+     "bir",
+     0.48,
+     0.56
+    ],
+    [
+     "kap",
+     0.64,
+     0.88
+    ],
+    [
+     "mama",
+     0.96,
+     1.2
+    ],
+    [
+     "veriyorum.",
+     1.28,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Ben de bir kap veriyorum.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/05_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.24,
+     0.4
+    ],
+    [
+     "de",
+     0.48,
+     0.56
+    ],
+    [
+     "bir",
+     0.6,
+     0.64
+    ],
+    [
+     "kap",
+     0.72,
+     0.88
+    ],
+    [
+     "veriyorum.",
+     0.96,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Sen de mi?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/06_hayri.mp3",
+   "kelimeler": [
+    [
+     "Sen",
+     0.24,
+     0.4
+    ],
+    [
+     "de",
+     0.48,
+     0.56
+    ],
+    [
+     "mi?",
+     0.68,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Cemil abi de veriyormuş.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/07_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Cemil",
+     0.16,
+     0.4
+    ],
+    [
+     "abi",
+     0.48,
+     0.64
+    ],
+    [
+     "de",
+     0.72,
+     0.8
+    ],
+    [
+     "veriyormuş.",
+     0.88,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Nermin?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/08_hayri.mp3",
+   "kelimeler": [
+    [
+     "Nermin?",
+     0.16,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "O da süt veriyor.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/09_zeynep.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "da",
+     0.2,
+     0.24
+    ],
+    [
+     "süt",
+     0.32,
+     0.56
+    ],
+    [
+     "veriyor.",
+     0.64,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kedi dört öğün yiyor!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/10_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kedi",
+     0.08,
+     0.32
+    ],
+    [
+     "dört",
+     0.48,
+     0.72
+    ],
+    [
+     "öğün",
+     0.8,
+     1.04
+    ],
+    [
+     "yiyor!",
+     1.12,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Beş. Yusuf simit veriyor.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Günde 5 öğün!",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/11_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Beş.",
+     0.24,
+     0.88
+    ],
+    [
+     "Yusuf",
+     1.12,
+     1.52
+    ],
+    [
+     "simit",
+     1.68,
+     1.92
+    ],
+    [
+     "veriyor.",
+     2.0,
+     2.72
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "O zaman diyete Paşa değil, mahalle girsin. Kedi bizden iyi besleniyor.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "ses": "ses/12_hayri.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "diyete",
+     0.8,
+     1.2
+    ],
+    [
+     "Paşa",
+     1.28,
+     1.52
+    ],
+    [
+     "değil,",
+     1.6,
+     1.96
+    ],
+    [
+     "mahalle",
+     2.08,
+     2.4
+    ],
+    [
+     "girsin.",
+     2.48,
+     2.96
+    ],
+    [
+     "Kedi",
+     3.28,
+     3.52
+    ],
+    [
+     "bizden",
+     3.6,
+     3.84
+    ],
+    [
+     "iyi",
+     3.88,
+     4.0
+    ],
+    [
+     "besleniyor.",
+     4.12,
+     4.88
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Köpük Sanati!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_sokak.mp3",
+ "fon_ses": 0.06
+}

@@ -1,0 +1,849 @@
+{
+ "ad": "b53_randevu_sistemi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "RANDEVU SİSTEMİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 53"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Cemil, randevu almam lazım mı?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YENİ: ONLİNE RANDEVU",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_nermin.mp3",
+   "kelimeler": [
+    [
+     "Cemil,",
+     0.16,
+     0.72
+    ],
+    [
+     "randevu",
+     0.88,
+     1.28
+    ],
+    [
+     "almam",
+     1.36,
+     1.68
+    ],
+    [
+     "lazım",
+     1.72,
+     2.08
+    ],
+    [
+     "mı?",
+     2.16,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Artık uygulama var abla.",
+   "bosluk": 0.25,
+   "ses": "ses/02_cemil.mp3",
+   "kelimeler": [
+    [
+     "Artık",
+     0.16,
+     0.48
+    ],
+    [
+     "uygulama",
+     0.64,
+     1.04
+    ],
+    [
+     "var",
+     1.12,
+     1.2
+    ],
+    [
+     "abla.",
+     1.28,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ne uygulaması?",
+   "bosluk": 0.25,
+   "ses": "ses/03_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "uygulaması?",
+     0.32,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Telefondan saat seçiyorsun.",
+   "bosluk": 0.25,
+   "ses": "ses/04_cemil.mp3",
+   "kelimeler": [
+    [
+     "Telefondan",
+     0.16,
+     0.72
+    ],
+    [
+     "saat",
+     0.8,
+     1.12
+    ],
+    [
+     "seçiyorsun.",
+     1.2,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ben buradayım, sen buradasın.",
+   "bosluk": 0.25,
+   "ses": "ses/05_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "buradayım,",
+     0.4,
+     1.24
+    ],
+    [
+     "sen",
+     1.44,
+     1.68
+    ],
+    [
+     "buradasın.",
+     1.76,
+     2.56
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Kurallar abla, sistem böyle.",
+   "bosluk": 0.25,
+   "ses": "ses/06_cemil.mp3",
+   "kelimeler": [
+    [
+     "Kurallar",
+     0.08,
+     0.56
+    ],
+    [
+     "abla,",
+     0.8,
+     1.44
+    ],
+    [
+     "sistem",
+     1.52,
+     1.84
+    ],
+    [
+     "böyle.",
+     1.92,
+     2.56
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Peki boş saat var mı?",
+   "bosluk": 0.25,
+   "ses": "ses/07_nermin.mp3",
+   "kelimeler": [
+    [
+     "Peki",
+     0.08,
+     0.48
+    ],
+    [
+     "boş",
+     0.8,
+     0.96
+    ],
+    [
+     "saat",
+     1.04,
+     1.36
+    ],
+    [
+     "var",
+     1.48,
+     1.6
+    ],
+    [
+     "mı?",
+     1.72,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Bugün dolu.",
+   "bosluk": 0.25,
+   "ses": "ses/08_cemil.mp3",
+   "kelimeler": [
+    [
+     "Bugün",
+     0.24,
+     0.56
+    ],
+    [
+     "dolu.",
+     0.8,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Dükkânda kimse yok ama?",
+   "bosluk": 0.25,
+   "ses": "ses/09_nermin.mp3",
+   "kelimeler": [
+    [
+     "Dükkânda",
+     0.08,
+     0.56
+    ],
+    [
+     "kimse",
+     0.64,
+     0.96
+    ],
+    [
+     "yok",
+     1.04,
+     1.2
+    ],
+    [
+     "ama?",
+     1.36,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Hepsini ben aldım. Dinleniyorum.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Tüm saatler: CEMİL",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/10_cemil.mp3",
+   "kelimeler": [
+    [
+     "Hepsini",
+     0.08,
+     0.48
+    ],
+    [
+     "ben",
+     0.56,
+     0.64
+    ],
+    [
+     "aldım.",
+     0.72,
+     1.24
+    ],
+    [
+     "Dinleniyorum.",
+     1.44,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kendine mi randevu verdin?",
+   "bosluk": 0.25,
+   "ses": "ses/11_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kendine",
+     0.08,
+     0.48
+    ],
+    [
+     "mi",
+     0.52,
+     0.56
+    ],
+    [
+     "randevu",
+     0.64,
+     1.04
+    ],
+    [
+     "verdin?",
+     1.12,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Evet. Saat ikiden beşe kadar ayna karşısında fön. Sistem dedim abla, sistem.",
+   "bosluk": 0.6,
+   "ses": "ses/12_cemil.mp3",
+   "kelimeler": [
+    [
+     "Evet.",
+     0.144,
+     0.8
+    ],
+    [
+     "Saat",
+     1.04,
+     1.36
+    ],
+    [
+     "ikiden",
+     1.44,
+     1.76
+    ],
+    [
+     "beşe",
+     1.84,
+     2.08
+    ],
+    [
+     "kadar",
+     2.12,
+     2.48
+    ],
+    [
+     "ayna",
+     2.64,
+     2.88
+    ],
+    [
+     "karşısında",
+     2.96,
+     3.52
+    ],
+    [
+     "fön.",
+     3.6,
+     3.92
+    ],
+    [
+     "Sistem",
+     4.4,
+     4.88
+    ],
+    [
+     "dedim",
+     4.96,
+     5.2
+    ],
+    [
+     "abla,",
+     5.28,
+     5.76
+    ],
+    [
+     "sistem.",
+     5.8,
+     6.64
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Kahve Karti!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06
+}
