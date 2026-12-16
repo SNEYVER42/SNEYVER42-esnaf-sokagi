@@ -75,6 +75,44 @@ def baglan():
     return org, kanallar
 
 
+def kayitli(org, kanallar):
+    """Buffer'da zaten olan (planlı/gönderilmiş/taslak/hatalı) gönderilerin video adları ve metinleri."""
+    adlar, metinler, after = set(), set(), None
+    ids = [k["id"] for k in kanallar]
+    while True:
+        a = f", after: {s(after)}" if after else ""
+        d = gql(f"""query {{ posts(input: {{ organizationId: {s(org)}, filter: {{ channelIds: {s(ids)}, status: [scheduled, sent, draft, error] }} }}, first: 100{a}) {{
+            edges {{ node {{ text assets {{ source }} }} }} pageInfo {{ endCursor hasNextPage }} }} }}""")["posts"]
+        for e in d["edges"]:
+            n = e["node"]
+            metinler.add((n.get("text") or "").strip())
+            adlar |= {(x.get("source") or "").split("?")[0].rsplit("/", 1)[-1] for x in n.get("assets") or []}
+        if not d["pageInfo"]["hasNextPage"]:
+            return adlar, metinler
+        after = d["pageInfo"]["endCursor"]
+
+
+def tekrar(v, kuyruk, adlar, metinler):
+    """TEKRAR KORUMASI: video Buffer'da ya da kuyrukta zaten planlı/paylaşılmışsa True."""
+    ad = os.path.basename(v["dosya"])
+    if ad in adlar or v["aciklama"].strip() in metinler:
+        return True
+    return any(u is not v and u["dosya"] == v["dosya"] and (u.get("planlandi") or u.get("paylasildi")) for u in kuyruk)
+
+
+def ele(kuyruk, bekleyen, adlar, metinler):
+    """Tekrar olanları 'atlandi' diye işaretler, kalanları döndürür."""
+    temiz = []
+    for v in bekleyen:
+        if tekrar(v, kuyruk, adlar, metinler):
+            v["atlandi"] = "Buffer'da/kuyrukta zaten var"
+            print("TEKRAR, atlandı:", v["dosya"])
+        else:
+            temiz.append(v)
+    json.dump(kuyruk, open(KUYRUK, "w"), ensure_ascii=False, indent=1)
+    return temiz
+
+
 LIMIT = 10  # Buffer ücretsiz plan: kanal başına en fazla 10 planlı gönderi
 
 
@@ -89,12 +127,14 @@ def planla(kuyruk):
     dolu = {datetime.strptime(v["planlandi"][:10], "%Y-%m-%d").date() for v in kuyruk if v.get("planlandi")}
     simdi_s = simdi.strftime("%Y-%m-%d %H:%M")
     bos = LIMIT - sum(1 for v in kuyruk if v.get("planlandi", "") > simdi_s)
-    bekleyen = [v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi")
+    bekleyen = [v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi") and not v.get("atlandi")
                 and os.path.exists(os.path.join(os.path.dirname(KUYRUK), "..", v["dosya"]))]
-    print(f"Buffer'da boş yer: {bos}, bekleyen video: {len(bekleyen)}")
     if bos <= 0 or not bekleyen:
+        print(f"Buffer'da boş yer: {bos}, bekleyen video: {len(bekleyen)}")
         return
     org, kanallar = baglan()
+    bekleyen = ele(kuyruk, bekleyen, *kayitli(org, kanallar))
+    print(f"Buffer'da boş yer: {bos}, bekleyen video: {len(bekleyen)}")
     for v in bekleyen[:bos]:
         g = max(gun, datetime.strptime(v["tarih"], "%Y-%m-%d").date()) if v.get("tarih") else gun
         while g in dolu:  # ilk boş güne koy: aynı güne iki video düşmez, arada boş gün kalmaz
@@ -112,7 +152,9 @@ def planla(kuyruk):
 def main():
     kuru = "--kuru" in sys.argv
     if "--kontrol" in sys.argv:  # paylaşmadan bağlantıyı dener
-        print("Buffer bağlantısı tamam. Kanallar:", [k["service"] for k in baglan()[1]])
+        org, kanallar = baglan()
+        adlar, metinler = kayitli(org, kanallar)
+        print("Buffer bağlantısı tamam. Kanallar:", [k["service"] for k in kanallar], "| Buffer'daki gönderi metni:", len(metinler), "| video adı örnek:", sorted(adlar)[:5])
         return
     kuyruk = json.load(open(KUYRUK))
     if "--planla" in sys.argv:
@@ -121,7 +163,7 @@ def main():
     if any(v.get("planlandi", "")[:10] >= bugun for v in kuyruk):  # Buffer'da planlı paylaşım varken cron ekstra paylaşmaz
         print("Buffer'da planlı paylaşım var; günlük paylaşım atlandı.")
         return
-    sira = next((v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi")), None)
+    sira = next((v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi") and not v.get("atlandi")), None)
     if not sira:
         print("Kuyrukta paylaşılacak video yok.")
         return
@@ -133,6 +175,8 @@ def main():
     if not KEY:
         sys.exit("BUFFER_API_KEY secret'ı eksik.")
     org, kanallar = baglan()
+    if not ele(kuyruk, [sira], *kayitli(org, kanallar)):
+        return
     sonuc = gonder(kanallar, sira["aciklama"], yukle(org, sira["dosya"]))
     print(sonuc)
     if all(str(v).startswith("HATA") for v in sonuc.values()):
