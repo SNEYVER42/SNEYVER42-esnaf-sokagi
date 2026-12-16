@@ -8,6 +8,8 @@ import json, os, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 
 GQL = "https://api.buffer.com"
+_S = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "paylasim", "saatler.json")
+SAAT = json.load(open(_S)) if os.path.exists(_S) else {}
 UPLOAD = "https://uploads.buffer.com/uploads/url"
 REPO_RAW = "https://raw.githubusercontent.com/SNEYVER42/SNEYVER42-esnaf-sokagi/main/"
 KUYRUK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "paylasim", "kuyruk.json")
@@ -148,6 +150,8 @@ def planla(kuyruk):
             g += timedelta(days=1)
         dolu.add(g)
         an = datetime(g.year, g.month, g.day, 20, 0, tzinfo=tr) + timedelta(minutes=random.randint(0, 119))
+        if SAAT.get("hazir") and random.random() < 0.8:  # %80 en iyi dilim (scripts/saat_analiz.py), %20 deneme
+            h, m = map(int, random.choice(SAAT["en_iyi"]).split(":")); an = an.replace(hour=h, minute=m + random.randint(0, 29))
         sonuc = gonder(kanallar, v["aciklama"], yukle(org, v["dosya"]), an.isoformat(timespec="seconds"))
         print(v["dosya"], an.strftime("%d.%m %H:%M"), sonuc)
         if all(str(x).startswith("HATA") for x in sonuc.values()):
