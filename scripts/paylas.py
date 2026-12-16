@@ -113,6 +113,13 @@ def ele(kuyruk, bekleyen, adlar, metinler):
     return temiz
 
 
+def depoda(dosya):
+    """Video depoda var mı? (checkout videoları indirmez; git ağacına bakılır)"""
+    import subprocess
+    return bool(subprocess.run(["git", "ls-tree", "--name-only", "HEAD", dosya], capture_output=True, text=True,
+                               cwd=os.path.join(os.path.dirname(KUYRUK), "..")).stdout.strip())
+
+
 LIMIT = 10  # Buffer ücretsiz plan: kanal başına en fazla 10 planlı gönderi
 
 
@@ -128,7 +135,7 @@ def planla(kuyruk):
     simdi_s = simdi.strftime("%Y-%m-%d %H:%M")
     bos = LIMIT - sum(1 for v in kuyruk if v.get("planlandi", "") > simdi_s)
     bekleyen = [v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi") and not v.get("atlandi")
-                and os.path.exists(os.path.join(os.path.dirname(KUYRUK), "..", v["dosya"]))]
+                and depoda(v["dosya"])]
     if bos <= 0 or not bekleyen:
         print(f"Buffer'da boş yer: {bos}, bekleyen video: {len(bekleyen)}")
         return
@@ -167,7 +174,7 @@ def main():
     if not sira:
         print("Kuyrukta paylaşılacak video yok.")
         return
-    if not os.path.exists(os.path.join(os.path.dirname(KUYRUK), "..", sira["dosya"])):
+    if not depoda(sira["dosya"]):
         sys.exit(f"Video depoda yok: {sira['dosya']}")
     if kuru:
         print("video:", REPO_RAW + sira["dosya"], "\n", sira["aciklama"])

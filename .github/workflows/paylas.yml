@@ -17,6 +17,12 @@ jobs:
     timeout-minutes: 140
     steps:
       - uses: actions/checkout@v4
+        with:  # videolar (final/) indirilmez: checkout saniyeler sürer
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            paylasim
+          sparse-checkout-cone-mode: false
       - name: Rastgele saat (20:00-21:30 başlangıç)
         if: (github.event_name == 'schedule' && github.event.schedule == '0 17 * * *') || github.event.inputs.bekleme == 'evet'
         run: sleep $(( RANDOM % 5400 ))
