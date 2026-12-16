@@ -44,5 +44,6 @@ jobs:
       - name: Kaydet
         run: |
           git config user.name "esnaf-render" && git config user.email "actions@github.com"
-          git add final && git commit -m "render: ${{ steps.b.outputs.list }}" || exit 0
+          mkdir -p docs/kapak && for f in final/*.mp4; do a=$(basename $f .mp4); [ -f docs/kapak/$a.jpg ] || ffmpeg -loglevel error -ss 1 -i $f -frames:v 1 -vf scale=360:-2 -q:v 5 docs/kapak/$a.jpg; done
+          git add final docs/kapak && git commit -m "render: ${{ steps.b.outputs.list }}" || exit 0
           git pull -q --rebase && git push
