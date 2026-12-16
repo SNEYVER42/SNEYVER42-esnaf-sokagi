@@ -86,9 +86,7 @@ def planla(kuyruk):
     tr = timezone(timedelta(hours=3))
     simdi = datetime.now(tr)
     gun = simdi.date() if simdi.hour < 19 else simdi.date() + timedelta(days=1)
-    planli = [datetime.strptime(v["planlandi"][:10], "%Y-%m-%d").date() for v in kuyruk if v.get("planlandi")]
-    if planli:  # zaten planlı günlerin arkasına ekle, aynı güne iki video düşmesin
-        gun = max(gun, max(planli) + timedelta(days=1))
+    dolu = {datetime.strptime(v["planlandi"][:10], "%Y-%m-%d").date() for v in kuyruk if v.get("planlandi")}
     simdi_s = simdi.strftime("%Y-%m-%d %H:%M")
     bos = LIMIT - sum(1 for v in kuyruk if v.get("planlandi", "") > simdi_s)
     bekleyen = [v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi")
@@ -98,16 +96,17 @@ def planla(kuyruk):
         return
     org, kanallar = baglan()
     for v in bekleyen[:bos]:
-        if v.get("tarih"):
-            gun = max(gun, datetime.strptime(v["tarih"], "%Y-%m-%d").date())
-        an = datetime(gun.year, gun.month, gun.day, 20, 0, tzinfo=tr) + timedelta(minutes=random.randint(0, 119))
+        g = max(gun, datetime.strptime(v["tarih"], "%Y-%m-%d").date()) if v.get("tarih") else gun
+        while g in dolu:  # ilk boş güne koy: aynı güne iki video düşmez, arada boş gün kalmaz
+            g += timedelta(days=1)
+        dolu.add(g)
+        an = datetime(g.year, g.month, g.day, 20, 0, tzinfo=tr) + timedelta(minutes=random.randint(0, 119))
         sonuc = gonder(kanallar, v["aciklama"], yukle(org, v["dosya"]), an.isoformat(timespec="seconds"))
         print(v["dosya"], an.strftime("%d.%m %H:%M"), sonuc)
         if all(str(x).startswith("HATA") for x in sonuc.values()):
             sys.exit("Planlama hatası, durdu.")
         v.update(planlandi=an.strftime("%Y-%m-%d %H:%M"), buffer=sonuc)
         json.dump(kuyruk, open(KUYRUK, "w"), ensure_ascii=False, indent=1)  # her adımda kaydet
-        gun += timedelta(days=1)
 
 
 def main():
