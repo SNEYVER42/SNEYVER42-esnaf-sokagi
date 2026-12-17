@@ -1,0 +1,907 @@
+{
+ "ad": "b81_dilek_parasi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "DİLEK PARASI",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 81"
+ },
+ "beats": [
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Yusuf, kasa yine on lira fazla çıktı!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "KASA: +10 TL ⁉️",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_hayri.mp3",
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.08,
+     0.64
+    ],
+    [
+     "kasa",
+     0.8,
+     1.04
+    ],
+    [
+     "yine",
+     1.12,
+     1.36
+    ],
+    [
+     "on",
+     1.4,
+     1.44
+    ],
+    [
+     "lira",
+     1.52,
+     1.68
+    ],
+    [
+     "fazla",
+     1.76,
+     2.08
+    ],
+    [
+     "çıktı!",
+     2.16,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Fazla mı? Eksik değil mi?",
+   "bosluk": 0.25,
+   "ses": "ses/02_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Fazla",
+     0.16,
+     0.56
+    ],
+    [
+     "mı?",
+     0.68,
+     1.04
+    ],
+    [
+     "Eksik",
+     1.28,
+     1.6
+    ],
+    [
+     "değil",
+     1.68,
+     1.92
+    ],
+    [
+     "mi?",
+     2.04,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Fazla. Üç gündür her akşam.",
+   "bosluk": 0.25,
+   "ses": "ses/03_hayri.mp3",
+   "kelimeler": [
+    [
+     "Fazla.",
+     0.16,
+     0.72
+    ],
+    [
+     "Üç",
+     1.2,
+     1.36
+    ],
+    [
+     "gündür",
+     1.44,
+     1.84
+    ],
+    [
+     "her",
+     1.92,
+     2.08
+    ],
+    [
+     "akşam.",
+     2.16,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Biri borcunu ödemiş olmasın?",
+   "bosluk": 0.25,
+   "ses": "ses/04_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Biri",
+     0.16,
+     0.4
+    ],
+    [
+     "borcunu",
+     0.52,
+     0.8
+    ],
+    [
+     "ödemiş",
+     0.88,
+     1.2
+    ],
+    [
+     "olmasın?",
+     1.28,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Bu sokakta kimse borç ödemez Yusuf.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "👀 O zaman para kimin?",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_hayri.mp3",
+   "kelimeler": [
+    [
+     "Bu",
+     0.16,
+     0.24
+    ],
+    [
+     "sokakta",
+     0.28,
+     0.8
+    ],
+    [
+     "kimse",
+     0.92,
+     1.2
+    ],
+    [
+     "borç",
+     1.28,
+     1.44
+    ],
+    [
+     "ödemez",
+     1.52,
+     1.92
+    ],
+    [
+     "Yusuf.",
+     2.0,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta... ben biliyorum kim koyuyor.",
+   "bosluk": 0.25,
+   "ses": "ses/06_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Usta...",
+     0.08,
+     0.8
+    ],
+    [
+     "ben",
+     1.04,
+     1.2
+    ],
+    [
+     "biliyorum",
+     1.28,
+     1.68
+    ],
+    [
+     "kim",
+     1.76,
+     1.92
+    ],
+    [
+     "koyuyor.",
+     2.0,
+     2.72
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kim? Söyle!",
+   "bosluk": 0.25,
+   "ses": "ses/07_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kim?",
+     0.16,
+     0.6
+    ],
+    [
+     "Söyle!",
+     0.8,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Gece kapı aralık kalıyor ya...",
+   "bosluk": 0.25,
+   "ses": "ses/08_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Gece",
+     0.16,
+     0.48
+    ],
+    [
+     "kapı",
+     0.72,
+     0.96
+    ],
+    [
+     "aralık",
+     1.04,
+     1.28
+    ],
+    [
+     "kalıyor",
+     1.36,
+     1.68
+    ],
+    [
+     "ya...",
+     1.76,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Hırsız mı giriyor?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Gece kamerası: 03:12 🎥",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_hayri.mp3",
+   "kelimeler": [
+    [
+     "Hırsız",
+     0.08,
+     0.48
+    ],
+    [
+     "mı",
+     0.52,
+     0.56
+    ],
+    [
+     "giriyor?",
+     0.64,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Hırsız değil usta, Paşa.",
+   "bosluk": 0.25,
+   "ses": "ses/10_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Hırsız",
+     0.08,
+     0.48
+    ],
+    [
+     "değil",
+     0.56,
+     0.8
+    ],
+    [
+     "usta,",
+     1.0,
+     1.4
+    ],
+    [
+     "Paşa.",
+     1.6,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kedi para mı getiriyor?",
+   "bosluk": 0.25,
+   "ses": "ses/11_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kedi",
+     0.16,
+     0.4
+    ],
+    [
+     "para",
+     0.48,
+     0.72
+    ],
+    [
+     "mı",
+     0.76,
+     0.8
+    ],
+    [
+     "getiriyor?",
+     0.88,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Çeşmeye atılan dilek paralarını topluyor. Mahallenin bütün dilekleri sizin kasada usta.",
+   "bosluk": 0.6,
+   "ses": "ses/12_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Çeşmeye",
+     0.08,
+     0.56
+    ],
+    [
+     "atılan",
+     0.64,
+     0.96
+    ],
+    [
+     "dilek",
+     1.0,
+     1.24
+    ],
+    [
+     "paralarını",
+     1.28,
+     1.76
+    ],
+    [
+     "topluyor.",
+     1.84,
+     2.68
+    ],
+    [
+     "Mahallenin",
+     2.96,
+     3.52
+    ],
+    [
+     "bütün",
+     3.56,
+     3.84
+    ],
+    [
+     "dilekleri",
+     3.88,
+     4.4
+    ],
+    [
+     "sizin",
+     4.48,
+     4.72
+    ],
+    [
+     "kasada",
+     4.8,
+     5.12
+    ],
+    [
+     "usta.",
+     5.2,
+     5.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Gi̇zli̇ Koli̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_bakkal.mp3",
+ "fon_ses": 0.06
+}

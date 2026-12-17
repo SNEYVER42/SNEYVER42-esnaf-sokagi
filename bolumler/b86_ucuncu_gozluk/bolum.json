@@ -1,0 +1,902 @@
+{
+ "ad": "b86_ucuncu_gozluk",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "ÜÇÜNCÜ GÖZLÜK",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 86"
+ },
+ "beats": [
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Nermin, gözlüğümü gördün mü? Bulamıyorum.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "ARANIYOR: OKUMA GÖZLÜĞÜ 👓",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_hayri.mp3",
+   "kelimeler": [
+    [
+     "Nermin,",
+     0.08,
+     0.8
+    ],
+    [
+     "gözlüğümü",
+     0.88,
+     1.36
+    ],
+    [
+     "gördün",
+     1.44,
+     1.76
+    ],
+    [
+     "mü?",
+     1.84,
+     2.24
+    ],
+    [
+     "Bulamıyorum.",
+     2.293,
+     3.12
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Hayri, kafanın üstünde.",
+   "bosluk": 0.25,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Hayri,",
+     0.16,
+     0.8
+    ],
+    [
+     "kafanın",
+     0.96,
+     1.36
+    ],
+    [
+     "üstünde.",
+     1.44,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "O başka gözlük. Okuma gözlüğü değil.",
+   "bosluk": 0.25,
+   "ses": "ses/03_hayri.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "başka",
+     0.24,
+     0.56
+    ],
+    [
+     "gözlük.",
+     0.64,
+     1.32
+    ],
+    [
+     "Okuma",
+     1.52,
+     1.84
+    ],
+    [
+     "gözlüğü",
+     1.88,
+     2.24
+    ],
+    [
+     "değil.",
+     2.32,
+     2.88
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kaç gözlüğün var senin?",
+   "bosluk": 0.25,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kaç",
+     0.16,
+     0.4
+    ],
+    [
+     "gözlüğün",
+     0.44,
+     0.88
+    ],
+    [
+     "var",
+     1.0,
+     1.12
+    ],
+    [
+     "senin?",
+     1.24,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Üç. Biri kayıp.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "👓 1 · 👓 2 · 👓 3 ❓",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_hayri.mp3",
+   "kelimeler": [
+    [
+     "Üç.",
+     0.16,
+     0.56
+    ],
+    [
+     "Biri",
+     1.04,
+     1.28
+    ],
+    [
+     "kayıp.",
+     1.32,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Defteri hangisiyle okuyorsun?",
+   "bosluk": 0.25,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "Defteri",
+     0.16,
+     0.56
+    ],
+    [
+     "hangisiyle",
+     0.64,
+     1.2
+    ],
+    [
+     "okuyorsun?",
+     1.28,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kayıp olanla.",
+   "bosluk": 0.25,
+   "ses": "ses/07_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kayıp",
+     0.16,
+     0.48
+    ],
+    [
+     "olanla.",
+     0.64,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ne zamandır kayıp?",
+   "bosluk": 0.25,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "zamandır",
+     0.32,
+     0.8
+    ],
+    [
+     "kayıp?",
+     0.84,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "On yıl oldu. Defteri ezberden okuyorum.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "👀 Kırk yıllık defter EZBERDE",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_hayri.mp3",
+   "kelimeler": [
+    [
+     "On",
+     0.24,
+     0.32
+    ],
+    [
+     "yıl",
+     0.4,
+     0.56
+    ],
+    [
+     "oldu.",
+     0.68,
+     1.2
+    ],
+    [
+     "Defteri",
+     1.44,
+     1.84
+    ],
+    [
+     "ezberden",
+     1.96,
+     2.4
+    ],
+    [
+     "okuyorum.",
+     2.48,
+     3.12
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kırk yıllık borcu ezberden mi?",
+   "bosluk": 0.25,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kırk",
+     0.08,
+     0.24
+    ],
+    [
+     "yıllık",
+     0.32,
+     0.64
+    ],
+    [
+     "borcu",
+     0.72,
+     1.2
+    ],
+    [
+     "ezberden",
+     1.28,
+     1.92
+    ],
+    [
+     "mi?",
+     2.0,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kimin ne aldığını unutmam.",
+   "bosluk": 0.25,
+   "ses": "ses/11_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kimin",
+     0.16,
+     0.48
+    ],
+    [
+     "ne",
+     0.56,
+     0.64
+    ],
+    [
+     "aldığını",
+     0.72,
+     1.2
+    ],
+    [
+     "unutmam.",
+     1.28,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Güzel. O zaman geçen ay aldığım peyniri de unutmamışsındır. Çünkü ben unuttum, sen de defteri göremiyorsun.",
+   "bosluk": 0.6,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Güzel.",
+     0.08,
+     0.84
+    ],
+    [
+     "O",
+     1.04,
+     1.08
+    ],
+    [
+     "zaman",
+     1.12,
+     1.44
+    ],
+    [
+     "geçen",
+     1.6,
+     1.84
+    ],
+    [
+     "ay",
+     1.92,
+     2.0
+    ],
+    [
+     "aldığım",
+     2.12,
+     2.4
+    ],
+    [
+     "peyniri",
+     2.44,
+     2.72
+    ],
+    [
+     "de",
+     2.8,
+     2.88
+    ],
+    [
+     "unutmamışsındır.",
+     2.92,
+     4.0
+    ],
+    [
+     "Çünkü",
+     4.16,
+     4.4
+    ],
+    [
+     "ben",
+     4.48,
+     4.56
+    ],
+    [
+     "unuttum,",
+     4.64,
+     5.16
+    ],
+    [
+     "sen",
+     5.28,
+     5.44
+    ],
+    [
+     "de",
+     5.48,
+     5.52
+    ],
+    [
+     "defteri",
+     5.6,
+     5.96
+    ],
+    [
+     "göremiyorsun.",
+     6.0,
+     6.88
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Park Yeri̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_bakkal.mp3",
+ "fon_ses": 0.06
+}

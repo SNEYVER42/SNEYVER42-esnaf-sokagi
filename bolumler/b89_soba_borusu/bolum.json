@@ -1,0 +1,870 @@
+{
+ "ad": "b89_soba_borusu",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "SOBA BORUSU",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 89"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Cemil Abi, dükkân neden bu kadar dumanlı?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "BERBER: GÖRÜŞ MESAFESİ 0 💨",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Cemil",
+     0.16,
+     0.4
+    ],
+    [
+     "Abi,",
+     0.48,
+     0.88
+    ],
+    [
+     "dükkân",
+     1.04,
+     1.44
+    ],
+    [
+     "neden",
+     1.52,
+     1.76
+    ],
+    [
+     "bu",
+     1.84,
+     1.92
+    ],
+    [
+     "kadar",
+     1.96,
+     2.16
+    ],
+    [
+     "dumanlı?",
+     2.24,
+     3.04
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Soba kurdum Yusuf! Kendi ellerimle.",
+   "bosluk": 0.25,
+   "ses": "ses/02_cemil.mp3",
+   "kelimeler": [
+    [
+     "Soba",
+     0.16,
+     0.4
+    ],
+    [
+     "kurdum",
+     0.48,
+     0.8
+    ],
+    [
+     "Yusuf!",
+     0.853,
+     1.36
+    ],
+    [
+     "Kendi",
+     1.52,
+     1.84
+    ],
+    [
+     "ellerimle.",
+     2.0,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Boru nereye çıkıyor abi?",
+   "bosluk": 0.25,
+   "ses": "ses/03_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Boru",
+     0.24,
+     0.48
+    ],
+    [
+     "nereye",
+     0.64,
+     0.96
+    ],
+    [
+     "çıkıyor",
+     1.04,
+     1.36
+    ],
+    [
+     "abi?",
+     1.44,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Duvardan dışarı.",
+   "bosluk": 0.25,
+   "ses": "ses/04_cemil.mp3",
+   "kelimeler": [
+    [
+     "Duvardan",
+     0.24,
+     0.72
+    ],
+    [
+     "dışarı.",
+     0.8,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Hangi duvardan?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "👀 Borunun ucu nerede?",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Hangi",
+     0.16,
+     0.48
+    ],
+    [
+     "duvardan?",
+     0.56,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Arka duvardan. Zeynep'in kafeye doğru.",
+   "bosluk": 0.25,
+   "ses": "ses/06_cemil.mp3",
+   "kelimeler": [
+    [
+     "Arka",
+     0.08,
+     0.32
+    ],
+    [
+     "duvardan.",
+     0.4,
+     1.12
+    ],
+    [
+     "Zeynep'in",
+     1.36,
+     1.84
+    ],
+    [
+     "kafeye",
+     1.92,
+     2.24
+    ],
+    [
+     "doğru.",
+     2.32,
+     2.88
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abi, Zeynep Abla az önce kafeyi boşalttı.",
+   "bosluk": 0.25,
+   "ses": "ses/07_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Abi,",
+     0.16,
+     0.76
+    ],
+    [
+     "Zeynep",
+     0.96,
+     1.28
+    ],
+    [
+     "Abla",
+     1.36,
+     1.6
+    ],
+    [
+     "az",
+     1.76,
+     1.92
+    ],
+    [
+     "önce",
+     1.96,
+     2.16
+    ],
+    [
+     "kafeyi",
+     2.2,
+     2.52
+    ],
+    [
+     "boşalttı.",
+     2.56,
+     3.36
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Neden?",
+   "bosluk": 0.25,
+   "ses": "ses/08_cemil.mp3",
+   "kelimeler": [
+    [
+     "Neden?",
+     0.16,
+     0.96
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Kafe dumanla doldu. Herkes dışarı kaçtı.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Kafe: 0 müşteri · Berber: 12",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Kafe",
+     0.08,
+     0.4
+    ],
+    [
+     "dumanla",
+     0.44,
+     0.88
+    ],
+    [
+     "doldu.",
+     0.92,
+     1.36
+    ],
+    [
+     "Herkes",
+     1.76,
+     2.16
+    ],
+    [
+     "dışarı",
+     2.24,
+     2.56
+    ],
+    [
+     "kaçtı.",
+     2.64,
+     3.28
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Müşteriler nereye gitti peki?",
+   "bosluk": 0.25,
+   "ses": "ses/10_cemil.mp3",
+   "kelimeler": [
+    [
+     "Müşteriler",
+     0.16,
+     0.72
+    ],
+    [
+     "nereye",
+     0.88,
+     1.12
+    ],
+    [
+     "gitti",
+     1.2,
+     1.44
+    ],
+    [
+     "peki?",
+     1.52,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Senin dükkâna, ısınmaya.",
+   "bosluk": 0.25,
+   "ses": "ses/11_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Senin",
+     0.16,
+     0.4
+    ],
+    [
+     "dükkâna,",
+     0.48,
+     1.12
+    ],
+    [
+     "ısınmaya.",
+     1.44,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.62,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Gördün mü Yusuf? Duman Zeynep'e, müşteri bana. Buna mühendislik denir.",
+   "bosluk": 0.6,
+   "ses": "ses/12_cemil.mp3",
+   "kelimeler": [
+    [
+     "Gördün",
+     0.16,
+     0.48
+    ],
+    [
+     "mü",
+     0.52,
+     0.56
+    ],
+    [
+     "Yusuf?",
+     0.6,
+     1.2
+    ],
+    [
+     "Duman",
+     1.44,
+     1.68
+    ],
+    [
+     "Zeynep'e,",
+     1.76,
+     2.4
+    ],
+    [
+     "müşteri",
+     2.56,
+     2.96
+    ],
+    [
+     "bana.",
+     3.067,
+     3.52
+    ],
+    [
+     "Buna",
+     3.76,
+     4.0
+    ],
+    [
+     "mühendislik",
+     4.16,
+     4.8
+    ],
+    [
+     "denir.",
+     4.88,
+     5.44
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Yilin Esnafi!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06
+}

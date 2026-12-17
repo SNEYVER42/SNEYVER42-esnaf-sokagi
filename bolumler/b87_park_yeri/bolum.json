@@ -1,0 +1,834 @@
+{
+ "ad": "b87_park_yeri",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "PARK YERİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 87"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Hayri Abi, kapının önüne sandalye koydum. Park yeri ayırdım!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "kart": {
+    "metin": "AYRILMIŞTIR 🪑",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_cemil.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.08,
+     0.32
+    ],
+    [
+     "Abi,",
+     0.4,
+     0.8
+    ],
+    [
+     "kapının",
+     0.96,
+     1.28
+    ],
+    [
+     "önüne",
+     1.36,
+     1.52
+    ],
+    [
+     "sandalye",
+     1.6,
+     2.08
+    ],
+    [
+     "koydum.",
+     2.12,
+     2.56
+    ],
+    [
+     "Park",
+     2.72,
+     2.96
+    ],
+    [
+     "yeri",
+     3.04,
+     3.16
+    ],
+    [
+     "ayırdım!",
+     3.2,
+     4.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Araban mı var senin?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Araban",
+     0.08,
+     0.48
+    ],
+    [
+     "mı",
+     0.52,
+     0.56
+    ],
+    [
+     "var",
+     0.64,
+     0.8
+    ],
+    [
+     "senin?",
+     0.92,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Yok abi.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/03_cemil.mp3",
+   "kelimeler": [
+    [
+     "Yok",
+     0.16,
+     0.32
+    ],
+    [
+     "abi.",
+     0.4,
+     0.96
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kimin için ayırdın o zaman?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kimin",
+     0.08,
+     0.32
+    ],
+    [
+     "için",
+     0.36,
+     0.56
+    ],
+    [
+     "ayırdın",
+     0.64,
+     0.96
+    ],
+    [
+     "o",
+     0.987,
+     1.013
+    ],
+    [
+     "zaman?",
+     1.04,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "İleride alacağım araba için.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "kart": {
+    "metin": "👀 Araba: HENÜZ YOK",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_cemil.mp3",
+   "kelimeler": [
+    [
+     "İleride",
+     0.08,
+     0.56
+    ],
+    [
+     "alacağım",
+     0.64,
+     1.04
+    ],
+    [
+     "araba",
+     1.12,
+     1.36
+    ],
+    [
+     "için.",
+     1.44,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Ne zaman alacaksın?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/06_hayri.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.24,
+     0.32
+    ],
+    [
+     "zaman",
+     0.4,
+     0.64
+    ],
+    [
+     "alacaksın?",
+     0.68,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Para biriktiriyorum abi.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/07_cemil.mp3",
+   "kelimeler": [
+    [
+     "Para",
+     0.16,
+     0.32
+    ],
+    [
+     "biriktiriyorum",
+     0.4,
+     1.04
+    ],
+    [
+     "abi.",
+     1.2,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Ne kadar biriktirdin?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/08_hayri.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "kadar",
+     0.32,
+     0.56
+    ],
+    [
+     "biriktirdin?",
+     0.64,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "İki yüz lira.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "kart": {
+    "metin": "Birikim: 200 TL 🚗",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_cemil.mp3",
+   "kelimeler": [
+    [
+     "İki",
+     0.16,
+     0.32
+    ],
+    [
+     "yüz",
+     0.4,
+     0.48
+    ],
+    [
+     "lira.",
+     0.56,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Sandalye kimin peki?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/10_hayri.mp3",
+   "kelimeler": [
+    [
+     "Sandalye",
+     0.24,
+     0.72
+    ],
+    [
+     "kimin",
+     0.8,
+     1.04
+    ],
+    [
+     "peki?",
+     1.12,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Senin dükkânın sandalyesi abi.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/11_cemil.mp3",
+   "kelimeler": [
+    [
+     "Senin",
+     0.16,
+     0.4
+    ],
+    [
+     "dükkânın",
+     0.48,
+     0.8
+    ],
+    [
+     "sandalyesi",
+     0.88,
+     1.52
+    ],
+    [
+     "abi.",
+     1.68,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "O zaman günlüğü elli lira. Dört günde birikimin biter. Araba yerine sandalyeyi alırsın.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/12_hayri.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "günlüğü",
+     0.72,
+     1.12
+    ],
+    [
+     "elli",
+     1.2,
+     1.36
+    ],
+    [
+     "lira.",
+     1.44,
+     1.84
+    ],
+    [
+     "Dört",
+     2.24,
+     2.4
+    ],
+    [
+     "günde",
+     2.48,
+     2.64
+    ],
+    [
+     "birikimin",
+     2.72,
+     3.12
+    ],
+    [
+     "biter.",
+     3.16,
+     3.8
+    ],
+    [
+     "Araba",
+     4.0,
+     4.24
+    ],
+    [
+     "yerine",
+     4.32,
+     4.56
+    ],
+    [
+     "sandalyeyi",
+     4.64,
+     5.16
+    ],
+    [
+     "alırsın.",
+     5.2,
+     5.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Hedi̇ye Paketi̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kar.mp3",
+ "fon_ses": 0.06
+}

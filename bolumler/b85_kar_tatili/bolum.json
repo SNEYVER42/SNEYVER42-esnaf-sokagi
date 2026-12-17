@@ -1,0 +1,904 @@
+{
+ "ad": "b85_kar_tatili",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "KAR TATİLİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 85"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Nermin Abla, okullar tatil oldu! Kar tatili!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "kart": {
+    "metin": "KAR TATİLİ İLAN EDİLDİ ❄",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Nermin",
+     0.08,
+     0.48
+    ],
+    [
+     "Abla,",
+     0.52,
+     0.92
+    ],
+    [
+     "okullar",
+     1.04,
+     1.44
+    ],
+    [
+     "tatil",
+     1.52,
+     1.92
+    ],
+    [
+     "oldu!",
+     2.04,
+     2.4
+    ],
+    [
+     "Kar",
+     2.56,
+     2.72
+    ],
+    [
+     "tatili!",
+     2.8,
+     3.68
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Okul tatil olur, esnaf olmaz Yusuf.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Okul",
+     0.08,
+     0.4
+    ],
+    [
+     "tatil",
+     0.48,
+     0.8
+    ],
+    [
+     "olur,",
+     0.88,
+     1.44
+    ],
+    [
+     "esnaf",
+     1.52,
+     1.84
+    ],
+    [
+     "olmaz",
+     1.92,
+     2.24
+    ],
+    [
+     "Yusuf.",
+     2.28,
+     2.96
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Ben çay ocağına tatil ilan ettim.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/03_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.4
+    ],
+    [
+     "çay",
+     0.64,
+     0.8
+    ],
+    [
+     "ocağına",
+     0.92,
+     1.2
+    ],
+    [
+     "tatil",
+     1.28,
+     1.6
+    ],
+    [
+     "ilan",
+     1.68,
+     1.92
+    ],
+    [
+     "ettim.",
+     2.0,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kime sordun?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kime",
+     0.16,
+     0.4
+    ],
+    [
+     "sordun?",
+     0.48,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Cemil Abi de kapattı, Zeynep Abla da.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "kart": {
+    "metin": "👀 Açık tek dükkân...",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Cemil",
+     0.16,
+     0.4
+    ],
+    [
+     "Abi",
+     0.48,
+     0.64
+    ],
+    [
+     "de",
+     0.72,
+     0.8
+    ],
+    [
+     "kapattı,",
+     0.88,
+     1.92
+    ],
+    [
+     "Zeynep",
+     2.0,
+     2.32
+    ],
+    [
+     "Abla",
+     2.4,
+     2.64
+    ],
+    [
+     "da.",
+     2.76,
+     3.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Hepsi mi kapattı? Hayri?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "Hepsi",
+     0.08,
+     0.4
+    ],
+    [
+     "mi",
+     0.48,
+     0.56
+    ],
+    [
+     "kapattı?",
+     0.68,
+     1.4
+    ],
+    [
+     "Hayri?",
+     1.68,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Hayri Usta açık. Hiç kapatmaz.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/07_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.4
+    ],
+    [
+     "Usta",
+     0.44,
+     0.72
+    ],
+    [
+     "açık.",
+     0.8,
+     1.36
+    ],
+    [
+     "Hiç",
+     1.52,
+     1.68
+    ],
+    [
+     "kapatmaz.",
+     1.72,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Peki herkes nerede şimdi?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Peki",
+     0.16,
+     0.56
+    ],
+    [
+     "herkes",
+     0.88,
+     1.28
+    ],
+    [
+     "nerede",
+     1.36,
+     1.68
+    ],
+    [
+     "şimdi?",
+     1.8,
+     2.48
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Hepsi Hayri Usta'nın dükkânında, sobanın başında.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "kart": {
+    "metin": "Bakkal: 1 soba · 9 esnaf",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Hepsi",
+     0.16,
+     0.56
+    ],
+    [
+     "Hayri",
+     0.72,
+     1.04
+    ],
+    [
+     "Usta'nın",
+     1.08,
+     1.52
+    ],
+    [
+     "dükkânında,",
+     1.6,
+     2.44
+    ],
+    [
+     "sobanın",
+     2.64,
+     3.04
+    ],
+    [
+     "başında.",
+     3.12,
+     3.84
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Tatil yapanlar bakkalda mı?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Tatil",
+     0.08,
+     0.48
+    ],
+    [
+     "yapanlar",
+     0.587,
+     0.96
+    ],
+    [
+     "bakkalda",
+     1.12,
+     1.68
+    ],
+    [
+     "mı?",
+     1.8,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Evet, çay da içiyorlar.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/11_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Evet,",
+     0.08,
+     0.72
+    ],
+    [
+     "çay",
+     0.96,
+     1.12
+    ],
+    [
+     "da",
+     1.2,
+     1.28
+    ],
+    [
+     "içiyorlar.",
+     1.36,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O zaman tatil yok. Hayri hepsinin çayını deftere yazdı. Sokağın en kârlı günü kar tatili.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "kar_yag": true,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "tatil",
+     0.72,
+     0.96
+    ],
+    [
+     "yok.",
+     1.04,
+     1.6
+    ],
+    [
+     "Hayri",
+     1.84,
+     2.16
+    ],
+    [
+     "hepsinin",
+     2.24,
+     2.72
+    ],
+    [
+     "çayını",
+     2.76,
+     3.04
+    ],
+    [
+     "deftere",
+     3.16,
+     3.52
+    ],
+    [
+     "yazdı.",
+     3.56,
+     4.16
+    ],
+    [
+     "Sokağın",
+     4.32,
+     4.88
+    ],
+    [
+     "en",
+     5.0,
+     5.12
+    ],
+    [
+     "kârlı",
+     5.16,
+     5.48
+    ],
+    [
+     "günü",
+     5.52,
+     5.84
+    ],
+    [
+     "kar",
+     6.0,
+     6.16
+    ],
+    [
+     "tatili.",
+     6.24,
+     7.04
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Üçüncü Gözlük!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kar.mp3",
+ "fon_ses": 0.06
+}

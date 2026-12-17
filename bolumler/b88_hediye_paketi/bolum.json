@@ -1,0 +1,937 @@
+{
+ "ad": "b88_hediye_paketi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "HEDİYE PAKETİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 88"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abla, yılbaşı hediyemi paketler misin?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YILBAŞI HEDİYESİ 🎁",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.56
+    ],
+    [
+     "yılbaşı",
+     0.72,
+     1.04
+    ],
+    [
+     "hediyemi",
+     1.12,
+     1.44
+    ],
+    [
+     "paketler",
+     1.48,
+     1.92
+    ],
+    [
+     "misin?",
+     2.04,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ver kızım. Ne aldın?",
+   "bosluk": 0.25,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Ver",
+     0.16,
+     0.32
+    ],
+    [
+     "kızım.",
+     0.4,
+     0.96
+    ],
+    [
+     "Ne",
+     1.2,
+     1.28
+    ],
+    [
+     "aldın?",
+     1.36,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hayri Usta'ya bir kalem.",
+   "bosluk": 0.25,
+   "ses": "ses/03_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.4
+    ],
+    [
+     "Usta'ya",
+     0.48,
+     1.28
+    ],
+    [
+     "bir",
+     1.36,
+     1.44
+    ],
+    [
+     "kalem.",
+     1.573,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Bir kalem mi? Bu kocaman kutuya?",
+   "bosluk": 0.25,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "Bir",
+     0.08,
+     0.24
+    ],
+    [
+     "kalem",
+     0.28,
+     0.64
+    ],
+    [
+     "mi?",
+     0.76,
+     1.04
+    ],
+    [
+     "Bu",
+     1.2,
+     1.28
+    ],
+    [
+     "kocaman",
+     1.36,
+     1.84
+    ],
+    [
+     "kutuya?",
+     1.92,
+     2.72
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Kalem küçük ama kutu büyük olsun dedim.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "👀 Kutu: 60 cm · Kalem: 14 cm",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Kalem",
+     0.08,
+     0.4
+    ],
+    [
+     "küçük",
+     0.48,
+     0.96
+    ],
+    [
+     "ama",
+     1.36,
+     1.6
+    ],
+    [
+     "kutu",
+     1.84,
+     2.12
+    ],
+    [
+     "büyük",
+     2.16,
+     2.4
+    ],
+    [
+     "olsun",
+     2.48,
+     2.8
+    ],
+    [
+     "dedim.",
+     2.88,
+     3.36
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kırmızı kâğıt, altın kurdele, bir de fiyonk.",
+   "bosluk": 0.25,
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kırmızı",
+     0.08,
+     0.48
+    ],
+    [
+     "kâğıt,",
+     0.56,
+     1.2
+    ],
+    [
+     "altın",
+     1.44,
+     1.76
+    ],
+    [
+     "kurdele,",
+     1.84,
+     2.64
+    ],
+    [
+     "bir",
+     2.72,
+     2.8
+    ],
+    [
+     "de",
+     2.88,
+     3.04
+    ],
+    [
+     "fiyonk.",
+     3.12,
+     3.84
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abla, paket ne kadar tuttu?",
+   "bosluk": 0.25,
+   "ses": "ses/07_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.64
+    ],
+    [
+     "paket",
+     0.8,
+     1.12
+    ],
+    [
+     "ne",
+     1.16,
+     1.2
+    ],
+    [
+     "kadar",
+     1.28,
+     1.52
+    ],
+    [
+     "tuttu?",
+     1.6,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kalemden pahalı.",
+   "bosluk": 0.25,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kalemden",
+     0.16,
+     0.64
+    ],
+    [
+     "pahalı.",
+     0.72,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Ne kadar pahalı?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Kalem: 15 TL · Paket: ???",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "kadar",
+     0.32,
+     0.56
+    ],
+    [
+     "pahalı?",
+     0.64,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Üç kalem alırdın.",
+   "bosluk": 0.25,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Üç",
+     0.08,
+     0.28
+    ],
+    [
+     "kalem",
+     0.32,
+     0.64
+    ],
+    [
+     "alırdın.",
+     0.72,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hayri Usta paketi açınca ne der?",
+   "bosluk": 0.25,
+   "ses": "ses/11_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.16,
+     0.4
+    ],
+    [
+     "Usta",
+     0.48,
+     0.8
+    ],
+    [
+     "paketi",
+     1.04,
+     1.44
+    ],
+    [
+     "açınca",
+     1.48,
+     1.84
+    ],
+    [
+     "ne",
+     1.92,
+     2.0
+    ],
+    [
+     "der?",
+     2.08,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Kalemi alır, kâğıdı katlar, kurdeleyi saklar. Seneye sana aynı paketle geri verir. İçine kalem koymadan.",
+   "bosluk": 0.6,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Kalemi",
+     0.08,
+     0.48
+    ],
+    [
+     "alır,",
+     0.56,
+     1.12
+    ],
+    [
+     "kâğıdı",
+     1.28,
+     1.68
+    ],
+    [
+     "katlar,",
+     1.8,
+     2.4
+    ],
+    [
+     "kurdeleyi",
+     2.56,
+     3.04
+    ],
+    [
+     "saklar.",
+     3.12,
+     3.84
+    ],
+    [
+     "Seneye",
+     4.08,
+     4.4
+    ],
+    [
+     "sana",
+     4.44,
+     4.72
+    ],
+    [
+     "aynı",
+     4.8,
+     4.96
+    ],
+    [
+     "paketle",
+     5.0,
+     5.44
+    ],
+    [
+     "geri",
+     5.52,
+     5.68
+    ],
+    [
+     "verir.",
+     5.76,
+     6.32
+    ],
+    [
+     "İçine",
+     6.36,
+     6.64
+    ],
+    [
+     "kalem",
+     6.68,
+     6.96
+    ],
+    [
+     "koymadan.",
+     7.04,
+     7.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Soba Borusu!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_tuhafiye.mp3",
+ "fon_ses": 0.06
+}
