@@ -1,0 +1,896 @@
+{
+ "ad": "b78_soba_kestanesi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "SOBA KESTANESİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 78"
+ },
+ "beats": [
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Hayri Abi, kestane getirdim! Sobada pişirelim.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "SOBADA KESTANE 🌰",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_cemil.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.08,
+     0.32
+    ],
+    [
+     "Abi,",
+     0.4,
+     0.76
+    ],
+    [
+     "kestane",
+     0.88,
+     1.28
+    ],
+    [
+     "getirdim!",
+     1.36,
+     1.96
+    ],
+    [
+     "Sobada",
+     2.16,
+     2.48
+    ],
+    [
+     "pişirelim.",
+     2.56,
+     3.28
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Getir, koy üstüne.",
+   "bosluk": 0.25,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Getir,",
+     0.24,
+     0.96
+    ],
+    [
+     "koy",
+     1.0,
+     1.12
+    ],
+    [
+     "üstüne.",
+     1.2,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Kokusu güzel geldi değil mi?",
+   "bosluk": 0.25,
+   "ses": "ses/03_cemil.mp3",
+   "kelimeler": [
+    [
+     "Kokusu",
+     0.08,
+     0.4
+    ],
+    [
+     "güzel",
+     0.48,
+     0.72
+    ],
+    [
+     "geldi",
+     0.8,
+     1.08
+    ],
+    [
+     "değil",
+     1.12,
+     1.28
+    ],
+    [
+     "mi?",
+     1.4,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Sokağın yarısı geldi kokuya.",
+   "bosluk": 0.25,
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "Sokağın",
+     0.24,
+     0.64
+    ],
+    [
+     "yarısı",
+     0.72,
+     1.04
+    ],
+    [
+     "geldi",
+     1.12,
+     1.4
+    ],
+    [
+     "kokuya.",
+     1.44,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Kapıda kuyruk var abi!",
+   "bosluk": 0.25,
+   "ses": "ses/05_cemil.mp3",
+   "kelimeler": [
+    [
+     "Kapıda",
+     0.08,
+     0.4
+    ],
+    [
+     "kuyruk",
+     0.48,
+     0.8
+    ],
+    [
+     "var",
+     0.88,
+     0.96
+    ],
+    [
+     "abi!",
+     1.12,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Tanesi beş lira yazdım.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Tanesi 5 lira",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/06_hayri.mp3",
+   "kelimeler": [
+    [
+     "Tanesi",
+     0.16,
+     0.72
+    ],
+    [
+     "beş",
+     0.96,
+     1.12
+    ],
+    [
+     "lira",
+     1.2,
+     1.44
+    ],
+    [
+     "yazdım.",
+     1.48,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Abi, kestane benim ama.",
+   "bosluk": 0.25,
+   "ses": "ses/07_cemil.mp3",
+   "kelimeler": [
+    [
+     "Abi,",
+     0.16,
+     0.72
+    ],
+    [
+     "kestane",
+     0.88,
+     1.36
+    ],
+    [
+     "benim",
+     1.44,
+     1.68
+    ],
+    [
+     "ama.",
+     1.84,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Soba benim.",
+   "bosluk": 0.25,
+   "ses": "ses/08_hayri.mp3",
+   "kelimeler": [
+    [
+     "Soba",
+     0.24,
+     0.48
+    ],
+    [
+     "benim.",
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Ben de bir tane yiyebilir miyim?",
+   "bosluk": 0.25,
+   "ses": "ses/09_cemil.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "de",
+     0.36,
+     0.4
+    ],
+    [
+     "bir",
+     0.48,
+     0.56
+    ],
+    [
+     "tane",
+     0.6,
+     0.8
+    ],
+    [
+     "yiyebilir",
+     0.88,
+     1.28
+    ],
+    [
+     "miyim?",
+     1.36,
+     1.92
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Yersin tabii. Beş lira.",
+   "bosluk": 0.25,
+   "ses": "ses/10_hayri.mp3",
+   "kelimeler": [
+    [
+     "Yersin",
+     0.16,
+     0.56
+    ],
+    [
+     "tabii.",
+     0.68,
+     1.2
+    ],
+    [
+     "Beş",
+     1.44,
+     1.6
+    ],
+    [
+     "lira.",
+     1.68,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Kendi kestanem için mi?",
+   "bosluk": 0.25,
+   "ses": "ses/11_cemil.mp3",
+   "kelimeler": [
+    [
+     "Kendi",
+     0.08,
+     0.4
+    ],
+    [
+     "kestanem",
+     0.48,
+     0.88
+    ],
+    [
+     "için",
+     0.96,
+     1.2
+    ],
+    [
+     "mi?",
+     1.32,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kestane senin, soba benim, kömür de veresiye. Hesapladım, sen bana on lira borçlu çıktın.",
+   "bosluk": 0.6,
+   "ses": "ses/12_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kestane",
+     0.08,
+     0.56
+    ],
+    [
+     "senin,",
+     0.64,
+     1.2
+    ],
+    [
+     "soba",
+     1.36,
+     1.6
+    ],
+    [
+     "benim,",
+     1.68,
+     2.2
+    ],
+    [
+     "kömür",
+     2.4,
+     2.64
+    ],
+    [
+     "de",
+     2.72,
+     2.8
+    ],
+    [
+     "veresiye.",
+     2.88,
+     3.6
+    ],
+    [
+     "Hesapladım,",
+     3.84,
+     4.64
+    ],
+    [
+     "sen",
+     4.8,
+     4.96
+    ],
+    [
+     "bana",
+     5.0,
+     5.28
+    ],
+    [
+     "on",
+     5.36,
+     5.44
+    ],
+    [
+     "lira",
+     5.48,
+     5.68
+    ],
+    [
+     "borçlu",
+     5.76,
+     6.08
+    ],
+    [
+     "çıktın.",
+     6.12,
+     6.72
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Nöbetçi̇ Esnaf!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_bakkal.mp3",
+ "fon_ses": 0.06
+}

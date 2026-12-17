@@ -1,0 +1,844 @@
+{
+ "ad": "b77_uc_metre_atki",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "ÜÇ METRE ATKI",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 77"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Nermin Abla, ne örüyorsun öyle?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "PAŞA İÇİN ATKI 🧶",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_cemil.mp3",
+   "kelimeler": [
+    [
+     "Nermin",
+     0.16,
+     0.48
+    ],
+    [
+     "Abla,",
+     0.52,
+     0.96
+    ],
+    [
+     "ne",
+     1.12,
+     1.2
+    ],
+    [
+     "örüyorsun",
+     1.28,
+     1.76
+    ],
+    [
+     "öyle?",
+     1.92,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Paşa'ya atkı.",
+   "bosluk": 0.25,
+   "ses": "ses/02_nermin.mp3",
+   "kelimeler": [
+    [
+     "Paşa'ya",
+     0.16,
+     0.72
+    ],
+    [
+     "atkı.",
+     0.96,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Bana da örer misin?",
+   "bosluk": 0.25,
+   "ses": "ses/03_cemil.mp3",
+   "kelimeler": [
+    [
+     "Bana",
+     0.08,
+     0.24
+    ],
+    [
+     "da",
+     0.32,
+     0.4
+    ],
+    [
+     "örer",
+     0.48,
+     0.64
+    ],
+    [
+     "misin?",
+     0.72,
+     1.36
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Önce Paşa'nınki bitsin.",
+   "bosluk": 0.25,
+   "ses": "ses/04_nermin.mp3",
+   "kelimeler": [
+    [
+     "Önce",
+     0.08,
+     0.4
+    ],
+    [
+     "Paşa'nınki",
+     0.56,
+     1.12
+    ],
+    [
+     "bitsin.",
+     1.28,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Ne kadar kaldı?",
+   "bosluk": 0.25,
+   "ses": "ses/05_cemil.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "kadar",
+     0.28,
+     0.48
+    ],
+    [
+     "kaldı?",
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Üç metre oldu.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "Uzunluk: 3 metre",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/06_nermin.mp3",
+   "kelimeler": [
+    [
+     "Üç",
+     0.08,
+     0.28
+    ],
+    [
+     "metre",
+     0.32,
+     0.64
+    ],
+    [
+     "oldu.",
+     0.72,
+     1.52
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Kedi için üç metre mi?",
+   "bosluk": 0.25,
+   "ses": "ses/07_cemil.mp3",
+   "kelimeler": [
+    [
+     "Kedi",
+     0.16,
+     0.4
+    ],
+    [
+     "için",
+     0.48,
+     0.88
+    ],
+    [
+     "üç",
+     0.96,
+     1.08
+    ],
+    [
+     "metre",
+     1.12,
+     1.44
+    ],
+    [
+     "mi?",
+     1.52,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Durduramadım, sohbet uzadı.",
+   "bosluk": 0.25,
+   "ses": "ses/08_nermin.mp3",
+   "kelimeler": [
+    [
+     "Durduramadım,",
+     0.08,
+     1.08
+    ],
+    [
+     "sohbet",
+     1.28,
+     1.68
+    ],
+    [
+     "uzadı.",
+     1.76,
+     2.48
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Abla, Paşa nerede?",
+   "bosluk": 0.25,
+   "ses": "ses/09_cemil.mp3",
+   "kelimeler": [
+    [
+     "Abla,",
+     0.08,
+     0.72
+    ],
+    [
+     "Paşa",
+     0.8,
+     1.04
+    ],
+    [
+     "nerede?",
+     1.16,
+     1.84
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Az önce atkının içindeydi.",
+   "bosluk": 0.25,
+   "ses": "ses/10_nermin.mp3",
+   "kelimeler": [
+    [
+     "Az",
+     0.08,
+     0.24
+    ],
+    [
+     "önce",
+     0.28,
+     0.48
+    ],
+    [
+     "atkının",
+     0.56,
+     1.04
+    ],
+    [
+     "içindeydi.",
+     1.08,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Atkı kımıldıyor abla.",
+   "bosluk": 0.25,
+   "ses": "ses/11_cemil.mp3",
+   "kelimeler": [
+    [
+     "Atkı",
+     0.08,
+     0.4
+    ],
+    [
+     "kımıldıyor",
+     0.48,
+     0.96
+    ],
+    [
+     "abla.",
+     1.04,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    },
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Tamam, Paşa orada. Cemil, senin atkıya başlıyorum. Bu sefer sohbet etmeyeceğim, iki metrede keserim.",
+   "bosluk": 0.6,
+   "ses": "ses/12_nermin.mp3",
+   "kelimeler": [
+    [
+     "Tamam,",
+     0.08,
+     0.72
+    ],
+    [
+     "Paşa",
+     0.8,
+     1.04
+    ],
+    [
+     "orada.",
+     1.12,
+     1.52
+    ],
+    [
+     "Cemil,",
+     2.0,
+     2.56
+    ],
+    [
+     "senin",
+     2.64,
+     2.88
+    ],
+    [
+     "atkıya",
+     3.0,
+     3.28
+    ],
+    [
+     "başlıyorum.",
+     3.32,
+     4.16
+    ],
+    [
+     "Bu",
+     4.2,
+     4.24
+    ],
+    [
+     "sefer",
+     4.32,
+     4.56
+    ],
+    [
+     "sohbet",
+     4.64,
+     4.96
+    ],
+    [
+     "etmeyeceğim,",
+     5.04,
+     5.76
+    ],
+    [
+     "iki",
+     5.84,
+     5.92
+    ],
+    [
+     "metrede",
+     6.0,
+     6.4
+    ],
+    [
+     "keserim.",
+     6.52,
+     7.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "cemil",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Soba Kestanesi̇!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_tuhafiye.mp3",
+ "fon_ses": 0.06
+}

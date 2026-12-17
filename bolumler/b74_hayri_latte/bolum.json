@@ -1,0 +1,891 @@
+{
+ "ad": "b74_hayri_latte",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "HAYRİ LATTE",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 74"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hayri Usta, salep yaptım! Tarçınla kalp çizdim.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YENİ: TARÇINLI SALEP",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hayri",
+     0.08,
+     0.32
+    ],
+    [
+     "Usta,",
+     0.4,
+     0.88
+    ],
+    [
+     "salep",
+     1.04,
+     1.44
+    ],
+    [
+     "yaptım!",
+     1.48,
+     2.08
+    ],
+    [
+     "Tarçınla",
+     2.24,
+     2.8
+    ],
+    [
+     "kalp",
+     2.92,
+     3.12
+    ],
+    [
+     "çizdim.",
+     3.16,
+     3.92
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kızım, çay yok mu?",
+   "bosluk": 0.25,
+   "ses": "ses/02_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kızım,",
+     0.08,
+     0.56
+    ],
+    [
+     "çay",
+     0.72,
+     0.88
+    ],
+    [
+     "yok",
+     0.96,
+     1.12
+    ],
+    [
+     "mu?",
+     1.24,
+     1.68
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Kışın salep içilir usta.",
+   "bosluk": 0.25,
+   "ses": "ses/03_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Kışın",
+     0.08,
+     0.48
+    ],
+    [
+     "salep",
+     0.72,
+     1.04
+    ],
+    [
+     "içilir",
+     1.12,
+     1.44
+    ],
+    [
+     "usta.",
+     1.64,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kırk yıldır kışın çay içiyorum.",
+   "bosluk": 0.25,
+   "ses": "ses/04_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kırk",
+     0.08,
+     0.32
+    ],
+    [
+     "yıldır",
+     0.4,
+     0.8
+    ],
+    [
+     "kışın",
+     1.04,
+     1.36
+    ],
+    [
+     "çay",
+     1.44,
+     1.6
+    ],
+    [
+     "içiyorum.",
+     1.64,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Bir yudum tatsanız?",
+   "bosluk": 0.25,
+   "ses": "ses/05_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Bir",
+     0.16,
+     0.24
+    ],
+    [
+     "yudum",
+     0.28,
+     0.56
+    ],
+    [
+     "tatsanız?",
+     0.64,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Tatlı bu. Ben şekeri ayrı isterim.",
+   "bosluk": 0.25,
+   "ses": "ses/06_hayri.mp3",
+   "kelimeler": [
+    [
+     "Tatlı",
+     0.16,
+     0.48
+    ],
+    [
+     "bu.",
+     0.56,
+     0.8
+    ],
+    [
+     "Ben",
+     1.28,
+     1.52
+    ],
+    [
+     "şekeri",
+     1.68,
+     2.0
+    ],
+    [
+     "ayrı",
+     2.08,
+     2.32
+    ],
+    [
+     "isterim.",
+     2.48,
+     3.12
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Salebin şekeri ayrı olmaz ki.",
+   "bosluk": 0.25,
+   "ses": "ses/07_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Salebin",
+     0.24,
+     0.64
+    ],
+    [
+     "şekeri",
+     0.72,
+     1.12
+    ],
+    [
+     "ayrı",
+     1.36,
+     1.6
+    ],
+    [
+     "olmaz",
+     1.68,
+     2.08
+    ],
+    [
+     "ki.",
+     2.2,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "O zaman içine çay poşeti at.",
+   "bosluk": 0.25,
+   "ses": "ses/08_hayri.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "içine",
+     0.8,
+     1.12
+    ],
+    [
+     "çay",
+     1.2,
+     1.36
+    ],
+    [
+     "poşeti",
+     1.44,
+     1.84
+    ],
+    [
+     "at.",
+     2.0,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.28,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Salebe mi?",
+   "bosluk": 0.25,
+   "ses": "ses/09_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Salebe",
+     0.24,
+     0.64
+    ],
+    [
+     "mi?",
+     0.76,
+     1.04
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Evet. Kalbin yanına.",
+   "bosluk": 0.25,
+   "ses": "ses/10_hayri.mp3",
+   "kelimeler": [
+    [
+     "Evet.",
+     0.08,
+     0.64
+    ],
+    [
+     "Kalbin",
+     1.12,
+     1.44
+    ],
+    [
+     "yanına.",
+     1.52,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Peki, attım!",
+   "bosluk": 0.25,
+   "ses": "ses/11_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Peki,",
+     0.08,
+     0.72
+    ],
+    [
+     "attım!",
+     0.88,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Güzel olmuş. Adını Hayri Latte koy, menüye yaz. Parasını da veresiye defterine.",
+   "bosluk": 0.6,
+   "kart": {
+    "metin": "Menü: HAYRİ LATTE ☕",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/12_hayri.mp3",
+   "kelimeler": [
+    [
+     "Güzel",
+     0.08,
+     0.4
+    ],
+    [
+     "olmuş.",
+     0.48,
+     1.12
+    ],
+    [
+     "Adını",
+     1.36,
+     1.68
+    ],
+    [
+     "Hayri",
+     1.8,
+     2.0
+    ],
+    [
+     "Latte",
+     2.12,
+     2.4
+    ],
+    [
+     "koy,",
+     2.44,
+     2.8
+    ],
+    [
+     "menüye",
+     2.88,
+     3.2
+    ],
+    [
+     "yaz.",
+     3.24,
+     3.6
+    ],
+    [
+     "Parasını",
+     3.92,
+     4.32
+    ],
+    [
+     "da",
+     4.36,
+     4.4
+    ],
+    [
+     "veresiye",
+     4.48,
+     4.88
+    ],
+    [
+     "defterine.",
+     4.96,
+     5.68
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Tuzlu Kaldirim!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kahve.mp3",
+ "fon_ses": 0.06
+}

@@ -1,0 +1,801 @@
+{
+ "ad": "b76_yilbasi_cekilisi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "YILBAŞI ÇEKİLİŞİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 76"
+ },
+ "beats": [
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Zeynep Abla, yılbaşı çekilişi yaptık!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "YILBAŞI ÇEKİLİŞİ 🎁",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Zeynep",
+     0.16,
+     0.48
+    ],
+    [
+     "Abla,",
+     0.56,
+     0.96
+    ],
+    [
+     "yılbaşı",
+     1.12,
+     1.52
+    ],
+    [
+     "çekilişi",
+     1.6,
+     2.0
+    ],
+    [
+     "yaptık!",
+     2.04,
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Güzel! Kim kimi çekti?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/02_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Güzel!",
+     0.16,
+     0.96
+    ],
+    [
+     "Kim",
+     1.12,
+     1.28
+    ],
+    [
+     "kimi",
+     1.36,
+     1.52
+    ],
+    [
+     "çekti?",
+     1.6,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Herkes Hayri Usta'yı çekti.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Herkes çekti: HAYRİ",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/03_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Herkes",
+     0.16,
+     0.72
+    ],
+    [
+     "Hayri",
+     0.96,
+     1.28
+    ],
+    [
+     "Usta'yı",
+     1.32,
+     1.6
+    ],
+    [
+     "çekti.",
+     1.68,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Herkes mi? Nasıl olur?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/04_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Herkes",
+     0.16,
+     0.64
+    ],
+    [
+     "mi?",
+     0.76,
+     1.08
+    ],
+    [
+     "Nasıl",
+     1.28,
+     1.6
+    ],
+    [
+     "olur?",
+     1.68,
+     2.24
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Kâğıtları Hayri Usta yazdı.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/05_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Kâğıtları",
+     0.16,
+     0.8
+    ],
+    [
+     "Hayri",
+     1.04,
+     1.28
+    ],
+    [
+     "Usta",
+     1.36,
+     1.6
+    ],
+    [
+     "yazdı.",
+     1.64,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hepsine kendi adını yazmış.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/06_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hepsine",
+     0.08,
+     0.56
+    ],
+    [
+     "kendi",
+     0.8,
+     1.12
+    ],
+    [
+     "adını",
+     1.2,
+     1.44
+    ],
+    [
+     "yazmış.",
+     1.52,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Beş hediye alacak.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/07_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Beş",
+     0.24,
+     0.44
+    ],
+    [
+     "hediye",
+     0.48,
+     0.8
+    ],
+    [
+     "alacak.",
+     0.88,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Peki Hayri Usta kimi çekti?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/08_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Peki",
+     0.08,
+     0.48
+    ],
+    [
+     "Hayri",
+     0.72,
+     1.04
+    ],
+    [
+     "Usta",
+     1.08,
+     1.36
+    ],
+    [
+     "kimi",
+     1.4,
+     1.6
+    ],
+    [
+     "çekti?",
+     1.72,
+     2.32
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "O hepimizi çekti abla.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/09_yusuf.mp3",
+   "kelimeler": [
+    [
+     "O",
+     0.24,
+     0.4
+    ],
+    [
+     "hepimizi",
+     0.48,
+     0.96
+    ],
+    [
+     "çekti",
+     1.04,
+     1.36
+    ],
+    [
+     "abla.",
+     1.48,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hediye mi alacak hepimize?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/10_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Hediye",
+     0.08,
+     0.4
+    ],
+    [
+     "mi",
+     0.48,
+     0.56
+    ],
+    [
+     "alacak",
+     0.64,
+     0.96
+    ],
+    [
+     "hepimize?",
+     1.0,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Hediyesini dün verdi.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/11_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Hediyesini",
+     0.16,
+     0.8
+    ],
+    [
+     "dün",
+     1.04,
+     1.2
+    ],
+    [
+     "verdi.",
+     1.28,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Ne verdi? Hesap dökümü. Herkesin borcunu kırmızı kurdeleyle sarmış.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "ses": "ses/12_zeynep.mp3",
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "verdi?",
+     0.4,
+     0.8
+    ],
+    [
+     "Hesap",
+     1.2,
+     1.52
+    ],
+    [
+     "dökümü.",
+     1.56,
+     2.24
+    ],
+    [
+     "Herkesin",
+     2.48,
+     2.96
+    ],
+    [
+     "borcunu",
+     3.08,
+     3.36
+    ],
+    [
+     "kırmızı",
+     3.44,
+     3.8
+    ],
+    [
+     "kurdeleyle",
+     3.84,
+     4.4
+    ],
+    [
+     "sarmış.",
+     4.44,
+     5.2
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Üç Metre Atki!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_sokak.mp3",
+ "fon_ses": 0.06
+}

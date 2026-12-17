@@ -1,0 +1,851 @@
+{
+ "ad": "b79_nobetci_esnaf",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "NÖBETÇİ ESNAF",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 79"
+ },
+ "beats": [
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Yusuf, pazar günü kim nöbetçi?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "PAZAR NÖBETÇİSİ: YUSUF",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_hayri.mp3",
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.16,
+     0.8
+    ],
+    [
+     "pazar",
+     0.88,
+     1.2
+    ],
+    [
+     "günü",
+     1.24,
+     1.44
+    ],
+    [
+     "kim",
+     1.6,
+     1.76
+    ],
+    [
+     "nöbetçi?",
+     1.8,
+     2.64
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Ben usta! Çay ocağı açık.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/02_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "usta!",
+     0.56,
+     0.96
+    ],
+    [
+     "Çay",
+     1.12,
+     1.28
+    ],
+    [
+     "ocağı",
+     1.4,
+     1.6
+    ],
+    [
+     "açık.",
+     1.68,
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Müşteri geldi mi?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/03_hayri.mp3",
+   "kelimeler": [
+    [
+     "Müşteri",
+     0.16,
+     0.56
+    ],
+    [
+     "geldi",
+     0.6,
+     0.88
+    ],
+    [
+     "mi?",
+     1.0,
+     1.44
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Sokak bomboştu usta.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/04_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Sokak",
+     0.16,
+     0.56
+    ],
+    [
+     "bomboştu",
+     0.64,
+     1.2
+    ],
+    [
+     "usta.",
+     1.44,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Yazık, boşa açtın.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/05_hayri.mp3",
+   "kelimeler": [
+    [
+     "Yazık,",
+     0.24,
+     0.8
+    ],
+    [
+     "boşa",
+     1.2,
+     1.44
+    ],
+    [
+     "açtın.",
+     1.52,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Yok usta, ciro iyi!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/06_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Yok",
+     0.08,
+     0.32
+    ],
+    [
+     "usta,",
+     0.4,
+     0.96
+    ],
+    [
+     "ciro",
+     1.12,
+     1.44
+    ],
+    [
+     "iyi!",
+     1.52,
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kime sattın?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/07_hayri.mp3",
+   "kelimeler": [
+    [
+     "Kime",
+     0.08,
+     0.32
+    ],
+    [
+     "sattın?",
+     0.4,
+     1.12
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Kendime. On iki çay.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "Satış: 12 çay · Müşteri: Yusuf",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/08_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Kendime.",
+     0.08,
+     0.92
+    ],
+    [
+     "On",
+     1.2,
+     1.28
+    ],
+    [
+     "iki",
+     1.36,
+     1.52
+    ],
+    [
+     "çay.",
+     1.6,
+     2.08
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "On iki çay içtin.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/09_hayri.mp3",
+   "kelimeler": [
+    [
+     "On",
+     0.08,
+     0.24
+    ],
+    [
+     "iki",
+     0.36,
+     0.48
+    ],
+    [
+     "çay",
+     0.56,
+     0.72
+    ],
+    [
+     "içtin.",
+     0.8,
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.7,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Akşama kadar uyuyamadım ama.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/10_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Akşama",
+     0.08,
+     0.56
+    ],
+    [
+     "kadar",
+     0.6,
+     0.88
+    ],
+    [
+     "uyuyamadım",
+     0.96,
+     1.52
+    ],
+    [
+     "ama.",
+     1.76,
+     2.48
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Parasını ödedin mi bari?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "ses": "ses/11_hayri.mp3",
+   "kelimeler": [
+    [
+     "Parasını",
+     0.08,
+     0.56
+    ],
+    [
+     "ödedin",
+     0.6,
+     0.88
+    ],
+    [
+     "mi",
+     0.96,
+     1.04
+    ],
+    [
+     "bari?",
+     1.16,
+     1.76
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.5,
+     "olcek": 0.65
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Deftere yazdım usta. Sizin deftere. Nöbetçi esnaf, nöbetçi deftere yazar.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "ses": "ses/12_yusuf.mp3",
+   "kelimeler": [
+    [
+     "Deftere",
+     0.16,
+     0.56
+    ],
+    [
+     "yazdım",
+     0.6,
+     0.88
+    ],
+    [
+     "usta.",
+     1.08,
+     1.52
+    ],
+    [
+     "Sizin",
+     1.76,
+     2.0
+    ],
+    [
+     "deftere.",
+     2.08,
+     2.76
+    ],
+    [
+     "Nöbetçi",
+     3.04,
+     3.52
+    ],
+    [
+     "esnaf,",
+     3.64,
+     4.16
+    ],
+    [
+     "nöbetçi",
+     4.32,
+     4.72
+    ],
+    [
+     "deftere",
+     4.8,
+     5.12
+    ],
+    [
+     "yazar.",
+     5.2,
+     5.92
+    ]
+   ]
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 2.6,
+   "metin": "",
+   "kart": {
+    "metin": "Sıradaki: Geri̇ Sayim!",
+    "t": 0.15,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_sokak.mp3",
+ "fon_ses": 0.06
+}
