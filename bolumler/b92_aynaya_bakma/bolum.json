@@ -1,0 +1,861 @@
+{
+ "ad": "b92_aynaya_bakma",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "AYNAYA BAKMA",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 92"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Yusuf, sakın aynaya bakma!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "CEMİL'İN ELİ KAYDI",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Yusuf,",
+     0.16,
+     0.64
+    ],
+    [
+     "sakın",
+     0.96,
+     1.28
+    ],
+    [
+     "aynaya",
+     1.44,
+     1.84
+    ],
+    [
+     "bakma!",
+     1.92,
+     2.72
+    ]
+   ],
+   "ses": "ses/01_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Neden abi? Ne yaptın?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Neden",
+     0.16,
+     0.48
+    ],
+    [
+     "abi?",
+     0.68,
+     1.04
+    ],
+    [
+     "Ne",
+     1.2,
+     1.28
+    ],
+    [
+     "yaptın?",
+     1.32,
+     2.0
+    ]
+   ],
+   "ses": "ses/02_yusuf.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Bir şey yapmadım. Elim biraz kaydı.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Bir",
+     0.08,
+     0.16
+    ],
+    [
+     "şey",
+     0.2,
+     0.32
+    ],
+    [
+     "yapmadım.",
+     0.4,
+     1.16
+    ],
+    [
+     "Elim",
+     1.36,
+     1.6
+    ],
+    [
+     "biraz",
+     1.68,
+     1.92
+    ],
+    [
+     "kaydı.",
+     2.0,
+     2.64
+    ]
+   ],
+   "ses": "ses/03_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Biraz dediğin ne kadar abi?",
+   "bosluk": 0.25,
+   "ses": "ses/04_yusuf.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Sol taraf kısa oldu. Bu yüzden sağı da kısalttım.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "SOL KISA → SAĞ DAHA KISA",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Sol",
+     0.16,
+     0.32
+    ],
+    [
+     "taraf",
+     0.4,
+     0.64
+    ],
+    [
+     "kısa",
+     0.72,
+     0.96
+    ],
+    [
+     "oldu.",
+     1.08,
+     1.56
+    ],
+    [
+     "Bu",
+     1.76,
+     1.84
+    ],
+    [
+     "yüzden",
+     1.92,
+     2.32
+    ],
+    [
+     "sağı",
+     2.48,
+     2.64
+    ],
+    [
+     "da",
+     2.72,
+     2.8
+    ],
+    [
+     "kısalttım.",
+     2.84,
+     3.68
+    ]
+   ],
+   "ses": "ses/05_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Eşitlendi mi bari?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Eşitlendi",
+     0.08,
+     0.72
+    ],
+    [
+     "mi",
+     0.8,
+     0.88
+    ],
+    [
+     "bari?",
+     1.0,
+     1.68
+    ]
+   ],
+   "ses": "ses/06_yusuf.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Hayır. Bu sefer de sağ kısa kaldı.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Hayır.",
+     0.16,
+     0.84
+    ],
+    [
+     "Bu",
+     1.04,
+     1.12
+    ],
+    [
+     "sefer",
+     1.2,
+     1.52
+    ],
+    [
+     "de",
+     1.6,
+     1.68
+    ],
+    [
+     "sağ",
+     1.76,
+     1.92
+    ],
+    [
+     "kısa",
+     2.0,
+     2.16
+    ],
+    [
+     "kaldı.",
+     2.24,
+     2.88
+    ]
+   ],
+   "ses": "ses/07_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf_kel",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Abi, kafam üşüyor. Geriye ne kaldı?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Abi,",
+     0.16,
+     0.72
+    ],
+    [
+     "kafam",
+     0.88,
+     1.2
+    ],
+    [
+     "üşüyor.",
+     1.28,
+     1.88
+    ],
+    [
+     "Geriye",
+     2.08,
+     2.32
+    ],
+    [
+     "ne",
+     2.4,
+     2.48
+    ],
+    [
+     "kaldı?",
+     2.56,
+     3.2
+    ]
+   ],
+   "ses": "ses/08_yusuf.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf_kel",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Şapka kaldı Yusuf. Dükkânın hediyesi olsun.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "HEDİYE: 1 ŞAPKA",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Şapka",
+     0.24,
+     0.64
+    ],
+    [
+     "kaldı",
+     0.68,
+     0.96
+    ],
+    [
+     "Yusuf.",
+     1.0,
+     1.64
+    ],
+    [
+     "Dükkânın",
+     1.84,
+     2.24
+    ],
+    [
+     "hediyesi",
+     2.28,
+     2.72
+    ],
+    [
+     "olsun.",
+     2.84,
+     3.36
+    ]
+   ],
+   "ses": "ses/09_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf_kel",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Ver şu aynayı abi. Bakacağım.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Ver",
+     0.08,
+     0.32
+    ],
+    [
+     "şu",
+     0.36,
+     0.48
+    ],
+    [
+     "aynayı",
+     0.56,
+     0.8
+    ],
+    [
+     "abi.",
+     0.88,
+     1.4
+    ],
+    [
+     "Bakacağım.",
+     1.6,
+     2.32
+    ]
+   ],
+   "ses": "ses/10_yusuf.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf_kel",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Ayna da elimden kaydı, kırıldı.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Ayna",
+     0.08,
+     0.4
+    ],
+    [
+     "da",
+     0.48,
+     0.56
+    ],
+    [
+     "elimden",
+     0.8,
+     1.2
+    ],
+    [
+     "kaydı,",
+     1.28,
+     1.84
+    ],
+    [
+     "kırıldı.",
+     2.0,
+     2.72
+    ]
+   ],
+   "ses": "ses/11_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "koltuk",
+     "x": 0.3,
+     "olcek": 0.65
+    },
+    {
+     "id": "yusuf_kel",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Tamam abi. Benim de elim kaydı. Bütün sokağın bugünkü çayını senin hesaba yazdım.",
+   "bosluk": 0.6,
+   "ses": "ses/12_yusuf.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "yusuf",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "SIRADAKİ: MENÜYÜ KİM SİLDİ?",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06
+}

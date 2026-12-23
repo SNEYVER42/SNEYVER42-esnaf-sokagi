@@ -1,0 +1,1233 @@
+{
+ "ad": "b100_yuzuncu_bolum",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "100. BÖLÜM",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 100"
+ },
+ "beats": [
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Herkes toplansın! Yüzüncü bölüm fotoğrafı çekiyoruz!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "FOTOĞRAF ZAMANI",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Herkes",
+     0.08,
+     0.48
+    ],
+    [
+     "toplansın!",
+     0.6,
+     1.44
+    ],
+    [
+     "Yüzüncü",
+     1.48,
+     1.84
+    ],
+    [
+     "bölüm",
+     1.88,
+     2.08
+    ],
+    [
+     "fotoğrafı",
+     2.16,
+     2.6
+    ],
+    [
+     "çekiyoruz!",
+     2.64,
+     3.52
+    ]
+   ],
+   "ses": "ses/01_zeynep.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Ortaya ben geçiyorum. Saçım hazır!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Ortaya",
+     0.08,
+     0.48
+    ],
+    [
+     "ben",
+     0.56,
+     0.72
+    ],
+    [
+     "geçiyorum.",
+     0.8,
+     1.4
+    ],
+    [
+     "Saçım",
+     1.52,
+     1.84
+    ],
+    [
+     "hazır!",
+     1.88,
+     2.56
+    ]
+   ],
+   "ses": "ses/02_cemil.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Olmaz. Ortada en eski esnaf durur.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Olmaz.",
+     0.16,
+     0.92
+    ],
+    [
+     "Ortada",
+     1.12,
+     1.68
+    ],
+    [
+     "en",
+     1.76,
+     1.84
+    ],
+    [
+     "eski",
+     1.92,
+     2.16
+    ],
+    [
+     "esnaf",
+     2.24,
+     2.64
+    ],
+    [
+     "durur.",
+     2.72,
+     3.28
+    ]
+   ],
+   "ses": "ses/03_hayri.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.32,
+     0.32
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "O zaman ortada ben dururum. Senden üç ay eskiyim.",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "O",
+     0.08,
+     0.16
+    ],
+    [
+     "zaman",
+     0.2,
+     0.56
+    ],
+    [
+     "ortada",
+     0.72,
+     1.04
+    ],
+    [
+     "ben",
+     1.12,
+     1.28
+    ],
+    [
+     "dururum.",
+     1.36,
+     1.96
+    ],
+    [
+     "Senden",
+     2.16,
+     2.56
+    ],
+    [
+     "üç",
+     2.64,
+     2.76
+    ],
+    [
+     "ay",
+     2.8,
+     2.88
+    ],
+    [
+     "eskiyim.",
+     2.96,
+     3.68
+    ]
+   ],
+   "ses": "ses/04_nermin.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.68
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Peki fotoğrafı kim çekecek?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "ORTAYA KİM GEÇECEK?",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_yusuf.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.14,
+     0.14
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Zamanlayıcıyı kurdum. On saniyeniz var!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Zamanlayıcıyı",
+     0.08,
+     0.8
+    ],
+    [
+     "kurdum.",
+     0.88,
+     1.44
+    ],
+    [
+     "On",
+     1.6,
+     1.76
+    ],
+    [
+     "saniyeniz",
+     1.84,
+     2.4
+    ],
+    [
+     "var!",
+     2.56,
+     2.96
+    ]
+   ],
+   "ses": "ses/06_zeynep.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Ama Hayri Abi ortadan çekilmiyor!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Ama",
+     0.08,
+     0.32
+    ],
+    [
+     "Hayri",
+     0.48,
+     0.8
+    ],
+    [
+     "Abi",
+     0.88,
+     1.0
+    ],
+    [
+     "ortadan",
+     1.04,
+     1.44
+    ],
+    [
+     "çekilmiyor!",
+     1.52,
+     2.48
+    ]
+   ],
+   "ses": "ses/07_cemil.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.86,
+     0.86
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Kırk yıldır buradayım. Şimdi mi çekileceğim?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Kırk",
+     0.08,
+     0.32
+    ],
+    [
+     "yıldır",
+     0.4,
+     0.64
+    ],
+    [
+     "buradayım.",
+     0.72,
+     1.6
+    ],
+    [
+     "Şimdi",
+     1.68,
+     1.92
+    ],
+    [
+     "mi",
+     1.96,
+     2.0
+    ],
+    [
+     "çekileceğim?",
+     2.08,
+     2.96
+    ]
+   ],
+   "ses": "ses/08_hayri.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "on",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.32
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Susun, üç saniye kaldı!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kart": {
+    "metin": "3... 2... 1...",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Susun,",
+     0.24,
+     0.96
+    ],
+    [
+     "üç",
+     1.04,
+     1.16
+    ],
+    [
+     "saniye",
+     1.2,
+     1.6
+    ],
+    [
+     "kaldı!",
+     1.68,
+     2.4
+    ]
+   ],
+   "ses": "ses/09_nermin.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.68,
+     0.68
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Çekildi! Bakalım nasıl çıkmış?",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Çekildi!",
+     0.08,
+     0.84
+    ],
+    [
+     "Bakalım",
+     1.04,
+     1.44
+    ],
+    [
+     "nasıl",
+     1.52,
+     1.76
+    ],
+    [
+     "çıkmış?",
+     1.84,
+     2.64
+    ]
+   ],
+   "ses": "ses/10_yusuf.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Olamaz! Beşimiz de bulanık çıkmışız. Hepimiz kavga ediyoruz!",
+   "bosluk": 0.25,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Olamaz!",
+     0.08,
+     0.96
+    ],
+    [
+     "Beşimiz",
+     1.12,
+     1.52
+    ],
+    [
+     "de",
+     1.56,
+     1.6
+    ],
+    [
+     "bulanık",
+     1.68,
+     2.0
+    ],
+    [
+     "çıkmışız.",
+     2.08,
+     2.8
+    ],
+    [
+     "Hepimiz",
+     2.96,
+     3.36
+    ],
+    [
+     "kavga",
+     3.4,
+     3.68
+    ],
+    [
+     "ediyoruz!",
+     3.76,
+     4.56
+    ]
+   ],
+   "ses": "ses/11_zeynep.mp3"
+  },
+  {
+   "set": "sokak_aksam",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.14,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "nermin",
+     "x": 0.32,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "cemil",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72
+    },
+    {
+     "id": "yusuf",
+     "x": 0.68,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "hayri",
+     "x": 0.86,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "olcek": 0.72,
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.5,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.58,
+     0.64
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Ama ortadaki net çıkmış. Paşa. Yüz bölümdür sokağın patronu zaten oydu.",
+   "bosluk": 0.6,
+   "odak": 0.5,
+   "kelimeler": [
+    [
+     "Ama",
+     0.08,
+     0.4
+    ],
+    [
+     "ortadaki",
+     0.72,
+     1.2
+    ],
+    [
+     "net",
+     1.32,
+     1.44
+    ],
+    [
+     "çıkmış.",
+     1.48,
+     2.28
+    ],
+    [
+     "Paşa.",
+     2.56,
+     3.24
+    ],
+    [
+     "Yüz",
+     3.52,
+     3.68
+    ],
+    [
+     "bölümdür",
+     3.76,
+     4.16
+    ],
+    [
+     "sokağın",
+     4.24,
+     4.56
+    ],
+    [
+     "patronu",
+     4.64,
+     5.04
+    ],
+    [
+     "zaten",
+     5.08,
+     5.44
+    ],
+    [
+     "oydu.",
+     5.52,
+     6.08
+    ]
+   ],
+   "ses": "ses/12_hayri.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "Takip et, sokak devam ediyor!",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_sokak.mp3",
+ "fon_ses": 0.06
+}

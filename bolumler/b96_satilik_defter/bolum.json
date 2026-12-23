@@ -1,0 +1,849 @@
+{
+ "ad": "b96_satilik_defter",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "DEFTER SATILIYOR",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 96"
+ },
+ "beats": [
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta, turist senin veresiye defterini satın almak istiyor!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "TURİST DEFTERİ İSTİYOR",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Usta,",
+     0.137,
+     0.56
+    ],
+    [
+     "turist",
+     0.72,
+     1.04
+    ],
+    [
+     "senin",
+     1.12,
+     1.36
+    ],
+    [
+     "veresiye",
+     1.44,
+     1.84
+    ],
+    [
+     "defterini",
+     1.92,
+     2.32
+    ],
+    [
+     "satın",
+     2.4,
+     2.56
+    ],
+    [
+     "almak",
+     2.64,
+     2.88
+    ],
+    [
+     "istiyor!",
+     2.96,
+     3.68
+    ]
+   ],
+   "ses": "ses/01_yusuf.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Defteri mi? Ne yapacakmış?",
+   "bosluk": 0.25,
+   "ses": "ses/02_hayri.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Antika sanmış. Müzeye koyacakmış.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Antika",
+     0.08,
+     0.48
+    ],
+    [
+     "sanmış.",
+     0.56,
+     1.32
+    ],
+    [
+     "Müzeye",
+     1.52,
+     1.84
+    ],
+    [
+     "koyacakmış.",
+     1.92,
+     2.88
+    ]
+   ],
+   "ses": "ses/03_yusuf.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Olmaz. O defter satılık değil.",
+   "bosluk": 0.25,
+   "ses": "ses/04_hayri.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Ama usta, beş bin lira veriyor!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "TEKLİF: 5.000 TL",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Ama",
+     0.137,
+     0.24
+    ],
+    [
+     "usta,",
+     0.32,
+     0.88
+    ],
+    [
+     "beş",
+     1.04,
+     1.2
+    ],
+    [
+     "bin",
+     1.28,
+     1.44
+    ],
+    [
+     "lira",
+     1.48,
+     1.68
+    ],
+    [
+     "veriyor!",
+     1.76,
+     2.48
+    ]
+   ],
+   "ses": "ses/05_yusuf.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Beş bin mi? Defterdeki borç ne kadar?",
+   "bosluk": 0.25,
+   "ses": "ses/06_hayri.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Topladım usta. Dört bin sekiz yüz.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Topladım",
+     0.08,
+     0.48
+    ],
+    [
+     "usta.",
+     0.56,
+     1.16
+    ],
+    [
+     "Dört",
+     1.36,
+     1.52
+    ],
+    [
+     "bin",
+     1.6,
+     1.68
+    ],
+    [
+     "sekiz",
+     1.76,
+     2.08
+    ],
+    [
+     "yüz.",
+     2.16,
+     2.72
+    ]
+   ],
+   "ses": "ses/07_yusuf.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "O zaman kârlı iş. Ver gitsin.",
+   "bosluk": 0.25,
+   "ses": "ses/08_hayri.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.7
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta, bütün sokak kapıya toplandı!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "BORÇLULAR KAPIDA",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Usta,",
+     0.08,
+     0.68
+    ],
+    [
+     "bütün",
+     0.88,
+     1.2
+    ],
+    [
+     "sokak",
+     1.24,
+     1.6
+    ],
+    [
+     "kapıya",
+     1.68,
+     1.92
+    ],
+    [
+     "toplandı!",
+     2.0,
+     2.88
+    ]
+   ],
+   "ses": "ses/09_yusuf.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Neden toplandılar?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Neden",
+     0.16,
+     0.4
+    ],
+    [
+     "toplandılar?",
+     0.48,
+     1.52
+    ]
+   ],
+   "ses": "ses/10_hayri.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Defter giderse borçlar da gider diye. Turiste çay ısmarlıyorlar.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Defter",
+     0.08,
+     0.48
+    ],
+    [
+     "giderse",
+     0.52,
+     1.12
+    ],
+    [
+     "borçlar",
+     1.36,
+     1.84
+    ],
+    [
+     "da",
+     1.88,
+     1.92
+    ],
+    [
+     "gider",
+     2.0,
+     2.32
+    ],
+    [
+     "diye.",
+     2.4,
+     2.72
+    ],
+    [
+     "Turiste",
+     3.2,
+     3.68
+    ],
+    [
+     "çay",
+     3.76,
+     3.92
+    ],
+    [
+     "ısmarlıyorlar.",
+     3.96,
+     5.04
+    ]
+   ],
+   "ses": "ses/11_yusuf.mp3"
+  },
+  {
+   "set": "bakkal",
+   "karakterler": [
+    {
+     "id": "defter",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Söyle turiste, satıyorum. Ama önce fotokopisini çekeceğim. Aslı müzeye, borç bana.",
+   "bosluk": 0.6,
+   "kelimeler": [
+    [
+     "Söyle",
+     0.16,
+     0.4
+    ],
+    [
+     "turiste,",
+     0.48,
+     1.12
+    ],
+    [
+     "satıyorum.",
+     1.28,
+     2.04
+    ],
+    [
+     "Ama",
+     2.24,
+     2.48
+    ],
+    [
+     "önce",
+     2.52,
+     2.8
+    ],
+    [
+     "fotokopisini",
+     2.84,
+     3.44
+    ],
+    [
+     "çekeceğim.",
+     3.52,
+     4.24
+    ],
+    [
+     "Aslı",
+     4.48,
+     4.8
+    ],
+    [
+     "müzeye,",
+     4.84,
+     5.44
+    ],
+    [
+     "borç",
+     5.6,
+     5.84
+    ],
+    [
+     "bana.",
+     5.88,
+     6.4
+    ]
+   ],
+   "ses": "ses/12_hayri.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "yusuf",
+     "x": 0.7,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "SIRADAKİ: ON KAHVE KAYIP",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_bakkal.mp3",
+ "fon_ses": 0.06
+}

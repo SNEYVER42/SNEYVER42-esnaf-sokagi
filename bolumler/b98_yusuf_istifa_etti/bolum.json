@@ -1,0 +1,760 @@
+{
+ "ad": "b98_yusuf_istifa_etti",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "YUSUF İSTİFA ETTİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 98"
+ },
+ "beats": [
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Hayri Usta, ben istifa ediyorum!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "ÇAY OCAĞI SAHİPSİZ",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_yusuf.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "İstifa mı? Sen benim elemanım değilsin ki.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "İstifa",
+     0.133,
+     0.48
+    ],
+    [
+     "mı?",
+     0.56,
+     0.96
+    ],
+    [
+     "Sen",
+     1.2,
+     1.44
+    ],
+    [
+     "benim",
+     1.52,
+     1.68
+    ],
+    [
+     "elemanım",
+     1.76,
+     2.08
+    ],
+    [
+     "değilsin",
+     2.12,
+     2.48
+    ],
+    [
+     "ki.",
+     2.56,
+     3.04
+    ]
+   ],
+   "ses": "ses/02_hayri.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Olsun. Kime söyleyeceğimi bilemedim.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Olsun.",
+     0.08,
+     0.84
+    ],
+    [
+     "Kime",
+     1.12,
+     1.36
+    ],
+    [
+     "söyleyeceğimi",
+     1.4,
+     2.0
+    ],
+    [
+     "bilemedim.",
+     2.08,
+     2.88
+    ]
+   ],
+   "ses": "ses/03_yusuf.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Neden bırakıyorsun oğlum?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Neden",
+     0.16,
+     0.48
+    ],
+    [
+     "bırakıyorsun",
+     0.533,
+     1.04
+    ],
+    [
+     "oğlum?",
+     1.12,
+     1.68
+    ]
+   ],
+   "ses": "ses/04_hayri.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Bugün yüz kırk bardak çay taşıdım. Kimse teşekkür etmedi.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "140 BARDAK · 0 TEŞEKKÜR",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Bugün",
+     0.08,
+     0.48
+    ],
+    [
+     "yüz",
+     0.72,
+     0.88
+    ],
+    [
+     "kırk",
+     0.96,
+     1.16
+    ],
+    [
+     "bardak",
+     1.2,
+     1.52
+    ],
+    [
+     "çay",
+     1.6,
+     1.76
+    ],
+    [
+     "taşıdım.",
+     1.84,
+     2.56
+    ],
+    [
+     "Kimse",
+     2.8,
+     3.12
+    ],
+    [
+     "teşekkür",
+     3.2,
+     3.52
+    ],
+    [
+     "etmedi.",
+     3.6,
+     4.32
+    ]
+   ],
+   "ses": "ses/05_yusuf.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Haklısın. O zaman bugün çayı ben dağıtırım.",
+   "bosluk": 0.25,
+   "ses": "ses/06_hayri.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Sen mi? Bütün sokağa mı?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Sen",
+     0.24,
+     0.48
+    ],
+    [
+     "mi?",
+     0.6,
+     0.96
+    ],
+    [
+     "Bütün",
+     1.2,
+     1.44
+    ],
+    [
+     "sokağa",
+     1.52,
+     1.92
+    ],
+    [
+     "mı?",
+     2.04,
+     2.4
+    ]
+   ],
+   "ses": "ses/07_yusuf.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Ver tepsiyi. Ne var bunda?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Ver",
+     0.24,
+     0.4
+    ],
+    [
+     "tepsiyi.",
+     0.48,
+     1.2
+    ],
+    [
+     "Ne",
+     1.44,
+     1.52
+    ],
+    [
+     "var",
+     1.6,
+     1.68
+    ],
+    [
+     "bunda?",
+     1.76,
+     2.4
+    ]
+   ],
+   "ses": "ses/08_hayri.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Usta, on dakika oldu. Daha ilk dükkândasın.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "HAYRİ: 10 DAKİKA, 1 BARDAK",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_yusuf.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "normal"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.2,
+     0.2
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Herkes laf atıyor Yusuf. Bir de şeker soruyorlar.",
+   "bosluk": 0.25,
+   "ses": "ses/10_hayri.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "yusuf",
+   "metin": "Şimdi anladın mı usta?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Şimdi",
+     0.16,
+     0.48
+    ],
+    [
+     "anladın",
+     0.56,
+     0.88
+    ],
+    [
+     "mı",
+     0.96,
+     1.04
+    ],
+    [
+     "usta?",
+     1.24,
+     1.76
+    ]
+   ],
+   "ses": "ses/11_yusuf.mp3"
+  },
+  {
+   "set": "cay_ocagi",
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.2
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Anladım oğlum. Teşekkür ederim. İstifanı da kabul etmiyorum. Al şu tepsiyi, belim tutuldu.",
+   "bosluk": 0.6,
+   "kelimeler": [
+    [
+     "Anladım",
+     0.08,
+     0.48
+    ],
+    [
+     "oğlum.",
+     0.56,
+     1.04
+    ],
+    [
+     "Teşekkür",
+     1.2,
+     1.52
+    ],
+    [
+     "ederim.",
+     1.6,
+     2.12
+    ],
+    [
+     "İstifanı",
+     2.32,
+     2.8
+    ],
+    [
+     "da",
+     2.88,
+     2.96
+    ],
+    [
+     "kabul",
+     3.013,
+     3.2
+    ],
+    [
+     "etmiyorum.",
+     3.28,
+     3.96
+    ],
+    [
+     "Al",
+     4.16,
+     4.32
+    ],
+    [
+     "şu",
+     4.36,
+     4.44
+    ],
+    [
+     "tepsiyi,",
+     4.48,
+     4.96
+    ],
+    [
+     "belim",
+     5.04,
+     5.28
+    ],
+    [
+     "tutuldu.",
+     5.32,
+     6.0
+    ]
+   ],
+   "ses": "ses/12_hayri.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "hayri",
+     "x": 0.2,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "yusuf",
+     "x": 0.5,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "SIRADAKİ: MARKET AÇILDI",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kahve.mp3",
+ "fon_ses": 0.06
+}

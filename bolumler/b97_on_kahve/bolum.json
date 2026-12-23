@@ -1,0 +1,888 @@
+{
+ "ad": "b97_on_kahve",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "ON KAHVE KAYIP",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 97"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Nermin Abla, askıya on kahve bırakan sen misin?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "ASKIDA 10 KAHVE",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Nermin",
+     0.08,
+     0.48
+    ],
+    [
+     "Abla,",
+     0.52,
+     0.88
+    ],
+    [
+     "askıya",
+     1.2,
+     1.68
+    ],
+    [
+     "on",
+     1.76,
+     1.84
+    ],
+    [
+     "kahve",
+     1.92,
+     2.16
+    ],
+    [
+     "bırakan",
+     2.24,
+     2.64
+    ],
+    [
+     "sen",
+     2.76,
+     2.88
+    ],
+    [
+     "misin?",
+     3.0,
+     3.52
+    ]
+   ],
+   "ses": "ses/01_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Benim kızım. İhtiyacı olan içsin.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Benim",
+     0.16,
+     0.4
+    ],
+    [
+     "kızım.",
+     0.48,
+     1.0
+    ],
+    [
+     "İhtiyacı",
+     1.2,
+     1.76
+    ],
+    [
+     "olan",
+     1.88,
+     2.0
+    ],
+    [
+     "içsin.",
+     2.04,
+     2.64
+    ]
+   ],
+   "ses": "ses/02_nermin.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Çok güzel. Ama hepsi bir saatte bitti.",
+   "bosluk": 0.25,
+   "ses": "ses/03_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Bir saatte mi? Kim içti?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Bir",
+     0.16,
+     0.24
+    ],
+    [
+     "saatte",
+     0.32,
+     0.72
+    ],
+    [
+     "mi?",
+     0.8,
+     1.16
+    ],
+    [
+     "Kim",
+     1.36,
+     1.52
+    ],
+    [
+     "içti?",
+     1.6,
+     2.08
+    ]
+   ],
+   "ses": "ses/04_nermin.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hepsini aynı kişi içti abla.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "10 KAHVE · 1 KİŞİ",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "On kahveyi tek kişi mi?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "On",
+     0.08,
+     0.24
+    ],
+    [
+     "kahveyi",
+     0.36,
+     0.72
+    ],
+    [
+     "tek",
+     0.88,
+     1.04
+    ],
+    [
+     "kişi",
+     1.12,
+     1.36
+    ],
+    [
+     "mi?",
+     1.48,
+     1.92
+    ]
+   ],
+   "ses": "ses/06_nermin.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Evet. Ama her seferinde başka bıyıkla geldi.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Evet.",
+     0.08,
+     0.8
+    ],
+    [
+     "Ama",
+     1.04,
+     1.36
+    ],
+    [
+     "her",
+     1.68,
+     1.84
+    ],
+    [
+     "seferinde",
+     1.92,
+     2.4
+    ],
+    [
+     "başka",
+     2.48,
+     2.8
+    ],
+    [
+     "bıyıkla",
+     2.84,
+     3.2
+    ],
+    [
+     "geldi.",
+     3.24,
+     3.92
+    ]
+   ],
+   "ses": "ses/07_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Takma bıyık mı?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Takma",
+     0.08,
+     0.48
+    ],
+    [
+     "bıyık",
+     0.52,
+     0.8
+    ],
+    [
+     "mı?",
+     0.88,
+     1.36
+    ]
+   ],
+   "ses": "ses/08_nermin.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abla, bak, yine geliyor!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "11. KAHVEYE GELİYOR",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Abla,",
+     0.16,
+     0.76
+    ],
+    [
+     "bak,",
+     0.88,
+     1.28
+    ],
+    [
+     "yine",
+     1.44,
+     1.6
+    ],
+    [
+     "geliyor!",
+     1.68,
+     2.4
+    ]
+   ],
+   "ses": "ses/09_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.3,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Dur kızım. Şu bıyığa yakından bakayım.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Dur",
+     0.16,
+     0.32
+    ],
+    [
+     "kızım.",
+     0.36,
+     0.8
+    ],
+    [
+     "Şu",
+     1.2,
+     1.36
+    ],
+    [
+     "bıyığa",
+     1.4,
+     1.76
+    ],
+    [
+     "yakından",
+     1.8,
+     2.24
+    ],
+    [
+     "bakayım.",
+     2.32,
+     2.96
+    ]
+   ],
+   "ses": "ses/10_nermin.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Tanıdın mı abla?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Tanıdın",
+     0.16,
+     0.56
+    ],
+    [
+     "mı",
+     0.6,
+     0.64
+    ],
+    [
+     "abla?",
+     0.76,
+     1.36
+    ]
+   ],
+   "ses": "ses/11_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Bıyığı tanıdım. Dün Cemil'e sattığım siyah yün. Onun da parasını hâlâ ödemedi.",
+   "bosluk": 0.6,
+   "kelimeler": [
+    [
+     "Bıyığı",
+     0.16,
+     0.48
+    ],
+    [
+     "tanıdım.",
+     0.6,
+     1.28
+    ],
+    [
+     "Dün",
+     1.52,
+     1.68
+    ],
+    [
+     "Cemil'e",
+     1.76,
+     2.08
+    ],
+    [
+     "sattığım",
+     2.16,
+     2.64
+    ],
+    [
+     "siyah",
+     2.72,
+     3.04
+    ],
+    [
+     "yün.",
+     3.12,
+     3.52
+    ],
+    [
+     "Onun",
+     3.76,
+     3.92
+    ],
+    [
+     "da",
+     4.0,
+     4.08
+    ],
+    [
+     "parasını",
+     4.16,
+     4.56
+    ],
+    [
+     "hâlâ",
+     4.613,
+     4.96
+    ],
+    [
+     "ödemedi.",
+     5.0,
+     5.76
+    ]
+   ],
+   "ses": "ses/12_nermin.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "nermin",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "zeynep",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "SIRADAKİ: YUSUF İSTİFA ETTİ",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kahve.mp3",
+ "fon_ses": 0.06
+}

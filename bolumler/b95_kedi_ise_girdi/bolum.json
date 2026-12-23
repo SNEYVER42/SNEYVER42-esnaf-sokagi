@@ -1,0 +1,864 @@
+{
+ "ad": "b95_kedi_ise_girdi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "PAŞA İŞE GİRDİ",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 95"
+ },
+ "beats": [
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Cemil, dükkânın ortasında neden kedi oturuyor?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "YENİ ELEMAN: PAŞA",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Cemil,",
+     0.16,
+     0.72
+    ],
+    [
+     "dükkânın",
+     0.88,
+     1.36
+    ],
+    [
+     "ortasında",
+     1.44,
+     2.0
+    ],
+    [
+     "neden",
+     2.08,
+     2.4
+    ],
+    [
+     "kedi",
+     2.44,
+     2.64
+    ],
+    [
+     "oturuyor?",
+     2.72,
+     3.36
+    ]
+   ],
+   "ses": "ses/01_zeynep.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.75,
+     0.75
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Yeni elemanım! Paşa'yı işe aldım.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Yeni",
+     0.16,
+     0.4
+    ],
+    [
+     "elemanım!",
+     0.52,
+     1.12
+    ],
+    [
+     "Paşa'yı",
+     1.28,
+     1.64
+    ],
+    [
+     "işe",
+     1.68,
+     1.92
+    ],
+    [
+     "aldım.",
+     2.04,
+     2.56
+    ]
+   ],
+   "ses": "ses/02_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Ne iş yapıyor burada?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Ne",
+     0.16,
+     0.24
+    ],
+    [
+     "iş",
+     0.36,
+     0.48
+    ],
+    [
+     "yapıyor",
+     0.533,
+     0.88
+    ],
+    [
+     "burada?",
+     0.96,
+     1.6
+    ]
+   ],
+   "ses": "ses/03_zeynep.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.75,
+     0.75
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Müşterinin kucağına oturuyor. Kimse kalkamıyor.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Müşterinin",
+     0.08,
+     0.64
+    ],
+    [
+     "kucağına",
+     0.72,
+     1.12
+    ],
+    [
+     "oturuyor.",
+     1.2,
+     1.96
+    ],
+    [
+     "Kimse",
+     2.16,
+     2.48
+    ],
+    [
+     "kalkamıyor.",
+     2.56,
+     3.36
+    ]
+   ],
+   "ses": "ses/04_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Bu yüzden mi dükkân hep dolu?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "KUCAĞA OTURUR · KALKMAK YOK",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_zeynep.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.75,
+     0.75
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Evet. Kalkamayan müşteri bir de sakal kestiriyor.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Evet.",
+     0.08,
+     0.76
+    ],
+    [
+     "Kalkamayan",
+     0.96,
+     1.52
+    ],
+    [
+     "müşteri",
+     1.6,
+     2.08
+    ],
+    [
+     "bir",
+     2.32,
+     2.4
+    ],
+    [
+     "de",
+     2.48,
+     2.56
+    ],
+    [
+     "sakal",
+     2.6,
+     2.88
+    ],
+    [
+     "kestiriyor.",
+     2.96,
+     3.84
+    ]
+   ],
+   "ses": "ses/06_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Akıllıca. Peki maaşı ne kadar?",
+   "bosluk": 0.25,
+   "ses": "ses/07_zeynep.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.75,
+     0.75
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Günde iki kutu mama.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Günde",
+     0.16,
+     0.56
+    ],
+    [
+     "iki",
+     0.8,
+     0.96
+    ],
+    [
+     "kutu",
+     1.04,
+     1.28
+    ],
+    [
+     "mama.",
+     1.32,
+     2.0
+    ]
+   ],
+   "ses": "ses/08_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.28
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Cemil, bu kedi benim kafede de çalışıyor!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "İKİNCİ İŞİ ORTAYA ÇIKTI",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Cemil,",
+     0.12,
+     0.96
+    ],
+    [
+     "bu",
+     1.04,
+     1.12
+    ],
+    [
+     "kedi",
+     1.16,
+     1.36
+    ],
+    [
+     "benim",
+     1.44,
+     1.68
+    ],
+    [
+     "kafede",
+     1.76,
+     2.08
+    ],
+    [
+     "de",
+     2.16,
+     2.24
+    ],
+    [
+     "çalışıyor!",
+     2.28,
+     3.2
+    ]
+   ],
+   "ses": "ses/09_zeynep.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.75,
+     0.75
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Nasıl yani? Sen kaça tuttun?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Nasıl",
+     0.24,
+     0.56
+    ],
+    [
+     "yani?",
+     0.64,
+     1.2
+    ],
+    [
+     "Sen",
+     1.44,
+     1.6
+    ],
+    [
+     "kaça",
+     1.68,
+     1.92
+    ],
+    [
+     "tuttun?",
+     2.0,
+     2.56
+    ]
+   ],
+   "ses": "ses/10_cemil.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Üç kutuya. Öğleden sonraları.",
+   "bosluk": 0.25,
+   "ses": "ses/11_zeynep.mp3"
+  },
+  {
+   "set": "berber",
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    },
+    {
+     "id": "pasa",
+     "x": 0.52,
+     "olcek": 0.65
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.75
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "cemil",
+   "metin": "Şimdi anladım. Bir saattir bana değil, duvardaki saate bakıyor. Mesaisi bitmiş, sana gelecek.",
+   "bosluk": 0.6,
+   "kelimeler": [
+    [
+     "Şimdi",
+     0.24,
+     0.56
+    ],
+    [
+     "anladım.",
+     0.64,
+     1.28
+    ],
+    [
+     "Bir",
+     1.52,
+     1.6
+    ],
+    [
+     "saattir",
+     1.68,
+     2.08
+    ],
+    [
+     "bana",
+     2.12,
+     2.32
+    ],
+    [
+     "değil,",
+     2.4,
+     2.76
+    ],
+    [
+     "duvardaki",
+     2.88,
+     3.36
+    ],
+    [
+     "saate",
+     3.44,
+     3.68
+    ],
+    [
+     "bakıyor.",
+     3.76,
+     4.36
+    ],
+    [
+     "Mesaisi",
+     4.64,
+     5.16
+    ],
+    [
+     "bitmiş,",
+     5.2,
+     5.72
+    ],
+    [
+     "sana",
+     5.84,
+     6.0
+    ],
+    [
+     "gelecek.",
+     6.08,
+     6.72
+    ]
+   ],
+   "ses": "ses/12_cemil.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.28,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "cemil",
+     "x": 0.75,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "SIRADAKİ: DEFTER SATILIYOR",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_berber.mp3",
+ "fon_ses": 0.06
+}

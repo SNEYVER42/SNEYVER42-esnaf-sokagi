@@ -1,0 +1,758 @@
+{
+ "ad": "b93_menuyu_kim_sildi",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "MENÜYÜ KİM SİLDİ?",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 93"
+ },
+ "beats": [
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Hayri Usta! On dakika bıraktım, kafeye ne oldu?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "KAFE 10 DAKİKA HAYRİ'DEYDİ",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Hiçbir şey kızım. Sadece biraz düzelttim.",
+   "bosluk": 0.25,
+   "ses": "ses/02_hayri.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Menüdeki kahveler nerede?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Menüdeki",
+     0.16,
+     0.64
+    ],
+    [
+     "kahveler",
+     0.76,
+     1.2
+    ],
+    [
+     "nerede?",
+     1.28,
+     2.0
+    ]
+   ],
+   "ses": "ses/03_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Sildim. Kimse okuyamıyordu.",
+   "bosluk": 0.25,
+   "ses": "ses/04_hayri.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Latte yerine ne yazdın usta?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "LATTE = SÜTLÜ KAHVE",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Latte",
+     0.16,
+     0.48
+    ],
+    [
+     "yerine",
+     0.56,
+     0.96
+    ],
+    [
+     "ne",
+     1.12,
+     1.2
+    ],
+    [
+     "yazdın",
+     1.28,
+     1.6
+    ],
+    [
+     "usta?",
+     1.8,
+     2.32
+    ]
+   ],
+   "ses": "ses/05_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Sütlü kahve. Amerikano da sulu kahve oldu.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Sütlü",
+     0.24,
+     0.52
+    ],
+    [
+     "kahve.",
+     0.56,
+     1.32
+    ],
+    [
+     "Amerikano",
+     1.6,
+     2.24
+    ],
+    [
+     "da",
+     2.36,
+     2.48
+    ],
+    [
+     "sulu",
+     2.64,
+     2.8
+    ],
+    [
+     "kahve",
+     2.88,
+     3.2
+    ],
+    [
+     "oldu.",
+     3.32,
+     3.84
+    ]
+   ],
+   "ses": "ses/06_hayri.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Peki espresso?",
+   "bosluk": 0.25,
+   "ses": "ses/07_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Az kahve yazdım. Fiyatını da azalttım.",
+   "bosluk": 0.25,
+   "ses": "ses/08_hayri.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Usta, kapıdaki bu kuyruk ne?",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "KAPIDA KUYRUK VAR",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "kelimeler": [
+    [
+     "Usta,",
+     0.08,
+     0.68
+    ],
+    [
+     "kapıdaki",
+     0.88,
+     1.36
+    ],
+    [
+     "bu",
+     1.44,
+     1.52
+    ],
+    [
+     "kuyruk",
+     1.573,
+     1.92
+    ],
+    [
+     "ne?",
+     2.0,
+     2.48
+    ]
+   ],
+   "ses": "ses/09_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Müşteri. Ne içeceğini anlayan içeri giriyor.",
+   "bosluk": 0.25,
+   "ses": "ses/10_hayri.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Yani bunca zaman menüyü kimse anlamıyor muydu?",
+   "bosluk": 0.25,
+   "ses": "ses/11_zeynep.mp3"
+  },
+  {
+   "set": "kahveci",
+   "karakterler": [
+    {
+     "id": "cay",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "hayri",
+   "metin": "Anlamayan bana gelip çay içiyordu kızım. Şimdi hepsi burada. Ben bu iyiliği niye yaptım?",
+   "bosluk": 0.6,
+   "kelimeler": [
+    [
+     "Anlamayan",
+     0.08,
+     0.64
+    ],
+    [
+     "bana",
+     0.72,
+     0.88
+    ],
+    [
+     "gelip",
+     0.96,
+     1.2
+    ],
+    [
+     "çay",
+     1.24,
+     1.36
+    ],
+    [
+     "içiyordu",
+     1.4,
+     1.84
+    ],
+    [
+     "kızım.",
+     1.88,
+     2.56
+    ],
+    [
+     "Şimdi",
+     2.64,
+     2.88
+    ],
+    [
+     "hepsi",
+     2.96,
+     3.2
+    ],
+    [
+     "burada.",
+     3.28,
+     3.92
+    ],
+    [
+     "Ben",
+     4.16,
+     4.32
+    ],
+    [
+     "bu",
+     4.4,
+     4.48
+    ],
+    [
+     "iyiliği",
+     4.52,
+     4.88
+    ],
+    [
+     "niye",
+     4.92,
+     5.12
+    ],
+    [
+     "yaptım?",
+     5.16,
+     5.84
+    ]
+   ],
+   "ses": "ses/12_hayri.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "hayri",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "SIRADAKİ: ŞİKÂYET VAR",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_kahve.mp3",
+ "fon_ses": 0.06
+}

@@ -1,0 +1,871 @@
+{
+ "ad": "b94_kopan_dugme",
+ "fps": 30,
+ "w": 1440,
+ "h": 2560,
+ "kapak": {
+  "baslik": "ŞİKÂYET VAR",
+  "alt": "ESNAF SOKAĞI · BÖLÜM 94"
+ },
+ "beats": [
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "mutlu"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Nermin Abla, dükkânına şikâyet yazmışlar!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "40 YILDA İLK ŞİKÂYET",
+    "t": 1.9,
+    "y": 0.3,
+    "boy": 0.024
+   },
+   "ses": "ses/01_zeynep.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Şikâyet mi? Kim cesaret etti?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Şikâyet",
+     0.16,
+     0.8
+    ],
+    [
+     "mi?",
+     0.92,
+     1.24
+    ],
+    [
+     "Kim",
+     1.44,
+     1.6
+    ],
+    [
+     "cesaret",
+     1.72,
+     2.08
+    ],
+    [
+     "etti?",
+     2.16,
+     2.8
+    ]
+   ],
+   "ses": "ses/02_nermin.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "İsim yok. Düğme yerinde durmadı, yazıyor.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "İsim",
+     0.08,
+     0.4
+    ],
+    [
+     "yok.",
+     0.48,
+     0.88
+    ],
+    [
+     "Düğme",
+     1.28,
+     1.6
+    ],
+    [
+     "yerinde",
+     1.68,
+     1.92
+    ],
+    [
+     "durmadı,",
+     2.0,
+     2.72
+    ],
+    [
+     "yazıyor.",
+     2.76,
+     3.6
+    ]
+   ],
+   "ses": "ses/03_zeynep.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Benim diktiğim düğme kopmaz kızım.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Benim",
+     0.16,
+     0.4
+    ],
+    [
+     "diktiğim",
+     0.44,
+     0.88
+    ],
+    [
+     "düğme",
+     0.92,
+     1.2
+    ],
+    [
+     "kopmaz",
+     1.28,
+     1.68
+    ],
+    [
+     "kızım.",
+     1.76,
+     2.4
+    ]
+   ],
+   "ses": "ses/04_nermin.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Ama fotoğraf da koymuş. Bir bak.",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "DELİL: 1 FOTOĞRAF",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/05_zeynep.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Ben bu ceketi tanıyorum.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Ben",
+     0.16,
+     0.32
+    ],
+    [
+     "bu",
+     0.36,
+     0.4
+    ],
+    [
+     "ceketi",
+     0.48,
+     0.84
+    ],
+    [
+     "tanıyorum.",
+     0.88,
+     1.84
+    ]
+   ],
+   "ses": "ses/06_nermin.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Kimin ceketi abla?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Kimin",
+     0.16,
+     0.4
+    ],
+    [
+     "ceketi",
+     0.48,
+     0.84
+    ],
+    [
+     "abla?",
+     0.88,
+     1.6
+    ]
+   ],
+   "ses": "ses/07_zeynep.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.65,
+     1.5
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.62,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Sen cebe bak. Cep neden bu kadar şişkin?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Sen",
+     0.16,
+     0.32
+    ],
+    [
+     "cebe",
+     0.4,
+     0.64
+    ],
+    [
+     "bak.",
+     0.72,
+     1.24
+    ],
+    [
+     "Cep",
+     1.44,
+     1.68
+    ],
+    [
+     "neden",
+     1.76,
+     2.0
+    ],
+    [
+     "bu",
+     2.08,
+     2.16
+    ],
+    [
+     "kadar",
+     2.24,
+     2.48
+    ],
+    [
+     "şişkin?",
+     2.56,
+     3.36
+    ]
+   ],
+   "ses": "ses/08_nermin.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "saskin",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": [
+     0.5,
+     0.3
+    ],
+    "y": [
+     0.6,
+     0.58
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Abla, cepte veresiye defteri var!",
+   "bosluk": 0.25,
+   "kart": {
+    "metin": "CEPTE NE VAR?",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.024
+   },
+   "ses": "ses/09_zeynep.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "normal"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0.72,
+     0.72
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Hayri'nin ceketi. Kırk yıllık borcu göğsünde taşıyor.",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Hayri'nin",
+     0.16,
+     0.64
+    ],
+    [
+     "ceketi.",
+     0.72,
+     1.44
+    ],
+    [
+     "Kırk",
+     1.68,
+     1.84
+    ],
+    [
+     "yıllık",
+     1.92,
+     2.16
+    ],
+    [
+     "borcu",
+     2.24,
+     2.56
+    ],
+    [
+     "göğsünde",
+     2.64,
+     3.12
+    ],
+    [
+     "taşıyor.",
+     3.2,
+     4.0
+    ]
+   ],
+   "ses": "ses/10_nermin.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "normal",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.6,
+     0.6
+    ]
+   },
+   "konusan": "zeynep",
+   "metin": "Ne cevap yazayım abla?",
+   "bosluk": 0.25,
+   "kelimeler": [
+    [
+     "Ne",
+     0.24,
+     0.32
+    ],
+    [
+     "cevap",
+     0.4,
+     0.72
+    ],
+    [
+     "yazayım",
+     0.76,
+     1.12
+    ],
+    [
+     "abla?",
+     1.2,
+     1.84
+    ]
+   ],
+   "ses": "ses/11_zeynep.mp3"
+  },
+  {
+   "set": "tuhafiye",
+   "karakterler": [
+    {
+     "id": "makara",
+     "x": 0.52,
+     "olcek": 0.65,
+     "yukari": 0.315
+    },
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "yan",
+     "ifade": "saskin"
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "yan",
+     "ifade": "mutlu",
+     "ayna": true
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.1,
+     1.45
+    ],
+    "x": [
+     0.5,
+     0.72
+    ],
+    "y": [
+     0.58,
+     0.56
+    ]
+   },
+   "konusan": "nermin",
+   "metin": "Yaz kızım. Düğme sağlam, iplik sağlam. Ama bu mahallenin borcunu hiçbir düğme taşıyamaz.",
+   "bosluk": 0.6,
+   "kelimeler": [
+    [
+     "Yaz",
+     0.08,
+     0.32
+    ],
+    [
+     "kızım.",
+     0.4,
+     0.92
+    ],
+    [
+     "Düğme",
+     1.12,
+     1.44
+    ],
+    [
+     "sağlam,",
+     1.52,
+     2.2
+    ],
+    [
+     "iplik",
+     2.32,
+     2.64
+    ],
+    [
+     "sağlam.",
+     2.72,
+     3.4
+    ],
+    [
+     "Ama",
+     3.6,
+     3.84
+    ],
+    [
+     "bu",
+     3.88,
+     3.92
+    ],
+    [
+     "mahallenin",
+     4.0,
+     4.48
+    ],
+    [
+     "borcunu",
+     4.56,
+     5.04
+    ],
+    [
+     "hiçbir",
+     5.12,
+     5.52
+    ],
+    [
+     "düğme",
+     5.6,
+     5.92
+    ],
+    [
+     "taşıyamaz.",
+     6.0,
+     6.88
+    ]
+   ],
+   "ses": "ses/12_nermin.mp3"
+  },
+  {
+   "set": "sokak_gunduz",
+   "odak": 0.5,
+   "karakterler": [
+    {
+     "id": "zeynep",
+     "x": 0.3,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    },
+    {
+     "id": "nermin",
+     "x": 0.72,
+     "gorunus": "on",
+     "ifade": "mutlu",
+     "olcek": 0.8
+    }
+   ],
+   "kamera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "x": [
+     0.5,
+     0.5
+    ],
+    "y": [
+     0.55,
+     0.55
+    ]
+   },
+   "sure": 1.9,
+   "metin": "",
+   "kart": {
+    "metin": "SIRADAKİ: PAŞA İŞE GİRDİ",
+    "t": 0.1,
+    "y": 0.2,
+    "boy": 0.022
+   }
+  }
+ ],
+ "fon": "ses/fon_tuhafiye.mp3",
+ "fon_ses": 0.06
+}
