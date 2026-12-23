@@ -1,0 +1,57 @@
+name: deneme-kukla
+on: {push: {branches: [deneme-kukla], paths: ["kukla/**"]}}
+permissions: {contents: write}
+jobs:
+  ses:   # ElevenLabs bağlantıları 25 Aralık'ta ölür: 91-100 sesleri dala saklanır (render değil)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: deneme-kukla, sparse-checkout: "bolumler", filter: "blob:none"}
+      - run: |
+          python3 - <<'PY'
+          import glob, json, os, urllib.request
+          for f in glob.glob("bolumler/b9[1-9]_*/sesler.json") + glob.glob("bolumler/b100_*/sesler.json"):
+              d = os.path.dirname(f) + "/ses"; os.makedirs(d, exist_ok=True)
+              for ad, url in json.load(open(f)).items():
+                  if not os.path.exists(f"{d}/{ad}"): urllib.request.urlretrieve(url, f"{d}/{ad}")
+          PY
+          git config user.name esnaf-render && git config user.email actions@github.com
+          git add -f bolumler/*/ses && (git diff --cached --quiet || (git commit -qm "91-100 sesleri" && git push -q))
+      - uses: actions/upload-artifact@v4
+        with: {name: ses, path: "bolumler/b91_*/ses", retention-days: 3}
+  kare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy: {matrix: {p: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: deneme-kukla, sparse-checkout: "kukla", filter: "blob:none"}
+      - run: cd kukla && npm ci --silent && node render.mjs --frames --workers=4 --range=$(python3 -c "p=${{ matrix.p }};print(f'{p*1.9:.4f}:{(p+1)*1.9:.4f}')")
+      - uses: actions/upload-artifact@v4
+        with: {name: "k${{ matrix.p }}", path: "kukla/out/frames/*.jpg", retention-days: 3}
+  birlestir:
+    needs: [ses, kare]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: deneme-kukla, sparse-checkout: "kukla", filter: "blob:none"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "k*", path: f, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: ses, path: s}
+      - run: |
+          pip install -q imageio-ffmpeg && FF=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+          test "$(ls f/*.jpg | wc -l)" = 456
+          python3 - "$FF" <<'PY'
+          import glob, json, re, subprocess, sys
+          R = json.loads(re.search(r"= (.*);", open("kukla/src/replik.js").read())[1])
+          h = glob.glob("s/**/*.mp3", recursive=True); v = sorted(p for p in h if "fon_" not in p)[:6]; fon = next(p for p in h if "fon_" in p)
+          g = [a for p in v for a in ("-i", p)]
+          fc = "".join(f"[{i+1}]adelay={int(q['t']*1000)}:all=1[a{i}];" for i, q in enumerate(R)) + "[7]volume=0.06[f];[8]volume=0.55[x];" + "".join(f"[a{i}]" for i in range(6)) + "[f][x]amix=inputs=8:normalize=0:duration=longest,atrim=0:19,alimiter=limit=0.95[m]"
+          subprocess.run([sys.argv[1], "-y", "-loglevel", "error", "-framerate", "24", "-i", "f/f%05d.jpg", *g, "-stream_loop", "-1", "-i", fon, "-i", "kukla/assets/sfx.wav", "-filter_complex", fc,
+                          "-map", "0:v", "-map", "[m]", "-t", "19", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-vf", "scale=out_range=tv", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "kukla/ornek.mp4"], check=True)
+          PY
+          git config user.name esnaf-render && git config user.email actions@github.com
+          git add -f kukla/ornek.mp4 && git commit -qm "kukla örneği" && git pull -q --rebase && git push -q
