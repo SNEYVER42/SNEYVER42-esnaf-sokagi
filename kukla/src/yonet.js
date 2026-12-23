@@ -10,11 +10,14 @@ function oyuncu(ad, h, s, d, t, i) {
   o.armR = h.armR || [R[0] + 2 * Math.sin(T0 * 1.7) + 7 * v, R[1] + 3 * Math.sin(T0 * 2.1) - 16 * v]; o.armL = h.armL || [Lk[0] + 2 * Math.sin(T0 * 1.4), Lk[1] + 3 * Math.sin(T0 * 1.9) + 8 * v];
   o.tilt = (h.tilt || 0) + 1.8 * Math.sin(T0 * 1.3) + 3 * v * (i % 2 ? 1 : -1); o.sq = (h.sq || 0) + .018 * Math.sin(T0 * 2.4) - .05 * v; o.lean += 1.2 * Math.sin(T0 * .9);
   if (h.irkil != null) { const z = take(s, h.irkil, .8); o.sq += z.sq; o.dy = (o.dy || 0) + z.dy * .35; }
-  if (h.yuru) { const [t0, t1, x0, x1, rate = 2] = h.yuru, z = seg(s, t0, t1); o.x = lerp(x0, x1, z); if (z > 0 && z < 1) Object.assign(o, pickK(walkCycle(s, { rate, stride: h.adim || .95, lift: .7 }), h.elsabit ? ['footL', 'footR', 'dy'] : ['footL', 'footR', 'armL', 'armR', 'dy'])), o.flip = h.geri ? x1 > x0 : x1 < x0; }
+  if (h.yuru) { const [t0, t1, x0, x1, rate = 2] = h.yuru, z = seg(s, t0, t1); o.x = lerp(x0, x1, z); if (z > 0 && z < 1) {   // adım başta ve sonda yumuşar: duruşa sıçramadan geçer
+      const c = walkCycle(s, { rate, stride: h.adim || .95, lift: .7 }), g = Math.min(1, z * 7, (1 - z) * 7), kar = (p, q) => p.map((v, j) => lerp(v, q[j], g));
+      o.footL = c.footL.map(v => v * g); o.footR = c.footR.map(v => v * g); o.dy = (o.dy || 0) + c.dy * g;
+      if (!h.holdR) { o.armR = kar(o.armR, c.armR); o.armL = kar(o.armL, c.armL); }
+      o.flip = h.geri ? x1 > x0 : x1 < x0; } }
   const m = yuz(kim, t); if (m && (kon || h.ses)) o.faceMix = m;
   return KAREDE[ad] = puppet(D, o.x, o.y, o.u, o);
 }
-const pickK = (o, ks) => Object.fromEntries(ks.map(k => [k, o[k]]));
 function kamera(c, i, lt, d, H) {
   if (Array.isArray(c)) return paperCam(lt, c.map(([k, v]) => [k * d, v]));
   const [tip, kim] = String(c || (i % 3 ? 'yakin' : 'genel')).split(':'), g = i % 2, h = H[kim || (REPLIK[i] || {}).kim];
