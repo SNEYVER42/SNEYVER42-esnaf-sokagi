@@ -16,8 +16,8 @@ const HAYRI = {
     const g = SH.smooth(V(q3 ? [[-1.1, -4.45], [.95, -4.45], [1.65, -3.3], [2.6, -1.5], [2.25, .05], [.9, .5], [-1.1, .45], [-1.7, 0], [-1.8, -1.6], [-1.6, -3.3]]
       : [[-1.25, -4.45], [1.25, -4.45], [1.85, -3.2], [2.3, -1.4], [2.05, .1], [1, .55], [-1, .55], [-2.05, .1], [-2.3, -1.4], [-1.85, -3.2]]));
     kagit(g, { col: '#F4EFE3', depth: 1.2, seed: S + 1 });
-    kagit(clipHalf(g, 1, 0, (q3 ? .35 : -.55) * u), { col: '#7D8A80', depth: .7, seed: S + 2 });
-    kagit(clipHalf(g, -1, 0, (q3 ? -1.75 : -.55) * u), { col: '#7D8A80', depth: .7, seed: S + 3 });
+    kagit(clipHalf(g, 1, 0, (q3 ? .35 : -.55) * u), { col: this.yelek || '#7D8A80', depth: .7, seed: S + 2 });
+    kagit(clipHalf(g, -1, 0, (q3 ? -1.75 : -.55) * u), { col: this.yelek || '#7D8A80', depth: .7, seed: S + 3 });
     [-3, -2, -1].forEach((y, i) => kagit(SH.circle(.13 * u), { x: (q3 ? 1.15 : 0) * u, y: y * u, col: '#3B2418', depth: .3, seed: S + 4 + i }));
     kagit(SH.capsule(.7 * u, .42 * u), { x: (q3 ? .15 : 0) * u, y: -4.9 * u, col: mixCol(TEN.hayri, '#8A5A3A', .18), depth: .4, seed: S + 8 });
     [-1, 1].forEach((d, i) => kagit(SH.poly([[0, 0], [d * .85 * u, -.2 * u], [d * .7 * u, .5 * u]]), { x: (q3 ? .4 : 0) * u, y: -4.4 * u, col: '#FFFBF0', depth: .6, seed: S + 9 + i }));

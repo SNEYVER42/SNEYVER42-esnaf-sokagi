@@ -1,0 +1,14 @@
+name: buffer-degistir
+on:
+  workflow_dispatch: {inputs: {bolumler: {description: "bak | 11 13 16", default: "bak"}}}
+permissions: {contents: read}
+concurrency: paylas
+jobs:
+  is:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: "scripts\npaylasim"}
+      - env: {BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}", SHA: "${{ github.sha }}", B: "${{ inputs.bolumler }}"}
+        run: python3 scripts/buffer_degistir.py $B

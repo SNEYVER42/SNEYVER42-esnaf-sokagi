@@ -3,9 +3,12 @@ import glob, json, re, shutil, subprocess, sys
 import numpy as np
 no = int(sys.argv[1]); D = glob.glob(f"../bolumler/b{no}_*")[0]; b = json.load(open(D + "/bolum.json")); SR = 48000
 def oku(f): return np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", f, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], stdout=subprocess.PIPE, check=True).stdout, "<i2") / 32768
+import os
+ESKI = json.load(open(D + "/ses/zaman.json")) if os.path.exists(D + "/ses/zaman.json") else None   # eski bölüm: ses bitmiş videodan alınır (ses/karisik.m4a)
 t = 0; R = []; kart = {}
 for i, x in enumerate(b["beats"][:-1]):
-    a = oku(f"{D}/{x['ses']}"); sure = len(a) / 8000; kel = x.get("kelimeler")
+    if ESKI: t = ESKI["t"][i]; kel = x["kelimeler"]; sure = kel[-1][2]
+    else: a = oku(f"{D}/{x['ses']}"); sure = len(a) / 8000; kel = x.get("kelimeler")
     if not kel:   # kelime zamanı yoksa: sessizlikleri at, kalan konuşmayı harf sayısına göre böl
         n = 160; e = np.sqrt((a[:len(a) // n * n].reshape(-1, n) ** 2).mean(1)); ses = np.convolve(e > e.max() * .06, np.ones(7), "same") > 0
         yer = np.flatnonzero(ses) * n / 8000; w = x["metin"].split(); L = np.cumsum([0] + [len(k) + 1 for k in w]); p = np.interp(L / L[-1], np.linspace(0, 1, len(yer)), yer)
@@ -13,9 +16,9 @@ for i, x in enumerate(b["beats"][:-1]):
     R.append(dict(kim=x["konusan"], t=round(t, 3), son=round(min(t + sure, t + kel[-1][2] + .08), 3), kel=[[k, round(p + t, 3), round(z + t, 3)] for k, p, z in kel], ses=x["ses"]))
     if x.get("kart"): kart[i] = x["kart"]["metin"]
     t += sure + x["bosluk"]
-SON = t; DUR = round((t + 1.9) * 24) / 24
+SON = ESKI["son"] if ESKI else t; DUR = round((ESKI["dur"] if ESKI else t + 1.9) * 24) / 24
 E = [int(k) for k in kart if int(k)]
-json.dump(dict(no=no, dizin=D, fon=b["fon"], fon_ses=b["fon_ses"], dur=DUR, kareler=round(DUR * 24), replik=R), open("src/veri.json", "w"), ensure_ascii=False)
+json.dump(dict(no=no, eski=bool(ESKI), dizin=D, fon=b["fon"], fon_ses=b["fon_ses"], dur=DUR, kareler=round(DUR * 24), replik=R), open("src/veri.json", "w"), ensure_ascii=False)
 open("src/config.js", "w").write(f"const PROJECT = {{ duration: {DUR}, bpm: 100, offset: 0, fps: 24 }};\n")
 open("src/replik.js", "w").write("const REPLIK = " + json.dumps(R, ensure_ascii=False) + ";\nconst BOLUM = " + json.dumps(dict(no=no, baslik=b["kapak"]["baslik"], kart=kart, siradaki=b["beats"][-1]["kart"]["metin"], son=round(SON, 3)), ensure_ascii=False) + ";\n")
 import os; os.makedirs("src/scenes", exist_ok=True); shutil.copy(f"sahneler/b{no}.js", "src/scenes/bolum.js")
@@ -36,7 +39,7 @@ def koy(t, ad, g=1.):
 for e in re.findall(r"^// EFEKT (.*)$", open(f"sahneler/b{no}.js").read(), re.M):
     for q in e.split():
         m = re.fullmatch(r"(\d+)\+([\d.]+):(\w+)(?:\*([\d.]+))?", q); koy(R[int(m[1])]["t"] - .12 + float(m[2]), m[3], float(m[4] or 1))
-for k in (4, 8): koy(R[k]["t"] - .1, "kagit", .8)
-koy(SON, "zil")
+for k in () if ESKI else (4, 8): koy(R[k]["t"] - .1, "kagit", .8)
+if not ESKI: koy(SON, "zil")
 import wave; w = wave.open("assets/sfx.wav", "wb"); w.setparams((1, 2, SR, 0, "NONE", "")); w.writeframes((np.clip(x * .6, -1, 1) * 32767).astype("<i2").tobytes()); w.close()
 print(no, D, "süre", DUR, "kare", round(DUR * 24), "replikler", [r["t"] for r in R])

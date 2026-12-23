@@ -73,7 +73,7 @@ const TURIST = kisi(9900, '#F2C3A0', '#3FA7A0', '#D9A24A', { leg: '#D8C79A', sho
     [[-.7, -3.3], [.75, -2.9], [-.5, -1.7], [.7, -1.1], [-.75, -.4]].forEach(([x, y], i) => kagit(SH.star(.36 * u, .18 * u, 5), { x: x * u, y: y * u, col: i % 2 ? '#F4D05A' : '#F4A7B6', depth: .2, seed: S + 50 + i }));
     const cx = (q3 ? .5 : 0) * u; thread([[cx - .8 * u, -4.3 * u], [cx - .4 * u, -2.6 * u]], { col: '#33302E', w: 4 }); thread([[cx + .8 * u, -4.3 * u], [cx + .4 * u, -2.6 * u]], { col: '#33302E', w: 4 });
     kagit(SH.round(1.5 * u, .95 * u, .15 * u), { x: cx, y: -2.2 * u, col: '#33363C', mat: 'card', depth: 1, seed: S + 56 }); kagit(SH.circle(.34 * u), { x: cx, y: -2.2 * u, col: '#8FB6C6', depth: .5, seed: S + 57 }); } });
-const KADRO = { hayri: HAYRI, yusuf: YUSUF, cemil: CEMIL, nermin: NERMIN, zeynep: ZEYNEP, adam: ADAM, m1: M1, m2: M2, m3: M3, m4: M4, kasiyer: KASIYER, turist: TURIST };
+const KADRO = { hayri: HAYRI, hayri2: { ...HAYRI, yelek: '#B8432F' }, yusuf: YUSUF, cemil: CEMIL, nermin: NERMIN, zeynep: ZEYNEP, adam: ADAM, m1: M1, m2: M2, m3: M3, m4: M4, kasiyer: KASIYER, turist: TURIST };
 
 // Paşa: turuncu tekir. (x, y) = oturduğu yer. o: { flip, poz: 'otur' | 'yuru', bak: [x, y], kuyruk, papyon, tac, uyku }
 function pasa(x, y, u, o = {}) {
