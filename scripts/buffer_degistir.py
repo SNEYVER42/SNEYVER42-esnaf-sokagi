@@ -4,8 +4,14 @@ import json, os, re, sys
 import paylas as p
 kuyruk = json.load(open(p.KUYRUK))
 if sys.argv[1] == "bak":   # yalnız okur
-    print([a["name"] for a in p.gql('query { __type(name: "Mutation") { fields { name } } }')["__type"]["fields"]])
-    print(p.gql('query { __type(name: "EditPostInput") { inputFields { name type { name kind ofType { name } } } } }'))
+    tip = p.gql('query { __type(name: "PostMetadata") { possibleTypes { name fields { name type { kind ofType { kind } } } } } }')["__type"]["possibleTypes"]
+    alan = " ".join(f"... on {t['name']} {{ {' '.join(t['name'][:2] + '_' + a['name'] + ': ' + a['name'] for a in t['fields'] if a['name'] in ('type', 'isAiGenerated', 'shouldShareToFeed'))} }}" for t in tip if t["name"].startswith(("Insta", "Tik")))
+    simdi = p.datetime.now().strftime("%Y-%m-%d")
+    for v in kuyruk:
+        if v.get("planlandi", "")[:10] >= simdi:
+            for servis, pid in v["buffer"].items():
+                q = p.gql(f"query {{ post(input: {{ id: {p.s(pid)} }}) {{ status dueAt text assets {{ source }} metadata {{ {alan} }} }} }}")["post"]
+                print(v["dosya"], servis, q["status"], q["dueAt"], q["metadata"], "metin aynı:", q["text"].strip() == v["aciklama"].strip(), (q["assets"][0]["source"] or "")[-24:])
     sys.exit()
 p.REPO_RAW = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['SHA']}/"   # dal adresi önbellekte eski videoyu verebilir
 org, kanallar = p.baglan()
