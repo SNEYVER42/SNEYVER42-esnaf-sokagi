@@ -15,19 +15,19 @@ video{width:100%;aspect-ratio:9/16;background:#2a1a10;display:block}
 </style></head><body>
 <h1>Esnaf Sokağı Videoları</h1><div id="ozet">Yükleniyor…</div><div id="liste"></div>
 <script>
-const R="https://raw.githubusercontent.com/SNEYVER42/SNEYVER42-esnaf-sokagi/main/";
+const R="https://raw.githubusercontent.com/SNEYVER42/SNEYVER42-esnaf-sokagi/main/",S=Math.floor(Date.now()/6e5);
 fetch(R+"paylasim/kuyruk.json?"+Date.now()).then(r=>r.json()).then(k=>{
   const L=document.getElementById("liste"),say={paylasildi:0,planli:0,sira:0};
   const pay=v=>v.paylasildi||(v.planlandi&&new Date(v.planlandi.replace(" ","T")+":00+03:00")<new Date());
-  k.sort((a,b)=>pay(a)-pay(b));
+  k.sort((a,b)=>pay(a)-pay(b)||(a.planlandi||"9").localeCompare(b.planlandi||"9"));
   k.forEach(v=>{
-    const ad=v.dosya.replace("final/","").replace(".mp4",""),no=+ad.slice(1,3);
+    const ad=v.dosya.replace("final/","").replace(".mp4",""),no=+ad.match(/^b(\d+)/)[1];
     const gecti=v.planlandi&&new Date(v.planlandi.replace(" ","T")+":00+03:00")<new Date();
     const durum=(v.paylasildi||gecti)?["paylasildi","Paylaşıldı "+(v.planlandi||v.tarih||"")]:v.planlandi?["planli","Planlı "+v.planlandi]:["sira","Sırada"+(v.tarih?" ("+v.tarih+" sonrası)":"")];
     say[durum[0]]++;
-    const baslik=ad.slice(4).replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase());
+    const baslik=ad.replace(/^b\d+_/,"").replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase());
     const d=document.createElement("div");d.className="k";
-    d.innerHTML=`<video controls preload="none" playsinline poster="kapak/${ad}.jpg" src="${R+v.dosya}"></video><div class="b"><div class="t">${no}. ${baslik}</div><span class="d ${durum[0]}">${durum[1]}</span><div class="a"></div></div>`;
+    d.innerHTML=`<video controls preload="none" playsinline poster="${R}docs/kapak/${ad}.jpg?${S}" src="${R+v.dosya}?${S}"></video><div class="b"><div class="t">${no}. ${baslik}</div><span class="d ${durum[0]}">${durum[1]}</span><div class="a"></div></div>`;
     d.querySelector(".a").textContent=v.aciklama.split("\n")[0];
     L.appendChild(d);
   });

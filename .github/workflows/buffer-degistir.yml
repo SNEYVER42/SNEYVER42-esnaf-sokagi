@@ -1,7 +1,7 @@
 name: buffer-degistir
 on:
-  workflow_dispatch: {inputs: {bolumler: {description: "bak | 11 13 16", default: "bak"}}}
-permissions: {contents: read}
+  workflow_dispatch: {inputs: {bolumler: {description: "bak | 11 13 16 | 19=50", default: "bak"}}}
+permissions: {contents: write}
 concurrency: paylas
 jobs:
   is:
@@ -12,3 +12,8 @@ jobs:
         with: {filter: "blob:none", sparse-checkout: "scripts\npaylasim"}
       - env: {BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}", SHA: "${{ github.sha }}", B: "${{ inputs.bolumler }}"}
         run: python3 scripts/buffer_degistir.py $B
+      - if: always()
+        run: |
+          git config user.name esnaf-paylas && git config user.email actions@github.com
+          git add paylasim/kuyruk.json && git commit -qm "buffer takas: ${{ inputs.bolumler }}" || exit 0
+          git pull -q --rebase && git push -q

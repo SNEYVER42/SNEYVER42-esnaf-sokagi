@@ -16,17 +16,22 @@ for i, x in enumerate(b["beats"][:-1]):
     R.append(dict(kim=x["konusan"], t=round(t, 3), son=round(min(t + sure, t + kel[-1][2] + .08), 3), kel=[[k, round(p + t, 3), round(z + t, 3)] for k, p, z in kel], ses=x["ses"]))
     if x.get("kart"): kart[i] = x["kart"]["metin"] if isinstance(x["kart"], dict) else " · ".join(k["metin"] for k in x["kart"])
     t += sure + x["bosluk"]
+# son kart: sıradaki bölümün kapak başlığından; yayın sırası numaradan farklıysa buraya yaz
+SIRA = {11: 13, 13: 16, 18: 15, 88: 76, 76: 80, 71: 19, 49: 51, 75: 77, 79: 81, 87: 89}
+sd = b["beats"][-1]["kart"]["metin"]
+if "akip et" not in sd:
+    sd = json.load(open(glob.glob(f"../bolumler/b{SIRA.get(no, no + 1)}_*/bolum.json")[0]))["kapak"]["baslik"]; sd = "SIRADAKİ: " + sd + ("" if sd[-1] in "?!" else "!")
 SON = ESKI["son"] if ESKI else t; DUR = round((ESKI["dur"] if ESKI else t + 1.9) * 24) / 24
 E = [int(k) for k in kart if int(k)]
 json.dump(dict(no=no, eski=bool(ESKI), dizin=D, fon=b["fon"], fon_ses=b["fon_ses"], dur=DUR, kareler=round(DUR * 24), replik=R), open("src/veri.json", "w"), ensure_ascii=False)
 open("src/config.js", "w").write(f"const PROJECT = {{ duration: {DUR}, bpm: 100, offset: 0, fps: 24 }};\n")
-open("src/replik.js", "w").write("const REPLIK = " + json.dumps(R, ensure_ascii=False) + ";\nconst BOLUM = " + json.dumps(dict(no=no, baslik=b["kapak"]["baslik"], kart=kart, siradaki=b["beats"][-1]["kart"]["metin"], son=round(SON, 3)), ensure_ascii=False) + ";\n")
+open("src/replik.js", "w").write("const REPLIK = " + json.dumps(R, ensure_ascii=False) + ";\nconst BOLUM = " + json.dumps(dict(no=no, baslik=b["kapak"]["baslik"], kart=kart, siradaki=sd, son=round(SON, 3)), ensure_ascii=False) + ";\n")
 import os; os.makedirs("src/scenes", exist_ok=True); ozel = f"sahneler/b{no}.js"
 if not os.path.exists(ozel):   # toplu bölüm: otomatik yönetmen + sahneler/gag.js içindeki espriler
     ozel = "sahneler/gag.js"; tem = lambda m: re.sub(r"\s+", " ", re.sub("[\U0001F000-\U0001FAFF\u2600-\u27BF\u23E9-\u23FA\uFE0F\u2049\u2B50]", "", m.replace("➜", "→"))).strip()
     kart = {i: tem(k) for i, k in kart.items() if tem(k)}
     S = [dict(set=x["set"], ids=[k["id"] for k in x["karakterler"]], y={k["id"]: k.get("ifade", "normal") for k in x["karakterler"]}, m=x["metin"]) for x in b["beats"][:-1]]
-    ek = open("src/replik.js").read(); ek = re.sub(r"const BOLUM = (.*);\n", lambda m: "const BOLUM = " + json.dumps({**json.loads(m[1]), "kart": kart, "siradaki": tem(b["beats"][-1]["kart"]["metin"]), "sahne": S}, ensure_ascii=False) + ";\n", ek); open("src/replik.js", "w").write(ek)
+    ek = open("src/replik.js").read(); ek = re.sub(r"const BOLUM = (.*);\n", lambda m: "const BOLUM = " + json.dumps({**json.loads(m[1]), "kart": kart, "sahne": S}, ensure_ascii=False) + ";\n", ek); open("src/replik.js", "w").write(ek)
 shutil.copy(ozel, "src/scenes/bolum.js")
 # efektler: sahne dosyasındaki "// EFEKT replik+saniye:ad*ses ..." satırlarından
 x = np.zeros(int(DUR * SR)); r = np.random.default_rng(3); T = lambda d: np.arange(int(d * SR)) / SR

@@ -144,14 +144,17 @@ def planla(kuyruk):
     org, kanallar = baglan()
     bekleyen = ele(kuyruk, bekleyen, *kayitli(org, kanallar))
     print(f"Buffer'da boş yer: {bos}, bekleyen video: {len(bekleyen)}")
-    for v in bekleyen[:bos]:
+    sabit = lambda v: v.get("sabit", "") > simdi_s   # "sabit" (YYYY-MM-DD HH:MM): dolu güne de tam bu saate planlanır, sırada öne geçer
+    for v in sorted(bekleyen, key=lambda v: not sabit(v))[:bos]:
         g = max(gun, datetime.strptime(v["tarih"], "%Y-%m-%d").date()) if v.get("tarih") else gun
-        while g in dolu:  # ilk boş güne koy: aynı güne iki video düşmez, arada boş gün kalmaz
+        while not sabit(v) and g in dolu:  # ilk boş güne koy: aynı güne iki video düşmez, arada boş gün kalmaz
             g += timedelta(days=1)
         dolu.add(g)
         an = datetime(g.year, g.month, g.day, 20, 0, tzinfo=tr) + timedelta(minutes=random.randint(0, 119))
         if SAAT.get("hazir") and random.random() < 0.8:  # %80 en iyi dilim (scripts/saat_analiz.py), %20 deneme
             h, m = map(int, random.choice(SAAT["en_iyi"]).split(":")); an = an.replace(hour=h, minute=m + random.randint(0, 29))
+        if sabit(v):
+            an = datetime.strptime(v["sabit"], "%Y-%m-%d %H:%M").replace(tzinfo=tr)
         sonuc = gonder(kanallar, v["aciklama"], yukle(org, v["dosya"]), an.isoformat(timespec="seconds"))
         print(v["dosya"], an.strftime("%d.%m %H:%M"), sonuc)
         if all(str(x).startswith("HATA") for x in sonuc.values()):
