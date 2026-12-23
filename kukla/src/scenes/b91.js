@@ -61,9 +61,9 @@
     [R[5].t - .12, (t, lt, d) => {
       paperCam(lt, [[0, [780, 1090, 1.45]], [d, [780, 1080, 1.75]]]);
       kur(lt, { bos: 1, adam: null });
-      const cik = backOut(seg(sm(lt), .05, .4)), titre = Math.sin(sm(lt) * 40) * .05, son = seg(sm(lt), 1.75, 2.2), hy = lerp(2250, 1870, cik) + son * 130;
+      const cik = backOut(seg(sm(lt), .05, .4)), son = seg(sm(lt), 1.75, 2.2), hy = lerp(2250, 1870, cik) + son * 130;
       G.save(); G.beginPath(); G.rect(-500, -500, 2200, 1780); G.clip();
-      const j = hayri(HX - 60, hy, HU, { view: '3q', flip: true, ...say('hayri', t, 'scared'), dy: titre, armR: [6, 6], armL: [6, 6], look: [.8 * Math.sin(sm(lt) * 4), -.1], seed: 1 });
+      const j = hayri(HX - 60, hy, HU, { view: '3q', flip: true, ...say('hayri', t, 'scared'), armR: [6, 6], armL: [6, 6], look: [.8 * Math.sin(sm(lt) * 4), -.1], seed: 1 });
       konserve(j.top[0], j.top[1] - 50, 6 * Math.sin(sm(lt) * 7), 62, 2); G.restore();
       tezgah();
       if (son > 0) {   // tek parça gölge: şapka + baş + gövde
@@ -77,7 +77,7 @@
 
   captionTrack([
     [0, 1.7, 'MÜFETTİŞ', { style: 'letters', y: 400, size: 128 }], [.15, 1.7, 'GELDİ!', { style: 'letters', y: 545, size: 128 }],
-    [2.0, 4.2, 'KAPIDA: TAKIM ELBİSELİ ADAM', { y: 395, size: 46 }], [15.0, 16.35, '3 SAYFA DOLDU', { y: 330, size: 60 }],
+    [2.0, 4.2, 'KAPIDA: TAKIM ELBİSELİ ADAM', { y: 395, size: 46 }], [14.9, 16.0, '3 SAYFA DOLDU', { y: 330, size: 60 }],
   ]);
   const eski = window.overlayHook;
   window.overlayHook = (c, t) => {   // tek kelime altyazı: kâğıt etiket

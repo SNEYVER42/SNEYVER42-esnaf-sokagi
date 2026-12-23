@@ -10,11 +10,11 @@
 
 const D2R = Math.PI / 180;
 const PAPER = {
-  fps: 12,              // stop-motion step rate: puppets/props change pose this many times a second (use sm(lt))
+  fps: 24,              // (Esnaf: 12 → 24, kamera yaklaşırken kesik hareket titreme gibi görünüyordu) stop-motion step rate: puppets/props change pose this many times a second (use sm(lt))
   jit: 0,               // current per-step placement jitter in px (cast.js sets it while drawing a puppet)
   light: [0.5, 0.86],   // direction shadows fall (light from top-left → shadows to the bottom-right)
   shadow: 1,            // global drop-shadow strength
-  flicker: 1,           // per-step exposure flicker strength (0 = off)
+  flicker: 0,           // per-step exposure flicker strength (0 = off)
   grain: 1,             // photographic grain strength
   vignette: 1,          // warm lamp falloff at the frame edges
   step: 0,              // the stop-motion step index of the frame being drawn: floor(t * fps)
@@ -288,8 +288,7 @@ function piece(shape, o = {}) {
   if (PAPER.dry || !shape || shape.length < 3) return;
   const seed = o.seed ?? 1, col = o.col || PC.cream, kind = o.mat || 'paper', P = cutOf(shape, seed, o);
   let x = o.x || 0, y = o.y || 0, rot = o.rot || 0;
-  const jit = o.jit ?? PAPER.jit;
-  if (jit) { const h = seed * 13.17 + PAPER.step * 7.31; x += (hash(h) - .5) * 2 * jit; y += (hash(h + 1.7) - .5) * 2 * jit; rot += (hash(h + 3.1) - .5) * .7 * jit; }
+  // Esnaf: parça başına adım titremesi (jit) kaldırıldı, yakın planda ekran titriyor gibi görünüyordu
   G.save(); G.translate(x, y); if (rot) G.rotate(rot * D2R); if (o.sx != null || o.sy != null) G.scale(o.sx ?? 1, o.sy ?? o.sx ?? 1);
   const k = curScale(), tissue = kind === 'tissue';
   if (o.alpha != null) G.globalAlpha *= o.alpha;
@@ -601,7 +600,7 @@ function lettersCap(c, txt, o = {}) {
   chars.forEach((ch, i) => {
     const cx = x + ws[i] / 2; x += ws[i]; if (ch === ' ') return;
     const kk = clamp(kin * (n + 2) - i), pop = kk <= 0 ? 0 : kk < 1 ? backOut(kk) : 1; if (pop <= 0) return;
-    const h = keyNum(txt) + i * 7.7, r = (hash(h) - .5) * 12 + (hash(h + PAPER.step * .31) - .5) * 1.2, dy = (hash(h + 3) - .5) * size * .14;
+    const h = keyNum(txt) + i * 7.7, r = (hash(h) - .5) * 12, dy = (hash(h + 3) - .5) * size * .14;
     c.save(); c.translate(cx, y0 + dy); c.rotate(r * D2R); c.scale(pop, pop);
     setShadow(2.2, 1, 1, c); c.lineWidth = size * .26; c.strokeStyle = mat(PC.white, 'card'); c.strokeText(ch, 0, 0); c.fillStyle = PC.white; c.fillText(ch, 0, 0); noShadow(c);
     c.fillStyle = mat(cols[i % cols.length], 'paper'); c.fillText(ch, 0, 0);
@@ -632,7 +631,7 @@ function applyLook(t) {
   c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
   if (f > 0) { c.fillStyle = `rgba(255,240,215,${f})`; c.fillRect(0, 0, W, H); } else if (f < 0) { c.fillStyle = `rgba(35,22,12,${-f})`; c.fillRect(0, 0, W, H); }
   if (PAPER.grain) {
-    LOOK.grain.setTransform(new DOMMatrix([1, 0, 0, 1, hash(PAPER.step * 1.3) * 256, hash(PAPER.step * 2.9) * 256]));
+    LOOK.grain.setTransform(new DOMMatrix([1, 0, 0, 1, 0, 0]));
     c.globalCompositeOperation = 'overlay'; c.globalAlpha = .07 * PAPER.grain; c.fillStyle = LOOK.grain; c.fillRect(0, 0, W, H);
   }
   c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';

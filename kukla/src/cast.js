@@ -50,7 +50,7 @@ function moods(lt, keys) {
   const st = sm(lt); let i = 0; while (i + 1 < keys.length && st >= keys[i + 1][0]) i++;
   const face = keys[i][1]; let blink = 0, sq = 0, dy = 0;
   for (let j = 1; j < keys.length; j++) {
-    const tc = keys[j][0], d = Math.round((st - tc) * PAPER.fps);
+    const tc = keys[j][0], d = Math.round((st - tc) * 12);
     if (d === -1) blink = Math.max(blink, .55); else if (d === 0) blink = 1; else if (d === 1) blink = Math.max(blink, .45);
     const big = ['surprised', 'scared', 'angry', 'laugh'].includes(keys[j][1]);
     if (d === -1) sq += big ? .12 : .05;
@@ -59,7 +59,7 @@ function moods(lt, keys) {
   return { face, blink, sq, dy };
 }
 // auto blink: every few seconds, 3 steps, phase from the seed so two puppets never blink together
-function autoBlink(seed) { const n = Math.floor(T * PAPER.fps + 1e-6), L = 38 + (seed % 3) * 11, p = (n + seed * 7) % L; return p === 0 ? .6 : p === 1 ? 1 : p === 2 ? .45 : 0; }
+function autoBlink(seed) { const n = Math.floor(T * 12 + 1e-6), L = 38 + (seed % 3) * 11, p = (n + seed * 7) % L; return p === 0 ? .6 : p === 1 ? 1 : p === 2 ? .45 : 0; }
 
 // walkCycle(lt, { rate, stride, lift, swing, phase }) → { footL, footR, armL, armR, dy, lean } (stepped)
 // rate = full cycles per second. To keep planted feet from sliding, move the puppet at walkSpeed(o) * u px/s.
