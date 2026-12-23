@@ -299,7 +299,7 @@ function piece(shape, o = {}) {
     G.fillStyle = o.rim || rimOf(col); G.fill(P.outer); noShadow();
     G.lineWidth = .9 / k * (k > 1 ? k * .7 : 1); G.strokeStyle = o.rim || rimOf(col); G.stroke(P.fib);
     G.fillStyle = pat; G.fill(P.inner);
-  } else { G.fillStyle = pat; G.fill(P.outer); noShadow(); }
+  } else { if (!tissue && G.globalAlpha === 1) { G.fillStyle = col; G.fill(P.outer); noShadow(); } G.fillStyle = pat; G.fill(P.outer); noShadow(); }   // gölge düz renkle: desen + gölge birlikte 50 kat yavaş
   if (!tissue && o.edge !== false) { G.lineWidth = Math.max(.8, 1.3 / k); G.strokeStyle = 'rgba(52,30,16,.2)'; G.stroke(P.outer); }
   if (o.hi) { G.globalCompositeOperation = 'source-atop'; }   // reserved
   G.restore();
