@@ -10,23 +10,26 @@ jobs:
       - uses: actions/checkout@v4
         with: {sparse-checkout: "kukla", filter: "blob:none"}
       - id: x
-        run: echo "b=$(python3 -c "print([int(x) for x in open('kukla/uret.txt').read().split()])")" >> $GITHUB_OUTPUT
+        run: echo "b=$(python3 -c "import json;n=open('kukla/uret.txt').read().split();print(json.dumps([' '.join(n[i::20]) for i in range(min(20,len(n)))]))")" >> $GITHUB_OUTPUT
   bolum:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     strategy: {fail-fast: false, matrix: {b: "${{ fromJson(needs.plan.outputs.b) }}"}}
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: "kukla\nbolumler\ndocs/kapak", filter: "blob:none"}
       - run: |
           pip install -q numpy imageio-ffmpeg && mkdir -p ~/b && ln -s "$(python3 -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')" ~/b/ffmpeg && export PATH=~/b:$PATH
-          cd kukla && npm ci --silent && python3 hazirla.py ${{ matrix.b }}
-          n=$(python3 -c "import json;print(json.load(open('src/veri.json'))['kareler'])")
-          node render.mjs --frames --workers=4 --range=0:$(python3 -c "print(f'{$n/24:.5f}')")
-          test "$(ls out/frames/*.jpg | wc -l)" = "$n"
-          ad=$(basename $(ls -d ../bolumler/b${{ matrix.b }}_*)); mkdir -p ../final ../docs/kapak
-          python3 birlestir.py out/frames ../final/$ad.mp4 && ffmpeg -y -loglevel error -ss 1 -i ../final/$ad.mp4 -frames:v 1 -vf scale=360:-2 -q:v 5 ../docs/kapak/$ad.jpg
-          cd .. && ls -la final && git config user.name esnaf-render && git config user.email actions@github.com
-          git add --sparse final/$ad.mp4 docs/kapak/$ad.jpg && git commit -qm "kukla render: $ad"
-          for i in $(seq 20); do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 15 + 3)); done; exit 1
+          git config --global user.name esnaf-render; git config --global user.email actions@github.com
+          cd kukla && npm ci --silent; hata=0
+          bolum() { set -e
+            python3 hazirla.py $1; n=$(python3 -c "import json;print(json.load(open('src/veri.json'))['kareler'])")
+            mkdir -p out/frames ../final ../docs/kapak; find out/frames -type f -delete
+            node render.mjs --frames --workers=4 --range=0:$(python3 -c "print(f'{$n/24:.5f}')") | tail -1
+            test "$(ls out/frames/*.jpg | wc -l)" = "$n"
+            ad=$(basename $(ls -d ../bolumler/b$1_*))
+            python3 birlestir.py out/frames ../final/$ad.mp4; ffmpeg -y -loglevel error -ss 1 -i ../final/$ad.mp4 -frames:v 1 -vf scale=360:-2 -q:v 5 ../docs/kapak/$ad.jpg
+            cd ..; git add --sparse final/$ad.mp4 docs/kapak/$ad.jpg; git commit -qm "kukla render: $ad"
+            for i in $(seq 20); do git pull -q --rebase && git push -q && echo "$ad tamam" && exit 0; sleep $((RANDOM % 10 + 2)); done; exit 1; }
+          for b in ${{ matrix.b }}; do set +e; (bolum $b); [ $? = 0 ] || { echo "::error::$b olmadı"; hata=1; }; set -e; done; exit $hata
