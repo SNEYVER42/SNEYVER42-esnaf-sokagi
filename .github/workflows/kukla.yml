@@ -1,0 +1,47 @@
+name: kukla
+on: {push: {branches: [main], paths: ["kukla/uret.txt"]}}
+permissions: {contents: write}
+concurrency: {group: kukla}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {b: "${{ steps.x.outputs.b }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "kukla", filter: "blob:none"}
+      - id: x
+        run: echo "b=$(python3 -c "print([int(x) for x in open('kukla/uret.txt').read().split()])")" >> $GITHUB_OUTPUT
+  kare:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {p: [0, 1, 2, 3], b: "${{ fromJson(needs.plan.outputs.b) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "kukla\nbolumler", filter: "blob:none"}
+      - run: |
+          pip install -q numpy imageio-ffmpeg && mkdir -p ~/b && ln -s "$(python3 -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')" ~/b/ffmpeg && export PATH=~/b:$PATH
+          cd kukla && npm ci --silent && python3 hazirla.py ${{ matrix.b }}
+          node render.mjs --frames --workers=4 --range=$(python3 -c "import json;n=json.load(open('src/veri.json'))['kareler'];p=${{ matrix.p }};print(f'{n*p//4/24:.5f}:{n*(p+1)//4/24:.5f}')")
+      - uses: actions/upload-artifact@v4
+        with: {name: "k${{ matrix.b }}-${{ matrix.p }}", path: "kukla/out/frames/*.jpg", retention-days: 2}
+  birlestir:
+    needs: [plan, kare]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy: {fail-fast: false, max-parallel: 5, matrix: {b: "${{ fromJson(needs.plan.outputs.b) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "kukla\nbolumler\ndocs/kapak", filter: "blob:none"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "k${{ matrix.b }}-*", path: f, merge-multiple: true}
+      - run: |
+          pip install -q numpy imageio-ffmpeg && mkdir -p ~/b && ln -s "$(python3 -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')" ~/b/ffmpeg && export PATH=~/b:$PATH
+          cd kukla && python3 hazirla.py ${{ matrix.b }}
+          test "$(ls ../f/*.jpg | wc -l)" = "$(python3 -c "import json;print(json.load(open('src/veri.json'))['kareler'])")"
+          ad=$(basename $(ls -d ../bolumler/b${{ matrix.b }}_*)); mkdir -p ../final ../docs/kapak
+          python3 birlestir.py ../f ../final/$ad.mp4 && ffmpeg -y -loglevel error -ss 1 -i ../final/$ad.mp4 -frames:v 1 -vf scale=360:-2 -q:v 5 ../docs/kapak/$ad.jpg
+          cd .. && ls -la final && git config user.name esnaf-render && git config user.email actions@github.com
+          git add --sparse final/$ad.mp4 docs/kapak/$ad.jpg && git commit -qm "kukla render: $ad"
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 15 + 3)); done; exit 1

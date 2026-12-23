@@ -1,0 +1,8 @@
+node_modules
+out
+src/veri.json
+src/config.js
+src/replik.js
+src/scenes/
+assets/sfx.wav
+__pycache__
