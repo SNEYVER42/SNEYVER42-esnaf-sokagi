@@ -1,0 +1,28 @@
+name: kukla-onizle
+on: {push: {branches: [main], paths: ["kukla/onizle.txt"]}}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {b: "${{ steps.x.outputs.b }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "kukla", filter: "blob:none"}
+      - id: x
+        run: |
+          python3 -c "
+          b=open('kukla/onizle.txt').read().split(); n=max(1,-(-len(b)//19)); import json
+          print('b='+json.dumps([' '.join(b[i:i+n]) for i in range(0,len(b),n)]))" >> $GITHUB_OUTPUT
+  sayfa:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy: {fail-fast: false, matrix: {b: "${{ fromJson(needs.plan.outputs.b) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "kukla\nbolumler", filter: "blob:none"}
+      - run: |
+          pip install -q numpy imageio-ffmpeg && mkdir -p ~/b && ln -s "$(python3 -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')" ~/b/ffmpeg && export PATH=~/b:$PATH
+          cd kukla && npm ci --silent && python3 onizle_toplu.py ${{ matrix.b }}
+          mkdir ~/o && cp out/s*.jpg ~/o/ && cd ~/o && git init -q && git config user.name esnaf-render && git config user.email actions@github.com && git add . && git commit -qm "ön izleme"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/onizle-${{ github.run_id }}-$(echo "${{ matrix.b }}" | cut -d' ' -f1)
