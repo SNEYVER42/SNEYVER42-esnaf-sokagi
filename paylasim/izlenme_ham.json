@@ -236,7 +236,7 @@
 "v": 1869
 }
 ],
-"plan_zaman": "2026-12-24T13:06+03:00",
+"plan_zaman": "2026-12-24T13:24+03:00",
 "plan": [
 {
 "d": "scheduled",
@@ -418,5 +418,17 @@
 "f": "6b2bd1bc1e8fdfc52061d67e",
 "t": "2027-01-01T21:54+03:00"
 }
-]
+],
+"profil": {
+"6b1c01235ead0a865d95dfb6": {
+"s": "instagram",
+"h": "esnafsokagi.ai",
+"u": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b1c01235ead0a865d95dfb6_1796997411768"
+},
+"6b1c01005ead0a865d95de71": {
+"s": "tiktok",
+"h": "esnafsokagi.ai",
+"u": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b1c01005ead0a865d95de71_1796997376355"
+}
+}
 }
