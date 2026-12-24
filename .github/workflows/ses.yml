@@ -1,5 +1,5 @@
-name: horoz-ses
-on: {push: {branches: [zincir-horoz], paths: ["tts/*.json", "sfx/*.json"]}}
+name: yagmur-ses
+on: {push: {branches: [zincir-yagmur], paths: ["tts/*.json", "sfx/*.json"]}}
 permissions: {contents: write}
 jobs:
   ses:
@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - env: {ELEVEN_API_KEY: "${{ secrets.YENI }}"}
-        run: python3 tools/tts.py tts/horoz.json && python3 tools/sfx.py sfx/horoz.json
+        run: python3 tools/tts.py tts/yagmur.json && python3 tools/sfx.py sfx/yagmur.json
       - run: |
           git config user.name ses-bot; git config user.email actions@github.com
-          git add ses ses-kutuphanesi; git commit -qm "horoz: ses"; git pull -q --rebase; git push -q
+          git add ses ses-kutuphanesi; git commit -qm "yagmur: ses"; git pull -q --rebase; git push -q
