@@ -93,19 +93,21 @@ Sen beşinci kata çıktın. Evin bomboş. Geri indin, kanepeye oturdun.
 "Murat," dedin. "Bir de dolap almıştım."""+'"'),
 'kale':(('KALEN KUŞATILDI','KAPIDA ON BİN ASKER'),"""Sabah kalktın, kalenin önünde on bin asker.
 Kapıyı kapattın. Koçbaşı getirdiler. Kapının arkasına taş yığdın.
-Merdiven dayadılar. İttin. Daha uzununu dayadılar.
-Hendeğe su doldurdun. Kayık yaptılar.
+Merdiven dayadılar. İttin. Daha uzununu dayadılar. Basamakları yağladın, kaydılar.
+Hendeğe su doldurdun. Kayık yaptılar. Taş attın, kayık battı.
 Sonra birden sustular.
 Gece, yerin altından bir ses. Tık. Tık. Tünel kazıyorlar.
 Yere su dolu bir tas koydun. Su titriyorsa, altındalar.
 Titredi.
-Sen de kazdın. Ortada karşılaştınız. "Pardon," dedin, geri kapattın.
-Üç ay geçti. Ekmek bitti. Sabır da.
-Beyaz bayrağı çektin. Komutanları geldi. Yorgun, sakalı dizinde.
-"Ne istiyorsunuz? Altın mı? Toprak mı? Taht mı?"
-Adam sağa baktı, sola baktı, boğazını temizledi.
-"Tavuğumuz size kaçmış."
-Üç aydır senin bahçendeymiş. İnanmıyorsan başa sar. Her sahnede var."""),
+Sen de oraya kazdın, hendeğin suyunu tünele saldın. Islak ıslak döndüler.
+Kaleyi alamadılar. Oturup beklediler. Nasıl olsa acıkırsın.
+Üç ay geçti. Ambarda tek çuval un kaldı.
+Normal insan saklar. Sen hepsini ekmek yaptın, surdan aşağı attın.
+"Buyurun," dedin, "bizde çok."
+Komutan ekmeğe baktı, elindeki kuru soğana baktı. "Bunlar bir yıl daha dayanır," dedi.
+Çadırları topladılar, gittiler.
+Kapıyı açtın, ekmekleri geri topladın.
+Bir tanesi ısırılmış."""),
 'karpuz':(('KIRK DERECE','BUZDOLABI YOK'),"""Kırk derece. Elinde koca bir karpuz, evde buzdolabı yok.
 Gölgeye koydun. Gölge yürüdü gitti, karpuz güneşte kaldı.
 Dereye bıraktın. Buz gibi oldu. Sonra yüzerek gitti.

@@ -27,8 +27,8 @@ inline float s_elp(V p,V o,V r){p=p-o;float k0=hyp(p.x/r.x,p.y/r.y,p.z/r.z),k1=h
 inline float s_kap(V p,V a,V b,float r0,float r1){V q=p-a,e=b-a;float h=sat(dot(q,e)/len2(e));return len(q-e*h)-mix(r0,r1,h);}
 inline float s_bir(float a,float b,float k){float h=max(k-abs(a-b),0.f)/k;return min(a,b)-h*h*k*.25f;}
 
-struct Giyim{int tip;V ten,ust,ust2;int ustM;V alt,alt2;int altM;bool etek;V sac;V ortu,ortu2;int ortuM;bool ortulu,yelek,gozluk,kel,biyik,orgu,kasket;V yel,kas,ayak;float gobek,burun;};
-struct Poz{bool var=false;V gc,vc,kc;M ga,va,ka;float s=1;struct Kol{V S,D,W,X,F,N;string el;}kol[2];V bac[2][3];V ayP[2],ayR[2];float ayV[2];float goz,kas,kiz,gul,ag,agx,bx,by,kr;int ot;};
+struct Giyim{int tip;V ten,ust,ust2;int ustM;V alt,alt2;int altM;bool etek;V sac;V ortu,ortu2;int ortuM;bool ortulu,yelek,gozluk,kel,biyik,orgu;int kasket;V yel,kas,ayak;float gobek,burun;};
+struct Poz{bool var=false;V gc,vc,kc;M ga,va,ka;float s=1;struct Kol{V S,D,W,X,F,N;string el;}kol[2];V bac[2][3];V ayP[2],ayR[2];float ayV[2];float goz,kas,kiz,gul,ag,agx,bx,by,kr;int ot;bool bacaksiz=false;};
 const V KOYU=rgb(0x2a1722),DUDAK=rgb(0xa83a3a),KREM=rgb(0xfff0d4);
 
 struct Kisi{
@@ -73,7 +73,7 @@ struct Kisi{
  void bacakCiz(){
   float p2=uvp(g.alt2);bool e=g.etek&&!o.ot;V c=e?rgb(0xf2dcc0):g.alt;int m=e||g.etek?DUZ:g.altM;
   if(!e)B.egg(m,{0,.77f,.01f},{.262f+g.gobek*.03f,.13f,.205f+g.gobek*.05f},c,{},36);
-  for(int i:{0,1}){const V*q=o.bac[i];float r0=e?.072f:g.etek?.135f:.122f,r1=e?.06f:g.etek?.118f:.102f,r2=e?.05f:.088f;V a=mix(q[0],q[1],.7f),b=mix(q[1],q[2],.3f);
+  if(!o.bacaksiz)for(int i:{0,1}){const V*q=o.bac[i];float r0=e?.072f:g.etek?.135f:.122f,r1=e?.06f:g.etek?.118f:.102f,r2=e?.05f:.088f;V a=mix(q[0],q[1],.7f),b=mix(q[1],q[2],.3f);
    YR.loft(m,26,[&](float u){if(u<.38f)return mix(q[0],a,u/.38f);if(u>.62f)return mix(b,q[2],(u-.62f)/.38f);return bez(a,q[1],b,(u-.38f)/.24f);},[&](float u){return gray(u<.5f?mix(r0,r1,u*2):mix(r1,r2,u*2-1));},c,20);
    if(!e){YR.egg(m,q[0],gray(r0),c);YR.egg(DUZ,q[2],gray(r2*.93f),rgb(0xf6e8cf));V T=norm(q[2]-q[1]);d.ring(m,YR.P(q[2]),YR.a*orient(T),(r2-.012f)*YR.k,.02f*YR.k,c*.92f,24,8);}
    if(o.ayV[i]<.5f){V T=norm(q[2]-q[1]);YR.egg(DUZ,q[2]+T*.03f,{.07f,.062f,.075f},rgb(0xf6e8cf));continue;}V r=o.ayR[i];G f=YR.alt(o.ayP[i],rx(r.x)*ry(r.y)*rz(r.z));
@@ -152,7 +152,7 @@ struct Kisi{
     for(int i=0;i<(kd?7:6);i++){float t=i/(kd?6.f:5.f)*2-1;V a{t*.10f,.585f-.03f*t*t,.13f},b{t*.21f,.55f-.045f*t*t,.262f-.05f*t*t},e{t*(kd?.235f:.19f)+(kd?0:.03f),(kd?.462f:.468f)-.03f*t*t-(kd?0:.014f*(i%2)),.262f-.085f*t*t};K.loft(HAIR,14,[&](float u){return bez(a,b,e,u);},[&](float u){return V{.041f,.024f,0}*powf(max(.0001f,1-u),kd?.32f:.5f);},c*(1+.1f*rnd(i+31)),12);}}
    if(g.orgu)for(int k:{-1,1}){for(int j=0;j<6;j++)for(int q:{-1,1})K.egg(HAIR,{k*(.302f+j*.008f)+q*.017f,.2f-j*.058f-(q>0?.012f:0),-.02f+j*.013f},{.036f-j*.002f,.046f,.036f-j*.002f},c*(1+.09f*(q>0)),rz(-q*.5f),16);V u{k*.348f,-.165f,.058f};d.ring(DUZ,K.P(u+V{0,.02f,0}),K.a*rx(pi*.5f),.021f*K.k,.013f*K.k,rgb(0xe8402f),20,8);K.egg(HAIR,u-V{0,.025f,0},{.027f,.044f,.027f},c);}
   }
-  if(g.kasket){auto ac=[](float a){return mix(1.75f,1.15f,s(-.2f,.6f,cosf(a)));};baslik(HAIR,{0,.325f,-.02f},{.228f,.27f,.218f},ac,c,0,{1,1,0},0,70,24,.012f);V k=g.yel;
+  if(g.kasket){auto ac=[](float a){return mix(1.75f,1.15f,s(-.2f,.6f,cosf(a)));};baslik(HAIR,{0,.325f,-.02f},{.228f,.27f,.218f},ac,c,0,{1,1,0},0,70,24,.012f);if(g.kasket>1)return;V k=g.yel;
    K.yama(ORGU,72,22,[&](float u,float v){float a=u*tau,b=v*pi*.5f;V p{.262f*sinf(a)*powf(max(0.f,cosf(b)),.6f),.455f+(g.tip==0?.165f:.125f)*sinf(b),.268f*cosf(a)*powf(max(0.f,cosf(b)),.6f)-.01f};p.y+=.03f*cosf(a)*cosf(b)*-.4f;p.z+=.03f*sinf(b);return Vertex{p,k,{a*.2f,b*.2f,uvp0(k)}};},true);
    K.loft(DUZ,22,[&](float u){float t=2*u-1;return V{.17f*t,.452f-.018f*t*t,.262f-.10f*t*t};},[&](float u){return V{.014f,.075f,0}*powf(max(.001f,sinf(pi*u)),.4f);},k*.9f,14);K.egg(DUZ,{0,g.tip==0?.622f:.585f,.02f},gray(.02f),k);}
  }
