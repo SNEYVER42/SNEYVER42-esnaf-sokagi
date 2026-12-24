@@ -153,8 +153,8 @@ struct Kisi{
    if(g.orgu)for(int k:{-1,1}){for(int j=0;j<6;j++)for(int q:{-1,1})K.egg(HAIR,{k*(.302f+j*.008f)+q*.017f,.2f-j*.058f-(q>0?.012f:0),-.02f+j*.013f},{.036f-j*.002f,.046f,.036f-j*.002f},c*(1+.09f*(q>0)),rz(-q*.5f),16);V u{k*.348f,-.165f,.058f};d.ring(DUZ,K.P(u+V{0,.02f,0}),K.a*rx(pi*.5f),.021f*K.k,.013f*K.k,rgb(0xe8402f),20,8);K.egg(HAIR,u-V{0,.025f,0},{.027f,.044f,.027f},c);}
   }
   if(g.kasket){auto ac=[](float a){return mix(1.75f,1.15f,s(-.2f,.6f,cosf(a)));};baslik(HAIR,{0,.325f,-.02f},{.228f,.27f,.218f},ac,c,0,{1,1,0},0,70,24,.012f);V k=g.yel;
-   K.yama(ORGU,72,22,[&](float u,float v){float a=u*tau,b=v*pi*.5f;V p{.262f*sinf(a)*powf(cosf(b),.6f),.455f+.125f*sinf(b),.268f*cosf(a)*powf(cosf(b),.6f)-.01f};p.y+=.03f*cosf(a)*cosf(b)*-.4f;p.z+=.03f*sinf(b);return Vertex{p,k,{a*.2f,b*.2f,uvp0(k)}};},true);
-   K.loft(DUZ,22,[&](float u){float t=2*u-1;return V{.17f*t,.452f-.018f*t*t,.262f-.10f*t*t};},[&](float u){return V{.014f,.075f,0}*powf(max(.001f,sinf(pi*u)),.4f);},k*.9f,14);K.egg(DUZ,{0,.585f,.02f},gray(.02f),k);}
+   K.yama(ORGU,72,22,[&](float u,float v){float a=u*tau,b=v*pi*.5f;V p{.262f*sinf(a)*powf(cosf(b),.6f),.455f+(g.tip==0?.165f:.125f)*sinf(b),.268f*cosf(a)*powf(cosf(b),.6f)-.01f};p.y+=.03f*cosf(a)*cosf(b)*-.4f;p.z+=.03f*sinf(b);return Vertex{p,k,{a*.2f,b*.2f,uvp0(k)}};},true);
+   K.loft(DUZ,22,[&](float u){float t=2*u-1;return V{.17f*t,.452f-.018f*t*t,.262f-.10f*t*t};},[&](float u){return V{.014f,.075f,0}*powf(max(.001f,sinf(pi*u)),.4f);},k*.9f,14);K.egg(DUZ,{0,g.tip==0?.622f:.585f,.02f},gray(.02f),k);}
  }
  float up0=-1;float uvp0(V k){if(up0<0)up0=uvp(k*.8f);return up0;}
  void ciz(){bacakCiz();govdeCiz();for(int i:{0,1})kolCiz(i);yuzCiz();sacCiz();}
