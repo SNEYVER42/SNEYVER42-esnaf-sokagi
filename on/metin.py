@@ -1,5 +1,14 @@
 # On zincir videosunun metni. Her satır bir sahne. Başlık: (beyaz, sarı)
 M={
+'fon':(('FON VURGUNU PARASI','MAAŞLARA BÖLÜNSE?'),"""Fon vurgunundaki para asgari ücretlilere bölünse, kaç lira alırdın?
+Tam sekiz yüz yirmi altı milyar lira.
+Tasfiye edilen fonların büyüklüğü bu.
+Bunu on iki aya ve altı milyon sekiz yüz elli altı bin asgari ücretliye böl.
+İki bin yirmi yedi asgari ücreti: otuz altı bin beş yüz yirmi bir lira.
+Artı, fondan düşen pay: on bin kırk lira. Toplam: kırk altı bin beş yüz altmış bir lira.
+Hem de her ay, iki bin yirmi yedi yılı boyunca.
+Ama o para dağıtılacak para değil. Dört yüz elli beş bin yatırımcının birikimi.
+Peki sence, bu para sahiplerine döner mi?"""),
 'marti':(('MARTI SİMİDİNİ','GÖZÜNE KESTİRDİ'),"""Vapurdasın. Simidi ağzına götürdün, bir baktın elin boş.
 Martı.
 Gittin, bir tane daha aldın. Bu sefer arkanı döndün. Arkandan aldı.
