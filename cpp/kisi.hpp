@@ -39,13 +39,15 @@ struct Kisi{
  float govde(V p)const{V q{abs(p.x),p.y,p.z};float gb=g.gobek;float e=s_elp(q,{0,1.02f,0},{.262f+gb*.03f,.36f,.205f+gb*.03f});
   e=s_bir(e,s_elp(q,{0,.86f,.02f+gb*.03f},{.262f+gb*.05f,.2f,.21f+gb*.05f}),.08f);e=s_bir(e,s_kap(q,{0,1.29f,-.01f},{.175f,1.265f,-.01f},.105f,.092f),.09f);return s_bir(e,s_elp(q,{0,1.37f,-.015f},{.125f,.07f,.115f}),.05f);}
  V yanal(float a,float y,float ek=0)const{V u{sinf(a),0,cosf(a)};float l=0,h=.5f;for(int i=0;i<13;i++){float m=(l+h)*.5f;(govde({u.x*m,y,u.z*m})<ek?l:h)=m;}return{u.x*l,y,u.z*l};}
+ // kumaş, önünden geçen kolun altında kalır (omuz başı hariç)
+ V kolAc(V p,V n,float pay)const{for(int t=0;t<34;t++){float e=0;for(auto&c:o.kol){V a=c.S;e=max(e,max(.088f+pay-s_kap(p,a,c.D,0,0),.072f+pay-s_kap(p,c.D,c.W,0,0)));}if(e<=0)break;p+=n*(-clamp(e*.6f,.003f,.014f));}return p;}
  void govdeCiz(){
   float p2=uvp(g.ust2),alt=g.etek?.76f:.79f;int m=g.ustM;
-  B.yama(m,64,34,[&](float u,float v){float a=(u-.5f)*tau,y=v>.96f?1.432f:mix(alt,1.43f,v/.96f);V p=yanal(a,y);if(v>.96f)p=p*V{(1-v)*25,1,(1-v)*25};return Vertex{p,g.ust,{a*.24f,y,p2}};},true);
+  B.yama(m,64,34,[&](float u,float v){float a=(u-.5f)*tau,y=v>.96f?1.432f:mix(alt,1.43f,v/.96f);V p=kolAc(yanal(a,y),{sinf(a),0,cosf(a)},-.012f);if(v>.96f)p=p*V{(1-v)*25,1,(1-v)*25};return Vertex{p,g.ust,{a*.24f,y,p2}};},true);
   if(g.yelek){ // öne açık V yaka; kol çukuru omuzun altında kalır
    float q2=uvp(g.yel*1.28f);auto ac=[&](V p){return p.z>0?s(-.012f,.012f,(p.y-1.2f)*.46f-abs(p.x)*.87f):0.f;};
-   B.yama(ORGU,96,46,[&](float u,float v){float a=(u-.5f)*tau,y=mix(.765f,1.405f,v);V p=yanal(a,y,.02f+.006f*s(.05f,.0f,v));float k=ac(p);V n=norm(V{p.x,0,p.z});p+=n*(-.034f*k);return Vertex{p,g.yel,{a*.24f,y,q2}};},true);
-   for(int i=0;i<4;i++){float y=1.17f-i*.1f;V p=yanal(0,y,.022f);B.egg(GLAZE,p,{.018f,.018f,.01f},rgb(0x4a2418));}
+   B.yama(ORGU,300,150,[&](float u,float v){float a=(u-.5f)*tau,y=mix(.765f,1.405f,v);V p=yanal(a,y,.02f+.006f*s(.05f,.0f,v));float k=ac(p);V n=norm(V{p.x,0,p.z});p+=n*(-.034f*k);p=kolAc(p,n,.012f);return Vertex{p,g.yel,{a*.24f,y,q2}};},true);
+   for(int i=0;i<4;i++){float y=1.17f-i*.1f;V p=yanal(0,y,.022f);bool ort=false;for(auto&c:o.kol)ort|=min(s_kap(p,c.S,c.D,.09f,.08f),s_kap(p,c.D,c.W,.08f,.06f))<.03f;if(!ort)B.egg(GLAZE,p,{.018f,.018f,.01f},rgb(0x4a2418));}
    for(int s1:{-1,1})B.loft(DUZ,10,[&](float u){return bez(V{s1*.118f,1.425f,-.02f},V{s1*.125f,1.42f,.09f},V{s1*.03f,1.36f,.168f},u);},[&](float u){return V{.036f,.014f,0}*sqrtf(max(.02f,sinf(pi*(.12f+.86f*u))));},g.ust*1.02f);
   }else if(!g.ortulu){B.d.ring(g.ustM==ORGU?ORGU:DUZ,B.P({0,1.418f,-.012f}),B.a*rx(pi*.5f+.08f),.112f*B.k,.024f*B.k,g.tip==2?g.ust2:g.ust,34,9);}
   B.tup(SKIN,6,[&](float u){return mix(V{0,1.37f,-.02f},B.yerel(K.P({0,.08f,-.01f})),u);},g.ten*.93f,.083f,.08f,18);
