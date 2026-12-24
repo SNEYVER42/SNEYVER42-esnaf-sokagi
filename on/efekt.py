@@ -55,6 +55,7 @@ def e_masa():
     q=B+A.AKT
     while q<D-.12:bas(q,.040+.012*min(1,(q-B-A.AKT)/2),4);q+=.055
     ding(B+25.62,1318,.030,1.6)
+    x[:]*=2.3
 def e_fon():
     ek(0,nr(f(g(D),70,300)),.008);kagit(.2,.6,.06);[ding(.45+i*.09,1700+90*(i%4),.010,.5) for i in range(7)];tok(at(0,6),420,.05,30,.15)
     ek(at(1)-.2,nr(f(g(at(3)-at(1)+.1),90,900))*np.sin(np.linspace(0,np.pi,int((at(3)-at(1)+.1)*SR)))**.5,.05);kut(at(1,1),.16);[ding(q,r.uniform(1500,2600),.007,.35) for q in np.arange(at(1)-.1,at(3)-.3,.085)]

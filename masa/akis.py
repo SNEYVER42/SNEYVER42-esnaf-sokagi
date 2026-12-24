@@ -11,11 +11,11 @@ SATIR=[(None,'1.240,00 +',.62,'s'),(None,'385,50 +',.62,'s'),(None,'96,75 +',.62
 UST,ADIM=24.,.5    # ilk satırın üstündeki boş kâğıt, liste satır yüksekliği
 def yer():
     y=UST;R=[]
-    for t,s,p,h in SATIR:y+=p*.86;R.append((t,s,p,h,y));y+=.06   # y: satırın alt kenarı (cm)
+    for t,s,p,h in SATIR:y+=p*.86;R.append((t,s,p,h,y));y+=.13   # y: satırın alt kenarı (cm)
     return R
 Y=yer();LIST0=Y[-1][4]+.2;AKT=34.3;NK=130   # listede "1. KİŞİ ?" akışı
 BOY=LIST0+NK*ADIM+2
-ON=1.2           # basım yarığı ile son satır arası görünür pay
+ON=1.38          # basım yarığı ile son satır arası görünür pay
 def besle(t):
     """t: video sn → yarıktan çıkmış kâğıt boyu (cm)"""
     v=t-OFF;L=[y for a,_,_,_,y in Y if a is None][-1]
@@ -24,6 +24,9 @@ def besle(t):
             u=min(1,(v-a)/.16);L=L+(y-L)*u*u*(3-2*u)
     if v>AKT:q=v-AKT;h=9.;r=1.;L+=h*(q*q/(2*r) if q<r else q-r/2)
     return L+ON
+def basili(t):
+    """o ana kadar basılmış son satırın alt sınırı (cm)"""
+    v=t-OFF;return besle(t)-ON+.2 if v>AKT else max(y for a,_,_,_,y in Y if a is None or v>=a)+.115
 if __name__=='__main__':
     assert abs(826e9/12-68833333333)<1 and round(826e9/12/6856151)==10040 and round(826e9/12/6856151+36521.1)==46561
     assert besle(SURE)<BOY,(besle(SURE),BOY)

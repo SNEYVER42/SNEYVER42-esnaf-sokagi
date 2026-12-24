@@ -51,10 +51,15 @@ def torna(P,m,n=128,y=0,merkez=(0,0,0)):
 def konum(o,k,a=(0,0,0)):o.location=k;o.rotation_euler=[math.radians(x) for x in a];return o
 def resim(ad):return bpy.data.images.load(f'{D}/doku/{ad}')
 def uv(o,U):l=o.data.uv_layers.get('u') or o.data.uv_layers.new(name='u');l.data.foreach_set('uv',np.asarray(U,np.float32).ravel())
-def kagitm(ad,im,saydam=.0,ro=.8,kab=.25):
+SIN=None
+def kagitm(ad,im,saydam=.0,ro=.8,kab=.25,bas=False):
+    global SIN
     n=N(ad);u=n('UVMap',uv_map='u').outputs[0];t=n('TexImage',{0:u},image=im,extension='EXTEND',interpolation='Cubic');tc=n('TexCoord').outputs['Object'];nor=n.kab(n.mt('ADD',n.gur(tc,18.,4),n.mt('MULTIPLY',n.gur(tc,.35,3),3.)),kab,.02)
-    n.bag(Base_Color=t.outputs[0],Roughness=ro,Specular_IOR_Level=.25,Normal=nor)
-    if saydam:n.gir(n.o.inputs[0],n('MixShader',{0:saydam,1:n.b.outputs[0],2:n('BsdfTranslucent',{0:t.outputs[0],1:nor}).outputs[0]}).outputs[0])
+    rnk=t.outputs[0]
+    if bas:  # henüz basılmamış satırlar boş kâğıt görünür
+        SIN=n('Value');rnk=n.mix(n.mt('GREATER_THAN',n.mt('MULTIPLY',n.mt('SUBTRACT',1.,n('SeparateXYZ',{0:u}).outputs[1]),BOY),SIN.outputs[0]),rnk,(.80,.765,.685))
+    n.bag(Base_Color=rnk,Roughness=ro,Specular_IOR_Level=.25,Normal=nor)
+    if saydam:n.gir(n.o.inputs[0],n('MixShader',{0:saydam,1:n.b.outputs[0],2:n('BsdfTranslucent',{0:rnk,1:nor}).outputs[0]}).outputs[0])
     return n.m
 def yaprak(ad,a,b,m,z,nx=40,ny=40):   # düz kâğıt: z(x,y) ile kıvrım
     x=np.linspace(-a/2,a/2,nx+1);y=np.linspace(-b/2,b/2,ny+1);X,Y_=np.meshgrid(x,y,indexing='ij');V=np.stack([X,Y_,z(X,Y_)],-1).reshape(-1,3);i,j=np.meshgrid(range(nx),range(ny),indexing='ij');q=(i*(ny+1)+j).ravel();f=np.stack([q,q+ny+1,q+ny+2,q+1],1);o=nes(ad,V,f,m);uv(o,(V[f.ravel(),:2]+(a/2,b/2))/(a,b));return o
@@ -102,7 +107,7 @@ def yol(t):
     A+=[np.stack([x,z],1)[:-1],bez(np.array([MASA_Y-.2,.12]),np.array([MASA_Y+.9,.12]),np.array([MASA_Y+1.,-1.]),np.array([MASA_Y+1.,-2.]),16)[:-1],np.stack([np.full(50,MASA_Y+1.)+np.linspace(0,1.4,50)**2*.4,np.linspace(-2,-50,50)],1)];return np.concatenate(A)
 cl_=lambda x:np.clip(x,0,1)
 def XC(y):q=cl_((y-21.5)/(MASA_Y+1-21.5));return 25*q**1.35*(1-.12*q)+1.1*np.sin(q*9)*q*(1-q)*2
-SI=resim('serit.png');SM=kagitm('serit',SI,.22,.72,.12);KN=12;S_=None
+SI=resim('serit.png');SM=kagitm('serit',SI,.22,.72,.12,True);KN=12;S_=None
 def serit(t):
     global S_
     P=yol(t);xc=XC(P[:,0]);Q3=np.column_stack([xc,P]);s=np.concatenate([[0],np.cumsum(np.linalg.norm(np.diff(Q3,axis=0),axis=1))]);tx=np.gradient(Q3,axis=0);yat=np.stack([tx[:,1],-tx[:,0]],1)*np.clip((P[:,0]-22)/3,0,1)[:,None]+np.array([1e-3,0]);yat=np.where((P[:,0]>22)[:,None],yat,[1.,0.]);yat/=np.linalg.norm(yat,axis=1)[:,None];k=len(P);T=np.gradient(P,axis=0);T/=np.linalg.norm(T,axis=1)[:,None];Nn=np.stack([-T[:,1],T[:,0]],1);u=np.linspace(-1,1,KN+1)
@@ -161,22 +166,22 @@ w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;w.node_tree.nodes['Backgr
 cd=bpy.data.cameras.new('c');cam=bpy.data.objects.new('c',cd);sc.collection.objects.link(cam);sc.camera=cam;cd.sensor_fit='VERTICAL';cd.clip_end=2000;cd.dof.use_dof=True
 nk=lambda s,x=0:(x,P0[0]+dr[0]*s,P0[1]+dr[1]*s)   # şeritte yarıktan s cm yukarısı
 CEK=[ # t0, t1, (bakış,az,el,uz,fov) baş, son, alan derinliği payı
-(-9,2.16,((30.4,8.6,0),-5,66,86,36),((30.6,9.4,0),-7,64,79,36),1.),
+(-9,2.16,((30.8,8.6,0),-5,66,88,36),((31.3,9.4,0),-7,64,82,36),1.),
 (2.16,6.72,((-27.2,1.6,0),5,60,76,36),((-27.0,2.4,0),3,58,67,36),.9),
 (6.72,14.3,(nk(4.3),2,26,33,24),(nk(4.7),-2,27,29.5,24),.75),
-(14.3,18.9,(nk(4.9,.2),-9,24,31,24),(nk(4.7),-4,26,28.5,24),.75),
-(18.9,20.6,(nk(2.6),0,28,24.5,24),(nk(2.6),0,28,23.2,24),.5),
-(20.6,24.38,((-22.3,-4.4,0),9,60,45,36),((-22.1,-4.8,0),7,58,41.5,36),.7),
+(14.3,18.9,(nk(4.7),-2,27,29.5,24),(nk(4.7),-8,25,28,24),.75),
+(18.9,20.6,(nk(4.7),-8,25,28,24),(nk(2.8),0,28,24,24),.6),
+(20.6,24.38,((-22.9,-4.4,0),9,60,47,36),((-22.9,-4.8,0),7,58,43.5,36),.7),
 (24.38,28.55,(nk(4.7),5,26,30,24),(nk(4.3),1,27,27,24),.75),
 (28.55,30.98,((38.6,-3.6,0),-9,64,37,36),((38.7,-4.4,0),-7,62,33,36),.7),
 (30.98,34.2,(nk(3.6),-3,27,26,24),(nk(3.4),0,27,24,24),.6),
-(34.2,99,(nk(4.2),0,28,26,24),((8.5,20,3),-15,56,100,36),1.1)]
+(34.2,99,(nk(3.4),0,27,24,24),((8.5,20,3),-15,56,100,36),1.1)]
 def kamera(t):
-    v=t-OFF;c=next(c for c in CEK if v<c[1]);son=c is CEK[-1];u=cl((v-max(c[0],-OFF))/(min(c[1],SURE-OFF-(.55 if son else 0))-max(c[0],-OFF)));u=ss(0,1,u) if son else u*.86+.14*ss(0,1,u)
-    A,B=c[2],c[3];b=[lerp(p,q,u) for p,q in zip(A[0],B[0])];az,el,fv=[lerp(A[i],B[i],u) for i in(1,2,4)];uz=A[3]*(B[3]/A[3])**u;az,el=math.radians(az),math.radians(el)
+    v=t-OFF;c=next(c for c in CEK if v<c[1]);son=c is CEK[-1];u=cl((v-max(c[0],-OFF))/(min(c[1],SURE-OFF-(.55 if son else 0))-max(c[0],-OFF)));u=ss(0,1,u) if son or c[0] in(14.3,18.9) else u*.86+.14*ss(0,1,u)
+    A,B=c[2],c[3];b=[lerp(p,q,u) for p,q in zip(A[0],B[0])];az,el,fv=[lerp(A[i],B[i],u) for i in(1,2,4)];uz=A[3]*(B[3]/A[3])**u;b=[lerp(p,q,(uz-A[3])/(B[3]-A[3])) for p,q in zip(A[0],B[0])] if son else b;az,el=math.radians(az),math.radians(el)
     b=Vector(b);cam.location=b+Vector((math.sin(az)*math.cos(el),-math.cos(az)*math.cos(el),math.sin(el)))*uz;cam.rotation_euler=(b-cam.location).to_track_quat('-Z','Y').to_euler();cd.angle=math.radians(fv);cd.dof.focus_distance=uz;cd.dof.aperture_fstop=cd.lens/1000/(2*c[4]*.35)
 EKT=[(6.95,1),(9.75,2),(11.4,3),(14.95,4),(19.15,5),(24.6,6),(25.5,7),(31.35,8)]
-def kare(t):serit(t);ET.image=EK[max([0]+[i for a,i in EKT if t-OFF>=a-.1])];kamera(t)
+def kare(t):serit(t);SIN.outputs[0].default_value=basili(t);ET.image=EK[max([0]+[i for a,i in EKT if t-OFF>=a-.1])];kamera(t)
 if __name__=='__main__':
     if '/' in KR:a,b=map(int,KR.split('/'));L=range(a,TOP,b)
     else:L=[int(x) for x in KR.split(',')]
