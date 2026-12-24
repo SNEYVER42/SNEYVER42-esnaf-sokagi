@@ -1,0 +1,7 @@
+# Gece işi (24-25 Aralık 2026): 10 zincir videosu
+Kullanıcı: "sabaha hazır olsun", senaryo/ses/çizim izni verildi. Buffer, panel, plan.csv YOK.
+Dal: zincir-on. Metinler: on/metin.py. Motor: cpp/ (televizyon filminin C++ motoru).
+Stil eşleşmesi: marti=CGI, sivri=kara film, horoz=kâğıt, kapi=oyuncak ev, iglo=keçe, kanepe=çizgi roman, kale=minyatür, karpuz=kil, ada=maket (tilt-shift), karinca=tığ işi.
+Gizli şakalar: marti: simitler amcanın çantasında birikir | sivri: duvarda dev gölge | horoz: kolunda saat | kapi: içerideki kuş anahtarla oynar | iglo: bavullu penguen | kanepe: süs köpeği her katta | kale: tavuk her sahnede | karpuz: keçi önceki kareden bakar | ada: yengeçte otel bilekliği | karinca: karınca bayrak taşır.
+## Durum
+- [ ] ses  - [ ] motor  - [ ] filmler
