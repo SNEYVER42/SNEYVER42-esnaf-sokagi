@@ -1,0 +1,40 @@
+# uret.txt değişince: Blender Cycles ile 18 makinede çizer → final/renkli_ezilme_gercek.mp4 (sessiz, 1440x2560)
+name: pres-gercek
+on: {push: {branches: [pres-gercek], paths: [uret.txt]}}
+permissions: {contents: write}
+concurrency: {group: pres-gercek, cancel-in-progress: true}
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy: {fail-fast: false, matrix: {p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1' >/dev/null && break; done
+          pip install -q bpy==5.3.1 scikit-image scipy numpy
+      - run: set -o pipefail; python ciz.py ${{ matrix.p }}/18 75 32 2>&1 | grep -E "^kare|Error|Traceback|line "
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "k-${{ matrix.p }}", path: bl, retention-days: 5, compression-level: 0}
+  ekle:
+    needs: ciz
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "k-*", path: bl, merge-multiple: true}
+      - run: |
+          pip install -q imageio-ffmpeg; F=$(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())'); mkdir -p final
+          python3 - <<'P'
+          import os,shutil
+          for i in range(480):
+              f=f'bl/{i:04d}.png'
+              if os.path.exists(f):continue
+              a=next((a for a,b in((100,119),(229,239),(349,359)) if a<=i<=b),None);assert a is not None,f'eksik kare {i}';shutil.copy(f'bl/{a:04d}.png',f)
+          P
+          $F -nostdin -y -loglevel error -framerate 30 -i bl/%04d.png -vf "scale=1440:2560:flags=lanczos:out_range=tv:out_color_matrix=bt709,unsharp=5:5:.35,noise=c0s=4:c0f=t,format=yuv420p" -c:v libx264 -crf 17 -preset medium -maxrate 20M -bufsize 40M -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -movflags +faststart final/renkli_ezilme_gercek.mp4
+          ls -la final; git config user.name pres; git config user.email actions@github.com; git add final; git commit -qm "Renkli Ezilme gerçekçi: video"; git pull -q --rebase origin pres-gercek; git push -q origin HEAD:pres-gercek
