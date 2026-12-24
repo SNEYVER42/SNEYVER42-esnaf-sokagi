@@ -1,0 +1,24 @@
+name: ornek3d
+on: {push: {branches: [3d-ornek], paths: [uret.txt]}}
+permissions: {contents: write}
+jobs:
+  kare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {s: [ipek, kurt, sinan, astro], p: [0, 1, 2]}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci --silent && (node cek.mjs ${{ matrix.s }} ${{ matrix.p }} 6 & a=$!; node cek.mjs ${{ matrix.s }} $((${{ matrix.p }}+3)) 6; wait $a)
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.s }}-${{ matrix.p }}", path: out, retention-days: 1}
+  birlestir:
+    needs: kare
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: out, merge-multiple: true}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q numpy scipy
+          for s in ipek kurt sinan astro; do ls out/$s | wc -l; ./birlestir.sh $s; done; ls -la final
+          git config user.name ornek3d; git config user.email actions@github.com; git add final && git commit -qm "3D örnekler render" && git push -q
