@@ -1,0 +1,53 @@
+# uret.txt'ye sahne adlarını yaz + push → her sahne parçalara bölünüp paralel çizilir → final/<sahne>.mp4
+name: ornek3d
+on: {push: {branches: [3d-ornek], paths: [uret.txt]}}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {s: "${{ steps.a.outputs.s }}", is: "${{ steps.a.outputs.is }}", n: "${{ steps.a.outputs.n }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: uret.txt, sparse-checkout-cone-mode: false}
+      # aynı anda 20 iş hakkı var: sahne azsa her sahneye daha çok makine (en az 2, en çok 8)
+      - id: a
+        run: |
+          python3 -c "
+          import json;S=open('uret.txt').read().split();n=max(2,min(8,20//len(S)))
+          print('s='+json.dumps(S));print('n=%d'%n);print('is='+json.dumps([{'s':s,'p':p} for s in S for p in range(n)]))" >> $GITHUB_OUTPUT
+  ciz:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: {fail-fast: false, matrix: {is: "${{ fromJson(needs.plan.outputs.is) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - name: hızlı çizici (Mesa lavapipe; Chrome'un SwiftShader'ı ~4 kat yavaş)
+        run: |
+          # paket sunucusu bazen dakikalarca takılır: indirmeyi süreyle sınırla, tekrar dene
+          for i in 1 2 3 4; do sudo timeout 45 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only mesa-vulkan-drivers' >/dev/null && break; done
+          sudo apt-get install -y -qq mesa-vulkan-drivers >/dev/null
+          echo "VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)" >> $GITHUB_ENV
+          npm ci --silent
+      - name: çiz
+        run: |
+          s=${{ matrix.is.s }}; T=$((${{ needs.plan.outputs.n }}*2)); a=${{ matrix.is.p }}
+          node cek.mjs $s $((a*2)) $T & x=$!; node cek.mjs $s $((a*2+1)) $T & y=$!; wait $x; wait $y
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.is.s }}-${{ matrix.is.p }}", path: "out/${{ matrix.is.s }}", retention-days: 1, compression-level: 0}
+  birlestir:
+    needs: [plan, ciz]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {s: "${{ fromJson(needs.plan.outputs.s) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "${{ matrix.s }}-*", path: "out/${{ matrix.s }}", merge-multiple: true}
+      - run: |
+          s=${{ matrix.s }}; command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          n=$(ls out/$s | wc -l); son=$(ls out/$s | tail -1); [ $((10#${son%.jpg}+1)) = $n ] || { echo "eksik kare: $n / $son"; exit 1; }
+          ./sessiz.sh $s; git config user.name ornek3d; git config user.email actions@github.com; git add --sparse final/$s.mp4; git commit -qm "3D örnek: $s"
+          for i in $(seq 20); do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 8 + 2)); done; exit 1
