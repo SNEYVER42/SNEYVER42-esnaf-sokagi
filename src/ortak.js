@@ -5,7 +5,11 @@ import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {GTAOPass} from 'three/addons/postprocessing/GTAOPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
-export {T};
+export{T};import{EXRLoader}from'three/addons/loaders/EXRLoader.js';
+// yumuşak gölge: 24 noktalı Vogel diski (three'nin 9 noktalı kenarı sert kalıyor); yarıçap = light.shadow.radius (texel)
+{const k=T.ShaderChunk.shadowmap_pars_fragment,a=k.indexOf('#elif defined( SHADOWMAP_TYPE_PCF_SOFT )'),b=k.indexOf('#elif defined( SHADOWMAP_TYPE_VSM )');if(a<0||b<0)throw Error('gölge parçası bulunamadı');T.ShaderChunk.shadowmap_pars_fragment=k.slice(0,a)+`#elif defined( SHADOWMAP_TYPE_PCF_SOFT )
+ vec2 tx=vec2(1.)/shadowMapSize;float ig=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.2831853;shadow=0.;for(int i=0;i<24;i++){float r=sqrt((float(i)+.5)/24.)*max(shadowRadius,1.);float th=float(i)*2.39996323+ig;shadow+=texture2DCompare(shadowMap,shadowCoord.xy+vec2(cos(th),sin(th))*r*tx,shadowCoord.z);}shadow/=24.;
+ `+k.slice(b)}
 // W,H: yerleşim birimi (yazı konumları); K: gerçek çizim ölçeği (4/3 → 1440x2560)
 const _q=new URLSearchParams(location.search);export const W=+_q.get('w')||1080,H=+_q.get('h')||1920,K=+_q.get('k')||4/3,V=(x,y,z)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},lerp=(a,b,u)=>a+(b-a)*u;
 export const rng=s=>()=>(s=(s*16807)%2147483647)/2147483647;
@@ -46,3 +50,6 @@ export const baslik=(a,b,t,{c='#ffe7b0',z=92,y=250}={})=>{const s=ss(.15,.6,t);y
 export const kapan=(t,S)=>{const k=Math.max(1-ss(0,.3,t),ss(S-.35,S,t));if(k>0){g2.fillStyle=`rgba(0,0,0,${k})`;g2.fillRect(0,0,W,H)}};
 export const geri=u=>{u=cl(u);return u<=0?0:1+2.2*Math.pow(u-1,3)+1.2*Math.pow(u-1,2)}; // yaylı belirme
 export const gok=(sc,L)=>{sc.background=cv(16,512,(c,w,h)=>{const g=c.createLinearGradient(0,0,0,h);L.forEach(a=>g.addColorStop(...a));c.fillStyle=g;c.fillRect(0,0,w,h)})};
+
+// gerçek ortam ışığı: @pmndrs/assets (CC0), ad = apartment, sunset, night, park...
+export const ortam=async(ren,ad)=>{const u=(await import(`../node_modules/@pmndrs/assets/hdri/${ad}.exr.js`)).default,t=await new EXRLoader().loadAsync(u);t.mapping=T.EquirectangularReflectionMapping;const g=new T.PMREMGenerator(ren),e=g.fromEquirectangular(t).texture;t.dispose();return e};

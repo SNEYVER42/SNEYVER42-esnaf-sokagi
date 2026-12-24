@@ -11,8 +11,10 @@
   "license": "ISC",
   "dependencies": {
     "@fontsource/patrick-hand": "^5.3.1",
+    "@pmndrs/assets": "^1.7.0",
     "puppeteer-core": "^26.3.0",
     "three": "^0.170.0",
+    "three-mesh-bvh": "^0.7.8",
     "topojson-client": "^3.1.0",
     "world-atlas": "^2.0.2"
   }
