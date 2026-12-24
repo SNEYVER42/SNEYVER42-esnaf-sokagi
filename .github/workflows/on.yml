@@ -1,0 +1,15 @@
+name: tesbih3d-on
+on: {push: {branches: [tesbih-3d-on], paths-ignore: ['final/**']}}
+permissions: {contents: write, actions: read}
+jobs:
+  on:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "k-*", path: bl, run-id: 51576519996, github-token: "${{ github.token }}"}
+      - run: |
+          pip install -q pillow; command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          python3 on.py; mkdir -p final
+          ffmpeg -y -loglevel error -framerate 30 -i out/%04d.png -vf "scale=out_range=tv:out_color_matrix=bt709,format=yuv420p" -c:v libx264 -crf 19 -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -movflags +faststart final/on.mp4
+          git config user.name tesbih3d; git config user.email actions@github.com; git add final; git commit -qm "on izleme"; git push
