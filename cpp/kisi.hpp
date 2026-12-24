@@ -75,7 +75,7 @@ struct Kisi{
   if(!e)B.egg(m,{0,.77f,.01f},{.262f+g.gobek*.03f,.13f,.205f+g.gobek*.05f},c,{},36);
   for(int i:{0,1}){const V*q=o.bac[i];float r0=e?.072f:g.etek?.135f:.122f,r1=e?.06f:g.etek?.118f:.102f,r2=e?.05f:.088f;V a=mix(q[0],q[1],.7f),b=mix(q[1],q[2],.3f);
    YR.loft(m,26,[&](float u){if(u<.38f)return mix(q[0],a,u/.38f);if(u>.62f)return mix(b,q[2],(u-.62f)/.38f);return bez(a,q[1],b,(u-.38f)/.24f);},[&](float u){return gray(u<.5f?mix(r0,r1,u*2):mix(r1,r2,u*2-1));},c,20);
-   if(!e){YR.egg(m,q[0],gray(r0),c);V T=norm(q[2]-q[1]);d.ring(m,YR.P(q[2]),YR.a*orient(T),(r2-.012f)*YR.k,.02f*YR.k,c*.92f,24,8);}
+   if(!e){YR.egg(m,q[0],gray(r0),c);YR.egg(DUZ,q[2],gray(r2*.93f),rgb(0xf6e8cf));V T=norm(q[2]-q[1]);d.ring(m,YR.P(q[2]),YR.a*orient(T),(r2-.012f)*YR.k,.02f*YR.k,c*.92f,24,8);}
    if(o.ayV[i]<.5f){V T=norm(q[2]-q[1]);YR.egg(DUZ,q[2]+T*.03f,{.07f,.062f,.075f},rgb(0xf6e8cf));continue;}V r=o.ayR[i];G f=YR.alt(o.ayP[i],rx(r.x)*ry(r.y)*rz(r.z));
    f.tup(DUZ,6,[&](float u){return V{0,.05f+.11f*u,-.03f};},rgb(0xf6e8cf),.056f,.052f,14);f.egg(DUZ,{0,.055f,.06f},{.066f,.052f,.115f},rgb(0xf6e8cf));if(o.ayV[i]>1.5f){f.egg(DUZ,{0,.05f,.135f},{.058f,.045f,.05f},g.ayak);continue;}
    f.egg(MATTE,{0,.066f,.088f},{.088f,.068f,.116f},g.ayak,{},30);f.egg(MATTE,{0,.02f,.035f},{.09f,.024f,.17f},g.ayak*.45f,{},30);f.egg(GLAZE,{0,.128f,.105f},{.03f,.014f,.02f},g.ayak*1.35f);
@@ -93,7 +93,7 @@ struct Kisi{
  V yuzN;V yuzey(float x,float y){V q{0,0,1};for(int i=0;i<26;i++){V p=kafa(q);q.x+=(x-p.x)*2.4f;q.y+=(y-p.y)*2.4f;float l=sqrtf(q.x*q.x+q.y*q.y);if(l>.97f){q.x*=.97f/l;q.y*=.97f/l;}q.z=sqrtf(max(.0001f,1-q.x*q.x-q.y*q.y));}
   V p=kafa(q),t=norm(cross(q,Y)),b=cross(t,q);yuzN=norm(cross(kafa(norm(q+t*.03f))-p,kafa(norm(q+b*.03f))-p));if(yuzN.z<0)yuzN=-yuzN;return p;}
  void goz(V c,float w,float h,float dz,V bak,float kap_,float egim,V kir,float bb){ // cpp-3d-styles ballEye uyarlaması
-  G e=K.alt(c,rz(egim));V radii{w,h,dz};M sight=orient(rz(-egim)*bak);auto y=[&](float x,float v){float q=sqrtf(max(0.f,1-x*x));return q*mix(mix(-.88f+.12f*max(0.f,o.gul),.10f,kap_),mix(.93f,.095f,kap_),v);};auto gl=[&](float x,float b){return V{x,b,sqrtf(max(.00001f,1-x*x-b*b))};};
+  G e=K.alt(c,rz(egim));V radii{w,h,dz};M sight=orient(rz(-egim)*bak);auto y=[&](float x,float v){float q=sqrtf(max(0.f,1-x*x));return q*mix(mix((g.tip==0?-.86f:-.74f)+.16f*max(0.f,o.gul),.10f,kap_),mix(.93f,.095f,kap_),v);};auto gl=[&](float x,float b){return V{x,b,sqrtf(max(.00001f,1-x*x-b*b))};};
   if(kap_<.96f)e.yama(EYE,44,28,[&](float u,float v){float x=2*u-1;V n=gl(x,y(x,v)),q=sight.inv(n);q.x/=bb;q.y/=bb*w/h*.98f;return Vertex{radii*n,{u,v,0},q,norm(V{n.x/w,n.y/h,n.z/dz})};});
   V sk=mix(g.ten,g.tip==0?rgb(0xe8794c):rgb(0xe88a68),.35f);
   for(int k:{0,1}){e.yama(SKIN,44,14,[&](float u,float v){float x=2*u-1,b=mix(y(x,k),(k?1:-1)*sqrtf(max(0.f,1-x*x)),v);V n=gl(x,b),p=n*radii*(1.02f+.08f*sinf(pi*v));return Vertex{p,sk*(.95f+.05f*v),p};});
@@ -111,7 +111,7 @@ struct Kisi{
    goz({k*ex,ey,ez},ew,eh*genis,.052f,bak,kp,k*(.05f+.35f*o.kiz*-1*.8f),kirp,ad?.52f:.6f);
    if(g.tip==1)for(int j=0;j<3;j++){float a=.42f+.2f*j,q=(1-kp);V p{k*(ex+ew*cosf(a)*1.0f),ey+eh*genis*(sinf(a)*.93f*q+.03f),ez+.03f-.014f*(2-j)};K.loft(INK,8,[&](float u){return p+V{k*(.022f+.004f*j),.016f+.004f*j,-.004f}*u+V{0,.007f,0}*(u*u);},[&](float u){return gray(.0052f*(1-u)+.0006f);},kirp,7);}
    // kaş
-   float ky=ey+eh*genis+(ad?.036f:.026f)+.030f*o.kas,kal=ad?.0185f:co?.0115f:.0088f;auto kas=[&](float u){float x=(ad?.014f:.028f)+(ad?.128f:.112f)*u;float y=ky+.017f*sinf(pi*u)-.012f*u*u+(.5f-u)*(.075f*o.kiz)-(ad?.010f*(1-u):0);V p=yuzey(k*x,min(y,ad?.53f:.555f));return p+yuzN*(kal*.55f+.002f);};
+   float ky=ey+eh*genis+(ad?.044f:.026f)+.026f*o.kas,kal=ad?.0165f:co?.0115f:.0088f;auto kas=[&](float u){float x=(ad?.027f:.028f)+(ad?.116f:.112f)*u;float y=ky+.017f*sinf(pi*u)-.012f*u*u+(.5f-u)*(.075f*o.kiz)-(ad?.010f*(1-u):0);V p=yuzey(k*x,min(y,ad?.53f:.555f));return p+yuzN*(kal*.55f+.002f);};
    if(!g.ortulu||true)K.loft(HAIR,20,kas,[&](float u){return V{kal*1.25f,kal*.8f,0}*(powf(max(.001f,1-u),.35f)*(.72f+.4f*sinf(pi*u)));},g.kas,12);}
   // burun
   float bn=g.burun;if(ad)K.loft(SKIN,30,[&](float u){V z=yuzey(0,.375f);float f=z.z-.147f;return bez(V{0,.376f,.140f+f},V{0,.318f,.232f+f},V{0,.274f,.276f+f},V{0,.250f,.256f+f},u);},[&](float u){float r=(.026f+.031f*u)*powf(max(.0001f,1-pow4(u)),.41f)*bn;return V{r,r*.78f,0};},mix(ten,yan,.62f),20);
@@ -127,11 +127,11 @@ struct Kisi{
   if(o.ag>.06f){K.yama(AGIZ,34,18,[&](float u,float v){float t=2*u-1,x=w*t,y=mix(altY(t),ust(t),v);V c=rgb(0x4a0d1c);if(v>.7f-.1f*o.ag&&o.ag>.14f)c=rgb(0xfff6e4);else if(v<.36f)c=mix(rgb(0xe8605c),rgb(0xb83a46),s(.05f,.36f,v));V p=P(x,y,.004f);return Vertex{p,c,{t,v,0}};});
    for(int k:{0,1})K.loft(SKIN,26,[&](float u){float t=sinf((u-.5f)*pi);return P(w*t,k?ust(t):altY(t),.004f);},[&](float u){return gray((ad?.0085f:.0095f)*(.55f+.45f*sinf(pi*u)));},mix(ten,DUDAK,g.tip==1?.72f:.42f),9);
   }else{K.loft(INK,26,[&](float u){float t=2*u-1;return P(w*t,ust(t)-.004f*(1-t*t),.003f);},[&](float u){return gray(.0052f*powf(max(.001f,sinf(pi*u)),.4f)+.0006f);},rgb(0x6a1f28),8);
-   K.loft(SKIN,18,[&](float u){float t=2*u-1;return P(w*.62f*t,ust(t*.5f)-.017f,.001f);},[&](float u){return V{.011f,.009f,0}*sqrtf(max(.001f,sinf(pi*u)));},mix(ten,DUDAK,g.tip==1?.65f:.32f),10);}
+   if(!ad)K.loft(SKIN,18,[&](float u){float t=2*u-1;return P(w*.62f*t,ust(t*.5f)-.017f,.001f);},[&](float u){return V{.011f,.009f,0}*sqrtf(max(.001f,sinf(pi*u)));},mix(ten,DUDAK,g.tip==1?.65f:.32f),10);}
  }
  // yüz açıklığı olan başlık: örtü ya da saç
  template<class F>void baslik(int m,V o_,V r,F ac,V col,float dud,V uvs,float p2,int nu=96,int nv=44,float dalga=0){
-  K.yama(m,nu,nv,[&](float u,float v){float a=u*tau,t0=ac(a),t=mix(t0,pi,v);V q{sinf(t)*sinf(a),sinf(t)*cosf(a),cosf(t)};float l=1+dud*bell(v/.045f)+dalga*sinf(a*23+t*3)*s(0,.2f,v)*s(1,.7f,v);return Vertex{o_+q*r*l,col,V{a*uvs.x,t*uvs.y,p2}};},true);}
+  K.yama(m,nu,nv,[&](float u,float v){float a=u*tau,t0=ac(a),t=mix(t0,pi,v);V q{sinf(t)*sinf(a),sinf(t)*cosf(a),cosf(t)};float l=1+dud*bell(v/.045f)+dalga*sinf(a*23+t*3)*s(0,.2f,v)*s(.85f,.35f,v);V w=q*r;return Vertex{o_+q*r*l,col,V{atan2f(w.x,w.z)*.31f,w.y*1.05f+.12f*bell(w.x/.1f)*0,p2}};},true);}
  void sacCiz(){
   V c=g.sac;
   if(g.ortulu){float p2=uvp(g.ortu2);auto ac=[](float a){float cs=cosf(a),sn=sinf(a);return 1/sqrtf(sq(sn/.735f)+sq(cs/(cs>0?.80f:.93f)));};

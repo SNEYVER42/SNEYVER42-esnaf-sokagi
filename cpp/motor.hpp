@@ -210,6 +210,7 @@ struct Stage{
          float z=a.z+u*g.z+v*j.z;
          int i=y*ww+x;
          if(f.m==DANTEL){const Vertex&A=verts[f.a],&B=verts[f.b],&C=verts[f.c];V q=A.uv*(1-u-v)+B.uv*u+C.uv*v;if constexpr(!sh)q=A.uv*(1-u*b.z/z-v*c.z/z)+B.uv*(u*b.z/z)+C.uv*(v*c.z/z);if(!delik(q.x,q.y))continue;}
+         if constexpr(!sh)if(f.m==BUHAR&&((x+y)&1||hash32(i)%5<2))continue; // yarı saydam buhar
          if constexpr(sh){shadow[i]=max(z,shadow[i]);}
          else if(z>samples[i].w){samples[i]={z,u*b.z/z,v*c.z/z,k};}
        }

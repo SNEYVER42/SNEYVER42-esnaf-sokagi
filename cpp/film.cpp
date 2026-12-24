@@ -53,9 +53,9 @@ V Stage::material(int m,V p,V n,V eye,V col,V uv,int x,int y,float z){
  float sh=shade(p,n),o=ao(x,y,n,z),nl=dot(n,lamp),gloss=.36f,spec=12;V extra{},wrap{};V peach{1,.83f,.62f};
  auto P2=[&]{return pal[int(uv.z+.5f)&63];};
  switch(m){
- case EYE:{float strip=s(.13f,.03f,len2(refl-norm(V{-.55f,.55f,1}*1.f)));V R=cam.axes.inv(refl);strip=s(.10f,.032f,len2(R-norm(V{-.42f,.45f,1})));float orb=s(.02f,.006f,len2(R-norm(V{.40f,-.25f,1})));float r=sqrtf(uv.x*uv.x+uv.y*uv.y);V c;if(uv.z==0&&uv.x==0&&uv.y==0)c=rgb(0xfff6e2);
+ case EYE:{float strip=s(.13f,.03f,len2(refl-norm(V{-.55f,.55f,1}*1.f)));V R=cam.axes.inv(refl);strip=s(.034f,.014f,len2(R-norm(V{-.50f,.55f,1})));float orb=s(.010f,.004f,len2(R-norm(V{.45f,-.35f,1})));float r=sqrtf(uv.x*uv.x+uv.y*uv.y);V c;if(uv.z==0&&uv.x==0&&uv.y==0)c=rgb(0xfff6e2);
    float mask=s(1.f,.94f,r)*s(-.05f,.4f,uv.z);V ir=mix(rgb(0x6a2c14),rgb(0xe09038),s(.55f,-.75f,uv.y));ir=ir*(.95f+.08f*sinf(atan2f(uv.y,uv.x)*31))*(1-.55f*s(.8f,1,r));ir=mix(ir,rgb(0x180c14),s(.62f,.54f,r));c=mix(mix(rgb(0xfffbf0),rgb(0xf0b096),.5f*pow4(abs(col.x-.5f)*2)),ir,mask);
-   float g=1-.34f*s(.6f,1,col.y);return c*(g*(.62f+.26f*sh+.12f*o)*(mod_=="gece"?.86f:1.f))+V{250,246,236}*(strip*.95f+.45f*orb);}
+   float g=1-.34f*s(.6f,1,col.y);return c*(g*(.62f+.26f*sh+.12f*o)*(mod_=="gece"?.86f:1.f))+V{250,246,236}*(strip*.95f+.35f*orb);}
  case AGIZ:return col*(.72f+.28f*o);
  case SKIN:{float por=noise(uv*139);col=col*(1+.014f*por);wrap=V{.26f,.075f,.03f}*sat(.72f-nl)+V{.06f,.07f,.09f}*fres;extra=V{52,17,8}*fres;spec=17;gloss=.42f;break;}
  case HAIR:{float st=sinf(uv.x*170+uv.y*92+uv.z*60+noise(uv*30)*3.2f);col=col*(1+.07f*st);extra=(col*.35f+V{20,10,9})*(.25f+.8f*fres)*s(.2f,.8f,refl.y);spec=15;gloss=.3f;break;}

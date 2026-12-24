@@ -190,7 +190,7 @@ export function kare(t){const q=t;let C,ek='kapali',en=0,ge=1.2;o_gol=0;
  else if(t<41.12){ // 40 çift ayakkabı
   dis('gece');for(const m of[ay1])m.visible=true;PEL.position.set(X0-1.3,1.9,1.6);PEL.intensity=6;C=[[38.98,[X0-1.7,1.05,4.4],[X0-1.5,.2,1.9],36],[41.12,[X0-1.35,2.3,5.4],[X0-1.45,.45,1.2],37]]}
  else if(t<43.2){ // maç başladı
-  ic(2.4,.55);KOL.visible=true;ek='mac';en=.05;kalabalik(t,0);SEN.poz(-.12,0,-1.1,PI,t,{otur:2,yalin:1});ge=1;C=[[41.12,[.12,3.05,5.9],[.03,.95,-1.3],38],[43.2,[.1,2.8,4.9],[.03,1.0,-1.5],38]]}
+  ic(2.4,.55);KOL.visible=true;ek='mac';en=.05;kalabalik(t,0);SEN.poz(-.12,0,-1.1,PI,t,{otur:2,yalin:1});ge=1;C=[[41.12,[.12,2.75,5.7],[.03,1.12,-1.3],37],[43.2,[.1,2.55,4.75],[.03,1.16,-1.5],36]]}
  else if(t<44.22){ // baban çatıda
   dis('gece');antT(.8);cati(t,{ry:.6,p:{yat:Math.sin(t*34)*.008,goz:.35,by:.2,kas:-.2,kiz:.25,kx:.02}});karga(X0-2.05,5.23,RZ,.9,t);C=[[43.2,[X0+.9,5.4,6.6],[X0+.15,5.75,RZ],37],[44.22,[X0+.85,5.4,6.0],[X0+.15,5.8,RZ],37]]}
  else if(t<45.38){ // bağırış
