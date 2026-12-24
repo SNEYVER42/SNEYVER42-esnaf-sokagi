@@ -58,7 +58,7 @@ void s4(F&f){stil=KIL;gece(f);gece_=false;f.gun=norm(V{-.5f,.8f,.5f});IS={{.62f,
  for(auto&r:TRR){for(int i=0;i<r[1];i++){auto&p=TRV[r[0]+i],&q=TRV[r[0]+(i+1)%r[1]];V A{p[0],0,-p[1]},B{q[0],0,-q[1]};int k=f.d.verts.size();V n=norm(cross(B-A,Y));for(V z:{A,B,B+Y*h,A+Y*h})f.d.verts.push_back({z,R_(9a2a2a),{},n});f.d.faces.push_back({k,k+1,k+2,MATTE});f.d.faces.push_back({k,k+2,k+3,MATTE});f.d.bar(ISIK,A+Y*h,B+Y*h,.0085f,R_(ffd98a),5);}}
  int n=0;for(auto&q:TRS){int i=n++;float g=sek((f.t-.15f-.9f*rnd(i+4)-.25f*(q[0]+2.2f)/2)/.5f);if(g<=0)continue;V p{q[0],h,-q[1]};int m=2+int(3.99f*rnd(i+40));for(int j=0;j<m;j++)para(f.d,p+Y*(.014f+.021f*j)*g,rx(pi/2),.036f,j%2?R_(ffce48):R_(ffb21e),14);f.d.ell(ISIK,p+Y*(.021f*m+.045f)*g,gray(.012f*g),{330,270,150},{},8);if(i%5==0){float hh=.35f+.75f*rnd(i+8);f.d.bar(ISIK,p+Y*.15f,p+Y*(.15f+hh*g),.0035f,R_(d89a38),4,.0008f);}if(i%14==0)isik(f,p+Y*.18f,V{.95f,.68f,.28f}*g,.30f);}
  for(int i=0;i<14;i++){float z=frac(rnd(i)+f.T*.35f);auto&q=TRS[i*4];paraD(f.d,{q[0],h+3.4f*(1-z),-q[1]},ry(f.T*4+i)*rx(f.T*3+i),.05f);}
- f.kam({.30f-.5f*f.u,6.2f,6.9f},{.06f,.55f,.0f},54,{0,.2f,0},8,-.10f);f.ge=7.5f;f.or_={0,.6f,0};
+ f.kam({.30f-.5f*f.u,8.3f,4.6f},{.06f,.30f,-.05f},54,{0,.2f,0},8,-.10f);f.ge=7.5f;f.or_={0,.6f,0};
  f.not_(NOT("@÷ 6.856.151"),.5f,.150f,.92f*sek(f.t/.5f));f.not_(NOT("$asgari ücretli"),.5f,.232f,1.05f,s(.2f,.5f,f.t));}
 // ---- 5: 32 mekanik sokak
 void ev(const G&g,F&f,int k,float w){const V dv[]={R_(fff4de),R_(ffd9a0),R_(f6e8d0)};for(int j=0;j<3;j++){float y=.62f+1.2f*j;rk(g,SIVA,{0,y,0},{w,.60f,.42f},.02f,dv[(j+k)%3]*.98f);rk(g,MATTE,{0,y+.60f,.03f},{w+.04f,.035f,.46f},.02f,R_(2a5ac0));
@@ -84,7 +84,7 @@ void s6(F&f){stil=KIL;gece(f);gece_=false;f.gun=norm(V{-.6f,.9f,.8f});IS={{1.0f,
  int n=24;float t0=f.kt(6,1)-(f.T-f.t);for(int i=0;i<n;i++){float u=(f.t-t0+.35f-.045f*i)/.35f;if(u<=0)continue;float y=.12f+H+P1*(i+.5f)/n;float d_=(1-smooth(u))*1.8f;for(int q=0;q<4;q++){float x=(q%2?.27f:-.27f),z=(q/2?.27f:-.27f);f.d.solid(GLAZE,{x,y+d_-P1/n*.46f,z},{x,y+d_+P1/n*.46f,z},.262f,(i+q)%2?R_(ffc83a):R_(ffb020),-1,28);}}
  float g=s(t0+.6f,t0+1.3f,f.t);for(int i=0;i<0;i++){float z=frac(rnd(i)+f.T*.3f);paraD(f.d,{bipolar(i+9)*1.9f,5.6f*(1-z),-1.1f+.8f*bipolar(i+5)},ry(f.T*3+i)*rx(f.T*2+i),.07f);}
  isik(f,{0,5.2f,1.2f},V{1.3f,.9f,.3f}*(.3f+.7f*g),1.7f);isik(f,{-1.3f,1.2f,1.3f},{.3f,.5f,1.4f},1.2f);
- f.kam({2.1f-.7f*f.u,3.3f,9.2f},{.0f,3.15f,0},52,{0,2.6f,.5f},8);f.ge=8;f.or_={0,2.4f,0};
+ f.kam({2.1f-.7f*f.u,3.3f,9.2f},{.0f,3.05f,0},47,{0,2.6f,.5f},8);f.ge=8;f.or_={0,2.4f,0};
  auto q=f.ekr({0,.12f+H*.55f,.58f});f.not_(NOT("asgari ücret"),q.x,q.y-.046f,.66f,a);f.not_(NOT("@36.521"),q.x,q.y,.52f,a);auto p=f.ekr({0,.12f+H+P1*.5f,.56f});float pv=s(t0,t0+.3f,f.t);f.not_(NOT("+ fondan pay"),.192f,p.y-.030f,.70f,pv);f.not_(NOT("$@10.040"),.192f,p.y+.018f,.50f,pv);
  float tt=f.kt(6,8)-(f.T-f.t);const string sy[]={NOT("$@36.521 TL"),NOT("$@39.108 TL"),NOT("$@42.654 TL"),NOT("$@44.970 TL"),NOT("$@46.561 TL")};if(f.t>tt){int i=min(4,int((f.t-tt)/.09f));f.not_(sy[i],.5f,.150f,i<4?.95f:.95f+.06f*expf(-(f.t-tt-.36f)*7));f.not_(NOT("her ay eline geçerdi"),.5f,.230f,1.f,s(tt+.3f,tt+.6f,f.t));}}
 // ---- 7: 613 saat
@@ -123,7 +123,7 @@ void s8(F&f){stil=KIL;gece(f);gece_=false;f.gun=norm(V{-.8f,.75f,.35f});IS={{.50
  {G p=k.B;for(int q:{-1,1})p.egg(GLAZE,{q*.055f,1.40f,.165f},{.055f,.040f,.025f},KIR,rz(q*.3f),14);p.egg(GLAZE,{0,1.40f,.18f},gray(.022f),KIR*.8f);}
  f.kam({.25f-.15f*f.u,1.75f,4.3f-.25f*f.u},{.02f,1.86f,-.1f},49,{-.1f,1.6f,.1f},16,.03f);f.ge=5;f.or_={0,1.4f,0};
  {auto q=f.ekr(b.P({.10f*sinf(f.T*5)*(1-.4f*f.u)*2,.62f*ac+.09f,.01f}));f.not_(NOT("#BOŞ"),q.x,q.y,.44f,s(.5f,.7f,f.t));}
- if(f.T<f.kt(8,6)-.05f){f.not_(NOT("DAĞITILACAK PARA"),.5f,.120f,.95f*sek(f.t/.45f));f.not_(NOT("#@DEĞİL"),.5f,.195f,.85f*f.dan(8,5,0,.2f));}else{f.not_(NOT("$@455 BİN"),.5f,.140f,.88f*f.dan(8,6,-.05f,.2f));f.not_(NOT("yatırımcının birikimi"),.5f,.222f,.88f,f.dan(8,11));}}
+ if(f.T<f.kt(8,6)-.05f){f.not_(NOT("DAĞITILACAK PARA"),.5f,.120f,.95f*sek(f.t/.45f));f.not_(NOT("#@DEĞİL"),.5f,.195f,.85f*sek((f.t-.35f)/.35f));}else{f.not_(NOT("$@455 BİN"),.5f,.140f,.88f*f.dan(8,6,-.05f,.2f));f.not_(NOT("yatırımcının birikimi"),.5f,.222f,.88f,f.dan(8,11));}}
 // ---- 9: 38 demiryolu afişi
 void vagon(const G&g,V c,bool lok,int no){rk(g,GLAZE,{0,.42f,0},{.40f,.10f,.95f},.05f,R_(2a2a3a));if(lok){rk(g,GLAZE,{0,.86f,.05f},{.42f,.44f,.92f},.16f,c);rk(g,GLAZE,{0,1.0f,-.78f},{.34f,.17f,.10f},.05f,R_(20304a));g.egg(ISIK,{0,.66f,.98f},gray(.07f),{300,250,150});}else{for(int q:{-1,1}){rk(g,GLAZE,{q*.40f,.74f,0},{.035f,.28f,.93f},.02f,c);rk(g,GLAZE,{0,.74f,q*.90f},{.40f,.28f,.035f},.02f,c);}for(int q:{-1,1})rk(g,GLAZE,{q*.44f,.78f,0},{.012f,.05f,.93f},.008f,KR);for(int i=0;i<150;i++){float x=bipolar(i+no*300)*.33f,z=bipolar(i+no*300+7000)*.80f;float y=.92f+.24f*(1-sq(x/.36f))*(1-pow4(z/.86f))*rnd(i+3)+.05f;para(g.d,g.P({x,y,z}),g.a*rx(pi/2+.8f*bipolar(i+1))*ry(.8f*bipolar(i+2)),.105f*g.k,i%2?R_(ffce48):R_(ffb21e),14);}}
  for(int q:{-1,1})for(float z:{-.6f,.6f})g.d.solid(METAL,g.P({q*.36f,.22f,z}),g.P({q*.44f,.22f,z}),.19f*g.k,R_(3a3a4a),-1,20);}
