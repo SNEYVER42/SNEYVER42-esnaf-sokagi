@@ -1,0 +1,35 @@
+# on/uret-fon.txt: çizilecek film (fon). 19 makine x 4 parça → Release fon-uc
+name: fon-film
+on: {push: {branches: [fon-asgari], paths: [on/uret-fon.txt]}}
+permissions: {contents: write}
+concurrency: {group: fon-film, cancel-in-progress: true}
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - run: |
+          pip install -q imageio-ffmpeg pillow; mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          export RENK="eq=saturation=.88:contrast=1.02,noise=c0s=5:c0f=t"
+          on/derle.sh; python3 on/yazi.py fon
+          for k in 0 1 2 3; do echo fon $((${{ matrix.p }}*4+k)) 76; done | xargs -P 4 -L 1 on/parca.sh; ls -la parca
+      - uses: actions/upload-artifact@v4
+        with: {name: "f-${{ matrix.p }}", path: parca, retention-days: 3, compression-level: 0}
+  ekle:
+    needs: ciz
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "f-*", path: parca, merge-multiple: true}
+      - run: |
+          pip install -q numpy scipy imageio-ffmpeg; mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          on/ek.sh fon
+          gh release view fon-uc >/dev/null 2>&1 || gh release create fon-uc --target fon-asgari --title "Fon vurgunu: uc video" --notes "Taslak" --prerelease
+          gh release upload fon-uc out/fon.mp4 --clobber

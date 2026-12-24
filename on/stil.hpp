@@ -8,7 +8,7 @@
 #include <optional>
 #include <functional>
 enum Stil{CGI,NOIR,KAGIT,VINIL,KECE,ROMAN,MINYATUR,KIL,MAKET,TIG};
-int stil=CGI;float odakY=.52f,zaman=0;bool gece_=false;
+int stil=CGI;float kilB=1,altY=.765f;float odakY=.52f,zaman=0;bool gece_=false;
 struct Isik{V key,edge,sky,ground;float amb,fill;}IS;
 struct Gok{V ust,alt,bulut;float bk=.8f,yil=0;V gunes{};float gunR=0;}GK;V SIS;float sisB=9,sisK=0;float karart=0;
 #include "mercek.hpp"
@@ -57,7 +57,7 @@ V Stage::material(int m,V p,V n,V eye,V col,V uv,int x,int y,float z){
  if(stil==ROMAN){float L=sh*sat(nl*1.25f+.22f)*(.55f+.45f*o);for(auto&q:nokta){V l=q.p-p;L+=q.c.x*sat(dot(norm(l),n)+.2f)/(1+len2(l)/sq(q.r));}float a=(x+y)*.7071f,b=(x-y)*.7071f,k=rw/150.f;float r=sqrtf(sq(frac(a/k)-.5f)+sq(frac(b/k)-.5f));V kk=mix(gray(1),IS.key,.35f);V ac=col*kk*1.06f,ko=col*V{.60f,.52f,.74f}*kk;float nokta_=s(.045f,-.045f,r-.62f*s(.56f,.22f,L));V c=L>.56f?ac:mix(ac,ko,nokta_);if(L<.20f)c=ko;if((m==GLAZE||m==METAL||m==HAIR)&&pow16(sat(dot(norm(eye+lamp),n)))>.45f)c=mix(col,gray(255),.75f);return c;}
  if(stil==KECE){V q=uv*1.f+n*.02f;float a=lifN(p*1.3f),b=noise(p*9);col=col*(1+.17f*a+.07f*b);wrap+=gray(.12f);spec=0;extra=col*(.42f*fres+.10f*max(0.f,a))+V{14,13,12}*fres;n=norm(n+V{noise(p*70),noise(p*70+X*9),noise(p*70+Y*7)}*.22f);nl=dot(n,lamp);(void)q;}
  if(stil==TIG){V a=abs3(n);V w=p;if(m==SKIN||m==HAIR||m==ORGU||m==DUZ||m==MATTE||m==GLAZE||m==METAL||m==TUY)w=p;float U,Vv;if(a.y>a.x&&a.y>a.z){U=w.x;Vv=w.z;}else if(a.x>a.z){U=w.z;Vv=w.y;}else{U=w.x;Vv=w.y;}float k=min(.052f,max(.010f,z*.0062f));k=powf(2,floorf(log2f(k/.01f)*1+.5f))*.01f;float A=U/k,B=Vv/(k*.82f),f=frac(A)-.5f,g=frac(B+abs(f)*1.15f)-.5f;float h=1-sq(g*2)*.85f-sq(abs(f)*2-.5f)*.75f;float tw=sinf((g+f*.6f)*28)*.05f,gu=s(.05f,.30f,view)*s(26,12,z);col=col*mix(.95f,.70f+.42f*h+tw,gu);f*=gu;g*=gu;spec=0;extra=col*(.34f*fres);n=norm(n+cam.axes.x*(f*.35f)+Y*(g*.3f));nl=dot(n,lamp);wrap+=gray(.08f);}
- if(stil==KIL){float kare=floorf(zaman*12+.001f);V q=p+V{rnd(int(kare))*.004f,0,0};V b{noise(q*7+X*kare*.03f),noise(q*7+Y*5),noise(q*7+Z*9)};float iz=noise(q*3.1f+gray(4));float ri=iz>.18f?sinf((len(V{q.x,q.y*.8f,q.z}-V{floorf(q.x*3)/3,floorf(q.y*3)/3,0}))*520)*.10f*s(.18f,.4f,iz):0;n=norm(n+b*.20f+gray(ri));nl=dot(n,lamp);col=col*(1+.05f*noise(q*11)+.03f*noise(q*46));spec=20;gloss=.05f;fres*=.5f;}
+ if(stil==KIL){float kare=floorf(zaman*12*kilB+.001f);V q=p+V{rnd(int(kare))*.004f,0,0};V b{noise(q*7+X*kare*.03f),noise(q*7+Y*5),noise(q*7+Z*9)};float iz=noise(q*3.1f+gray(4));float ri=iz>.18f?sinf((len(V{q.x,q.y*.8f,q.z}-V{floorf(q.x*3)/3,floorf(q.y*3)/3,0}))*520)*.10f*s(.18f,.4f,iz):0;n=norm(n+b*.20f+gray(ri));nl=dot(n,lamp);col=col*(1+.05f*noise(q*11)+.03f*noise(q*46));spec=20;gloss=.05f;fres*=.5f;}
  V bounce=mix(IS.ground,IS.sky,mid)*(IS.amb/177.f)+gray(IS.fill*sat(.25f+.75f*view));float shine=pow16(sat(dot(norm(eye+lamp),n)));shine*=mix(1.f,pow8(shine),gloss);float back=sq(sat(dot(n,norm(cam.axes*V{.62f,.75f,-.55f}))));
  V light=(bounce+wrap)*o*o+IS.key*(sh*sat((nl+.18f)/1.18f)*(.38f+.62f*o))+IS.edge*((.07f+.93f*fres)*back*o);
  for(auto&q:nokta){V l=q.p-p;float r2=len2(l),nn=dot(n,l)/sqrtf(r2+1e-6f);light+=q.c*(sat((nn+.25f)/1.25f)*o/(1+r2/sq(q.r)));}

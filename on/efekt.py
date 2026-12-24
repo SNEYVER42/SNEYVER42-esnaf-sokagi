@@ -55,4 +55,14 @@ def e_masa():
     q=B+A.AKT
     while q<D-.12:bas(q,.040+.012*min(1,(q-B-A.AKT)/2),4);q+=.055
     ding(B+25.62,1318,.030,1.6)
+def e_fon():
+    ek(0,nr(f(g(D),70,300)),.008);kagit(.2,.6,.06);[ding(.45+i*.09,1700+90*(i%4),.010,.5) for i in range(7)];tok(at(0,6),420,.05,30,.15)
+    ek(at(1)-.2,nr(f(g(at(3)-at(1)+.1),90,900))*np.sin(np.linspace(0,np.pi,int((at(3)-at(1)+.1)*SR)))**.5,.05);kut(at(1,1),.16);[ding(q,r.uniform(1500,2600),.007,.35) for q in np.arange(at(1)-.1,at(3)-.3,.085)]
+    kagit(at(3)-.1,.4,.05);gicir(at(3)+.4,.4,.012,260);[tok(q,260,.035,40,.12) for q in np.arange(at(3)+.35,at(4)-.3,.36)];[tok(at(3)+.5+.045*4.9*i+.3,900+30*i,.035,50,.12) for i in range(12)];ding(at(3,8),1200,.02)
+    vis(at(4)-.15,.4,.05,400,2200);[tok(at(4)+.15+i*.032+r.uniform(0,.02),r.uniform(1300,2300),.014,80,.06) for i in range(55)];tok(at(4,1),180,.09)
+    kus(at(5)-.1,at(6)-.3,.012);ugul(at(5)-.1,at(6)-.1,.014);adim(at(5),at(6)-.2,2.4,.035);gicir(at(5)+.2,.9,.018,240);kut(at(5,6),.12)
+    tok(at(6),130,.12);[tok(at(6,1)+.12+i*.045,1000+22*i,.04,45,.12) for i in range(24)];[tok(at(6,8)+i*.09,700+80*i,.04,50,.1) for i in range(4)];ding(at(6,8)+.4,1318,.035,1.5);kut(at(6,8)+.38,.12)
+    [tok(at(7)-.1+i*.25,2200 if i%2 else 1800,.035,80,.06) for i in range(int((at(8)-at(7))/.25))];ding(at(7),784,.02,1.8)
+    ruzgar(at(8)-.1,at(9)-.2,.02,120,500);gicir(at(8)+.1,.6,.035,210);ek(at(8)+.55,nr(f(osc(np.linspace(320,900,int(.35*SR))+60*np.sin(T(.35)*70),.35),200,3000))*np.exp(-T(.35)*7),.04);kut(at(8,5),.16);tok(at(8,6),150,.08)
+    ruzgar(at(9)-.1,D,.022,200,900);[tok(q,150,.05,30,.2) for q in np.arange(at(9)+.1,D-.5,.34)];[tok(q+.09,140,.04,30,.2) for q in np.arange(at(9)+.1,D-.5,.34)];ding(at(9)+.3,466,.022,1.6);ding(at(9)+.3,587,.018,1.6)
 EF={k[2:]:v for k,v in dict(globals()).items() if k.startswith('e_')}

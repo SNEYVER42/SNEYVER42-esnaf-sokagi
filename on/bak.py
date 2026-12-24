@@ -14,4 +14,4 @@ S=min(8,len(K));im=Image.new('RGB',(S*W,-(-len(K)//S)*H))
 for i,b in enumerate(B):
     if len(b.stdout)==W*H*3:
         p=Image.frombytes('RGB',(W,H),b.stdout);ImageDraw.Draw(p).text((4,4),f'{K[i]}/{f[i]}',fill=(255,0,0));im.paste(p,(i%S*W,i//S*H))
-im.save(f'/tmp/b_{ad}.jpg',quality=88);print(n,len(c)-1,c)
+S and im.save(f'/tmp/b_{ad}.jpg',quality=88);print(n,len(c)-1,c)
