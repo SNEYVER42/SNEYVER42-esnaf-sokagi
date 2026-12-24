@@ -5,7 +5,7 @@ import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
 export {T};
-export const W=1080,H=1920,V=(x,y,z)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},lerp=(a,b,u)=>a+(b-a)*u;
+const _q=new URLSearchParams(location.search);export const W=+_q.get('w')||1080,H=+_q.get('h')||1920,V=(x,y,z)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},lerp=(a,b,u)=>a+(b-a)*u;
 export const rng=s=>()=>(s=(s*16807)%2147483647)/2147483647;
 export const hash=(x,y)=>{const s=Math.sin(x*127.1+y*311.7)*43758.5453;return s-Math.floor(s)};
 export const noise=(x,y)=>{const i=Math.floor(x),j=Math.floor(y),f=x-i,g=y-j,u=f*f*(3-2*f),v=g*g*(3-2*g);return lerp(lerp(hash(i,j),hash(i+1,j),u),lerp(hash(i,j+1),hash(i+1,j+1),u),v)};
@@ -31,7 +31,12 @@ await document.fonts.add(await new FontFace('F','url(Montserrat.ttf)',{weight:'1
 export const yaz=(s,x,y,z,{a=1,c='#fff',w=800,ara=0,hiza='center',kon='rgba(0,0,0,.55)'}={})=>{if(a<=0)return;g2.save();g2.globalAlpha=a;g2.font=`${w} ${z}px F`;g2.letterSpacing=ara+'px';g2.textAlign=hiza;g2.textBaseline='middle';g2.lineJoin='round';g2.lineWidth=z*.2;g2.strokeStyle=kon;g2.strokeText(s,x,y);g2.fillStyle=c;g2.fillText(s,x,y);g2.restore()};
 export const etiket=(s,p,cam,a,{c='#ffe7b0',z=40,dy=-60}={})=>{if(a<=0)return;const v=p.clone().project(cam);if(v.z>1)return;const x=(v.x+1)/2*W,y=(1-v.y)/2*H;if(x<90||x>W-90)a*=.0;g2.save();g2.globalAlpha=a*.8;g2.strokeStyle=c;g2.lineWidth=3;g2.beginPath();g2.moveTo(x,y);g2.lineTo(x,y+dy+z*.6);g2.stroke();g2.restore();yaz(s,x,y+dy,z,{a,c})};
 export const io=(t,a,b,d=.35)=>ss(a,a+d,t)*(1-ss(b-d,b,t));
-export const bas=(E,alt)=>{E.comp.render();g2.globalAlpha=1;g2.drawImage(E.ren.domElement,0,0);if(alt){const v=g2.createLinearGradient(0,1300,0,H);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,`rgba(0,0,0,${alt})`);g2.fillStyle=v;g2.fillRect(0,1300,W,H-1300)}};
+export const bas=(E,alt)=>{E.comp.render();g2.globalAlpha=1;g2.drawImage(E.ren.domElement,0,0);if(alt){const v=g2.createLinearGradient(0,H*.68,0,H);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,`rgba(0,0,0,${alt})`);g2.fillStyle=v;g2.fillRect(0,H*.68,W,H*.32)}};
 export const ver=()=>o.toDataURL('image/jpeg',.94);
 // altyazı: [{t, kel:[{text,start,end}]}], 3'er kelime
 export const altyazi=(S,t,y=1560)=>{for(const{t:b,kel,c='#fff'}of S){const k=kel.filter(x=>x.text[0]!='[');for(let i=0,s=0;i<k.length;i+=s){s=1;while(s<3&&i+s<k.length&&!/[.,!?]$/.test(k[i+s-1].text))s++;const g=k.slice(i,i+s),n=k[i+s],a=b+g[0].start,z=n?b+n.start:b+g.at(-1).end+.25;if(t>=a&&t<z)yaz(g.map(x=>x.text).join(' '),W/2,y,60,{c,a:ss(a,a+.08,t)})}}};
+export{RoundedBoxGeometry as RB}from'three/addons/geometries/RoundedBoxGeometry.js';
+export const baslik=(a,b,t,{c='#ffe7b0',z=92,y=250}={})=>{const s=ss(.15,.6,t);yaz(a,W/2,y,z,{a:s,c,w:900});if(b)yaz(b,W/2,y+92,42,{a:ss(.4,.9,t),w:600})};
+export const kapan=(t,S)=>{const k=Math.max(1-ss(0,.3,t),ss(S-.35,S,t));if(k>0){g2.fillStyle=`rgba(0,0,0,${k})`;g2.fillRect(0,0,W,H)}};
+export const geri=u=>{u=cl(u);return u<=0?0:1+2.2*Math.pow(u-1,3)+1.2*Math.pow(u-1,2)}; // yaylı belirme
+export const gok=(sc,L)=>{sc.background=cv(16,512,(c,w,h)=>{const g=c.createLinearGradient(0,0,0,h);L.forEach(a=>g.addColorStop(...a));c.fillStyle=g;c.fillRect(0,0,w,h)})};
