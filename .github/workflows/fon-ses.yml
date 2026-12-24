@@ -1,0 +1,12 @@
+name: fon-ses
+on: {push: {branches: [fon-asgari], paths: ["on/ses/*.json"]}}
+permissions: {contents: write}
+jobs:
+  al:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - run: |
+          for k in masa fon kupur; do curl -sfL -o on/ses/$k.mp3 "$(jq -r .url on/ses/$k.json)"; ls -la on/ses/$k.mp3; done
+          git config user.name on; git config user.email actions@github.com; git add on/ses; git diff --cached --quiet || git commit -qm "Fon videoları: sesler"; git pull -q --rebase; git push -q
