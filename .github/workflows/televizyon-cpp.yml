@@ -1,0 +1,46 @@
+# uret_tvcpp.txt değişince: 12 makine hareket verisini çıkarır, C++ motoru çizer, son iş ekler ve sesi koyar
+name: televizyon-cpp
+on: {push: {branches: [zincir-televizyon-cpp], paths: [uret_tvcpp.txt]}}
+permissions: {contents: write}
+concurrency: {group: televizyon-cpp, cancel-in-progress: true}
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy: {fail-fast: false, matrix: {p: [0,1,2,3,4,5,6,7,8,9,10,11]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/cache@v4
+        id: mesa
+        with: {path: ~/mesa, key: mesa-deb-v1}
+      - uses: actions/cache@v4
+        with: {path: ~/.npm, key: "npm-${{ hashFiles('package-lock.json') }}"}
+      - name: kurulum
+        run: |
+          (npm ci --silent --prefer-offline; pip install -q imageio-ffmpeg) & k=$!
+          # çizici paketleri önbellekten; yoksa süre sınırıyla indir
+          if ! ls ~/mesa/*.deb >/dev/null 2>&1; then mkdir -p ~/mesa; for i in 1 2 3 4 5; do sudo timeout 45 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only mesa-vulkan-drivers' >/dev/null && break; done; cp /var/cache/apt/archives/*.deb ~/mesa/; fi
+          sudo dpkg -i ~/mesa/*.deb >/dev/null; wait $k
+          echo "VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)" >> $GITHUB_ENV
+          mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; echo ~/b >> $GITHUB_PATH
+      - name: derle, hareket verisi, çizim
+        run: |
+          (cd cpp && clang++ -std=c++20 -O3 -march=native -ffast-math film.cpp -o film) & d=$!
+          node cek.mjs televizyon dok ${{ matrix.p }} 12; wait $d; ls kare | wc -l
+          a=${{ matrix.p }}; P=(); for k in 0 1 2 3; do ./cpp/parca.sh $((a*4+k)) 48 & P+=($!); done; for q in "${P[@]}"; do wait $q; done; ls -la parca
+      - uses: actions/upload-artifact@v4
+        with: {name: "parca-${{ matrix.p }}", path: parca, retention-days: 3, compression-level: 0}
+  ekle:
+    needs: ciz
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "parca-*", path: parca, merge-multiple: true}
+      - run: |
+          pip install -q numpy scipy imageio-ffmpeg; mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          [ -s ses/ses_tv.mp3 ] || curl -sfL -o ses/ses_tv.mp3 "$(jq -r .audio_url ses/tv.json)"; ./ek_tv.sh televizyon-cpp; git config user.name televizyon; git config user.email actions@github.com
+          git add --sparse final/televizyon-cpp.mp4 ses/ses_tv.mp3; git commit -qm "Televizyon C++: video"; git pull -q --rebase; git push -q
