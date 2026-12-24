@@ -1,0 +1,49 @@
+# uret.txt değişince: 20 makine kendi parçasını çizip videoya çevirir, son iş ekler ve sesi koyar
+name: yagmur-parca
+on: {push: {branches: [zincir-yagmur], paths: [parca.txt]}}
+permissions: {contents: write, actions: read}
+concurrency: {group: yagmur, cancel-in-progress: true}
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy: {fail-fast: false, matrix: {p: [0,1]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/cache@v4
+        id: mesa
+        with: {path: ~/mesa, key: mesa-deb-v1}
+      - uses: actions/cache@v4
+        with: {path: ~/.npm, key: "npm-${{ hashFiles('package-lock.json') }}"}
+      - name: kurulum
+        run: |
+          (npm ci --silent --prefer-offline; pip install -q imageio-ffmpeg) & k=$!
+          # çizici paketleri önbellekten; yoksa süre sınırıyla indir
+          if ! ls ~/mesa/*.deb >/dev/null 2>&1; then mkdir -p ~/mesa; for i in 1 2 3 4 5; do sudo timeout 45 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only mesa-vulkan-drivers' >/dev/null && break; done; cp /var/cache/apt/archives/*.deb ~/mesa/; fi
+          sudo dpkg -i ~/mesa/*.deb >/dev/null; wait $k
+          echo "VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)" >> $GITHUB_ENV
+          mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; echo ~/b >> $GITHUB_PATH
+      - name: çiz ve sıkıştır
+        env: {BLOK: 1}
+        run: |
+          a=${{ matrix.p }}; node cek.mjs yagmur $((a*2)) 40 & x=$!; node cek.mjs yagmur $((a*2+1)) 40 & y=$!; wait $x; wait $y
+          mkdir -p parca; n=$(ls out/yagmur | head -1); ffmpeg -nostdin -y -loglevel error -framerate 30 -start_number $((10#${n%.jpg})) -i out/yagmur/%04d.jpg -vf "scale=1440:2560:flags=lanczos:in_range=pc:out_range=tv:out_color_matrix=bt709,noise=c0s=1:c0f=t,format=yuv420p" -c:v libx264 -crf 18 -preset medium -maxrate 10M -bufsize 20M -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 parca/$(printf %02d $a).mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "parca-${{ matrix.p }}", path: parca, retention-days: 3, compression-level: 0}
+  ekle:
+    needs: ciz
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/download-artifact@v4
+        with: {run-id: "51600383928", github-token: "${{ github.token }}", pattern: "parca-*", path: parca, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "parca-*", path: yeni, merge-multiple: true}
+      - run: cp -f yeni/*.mp4 parca/ && ls parca | wc -l
+      - run: |
+          pip install -q numpy scipy imageio-ffmpeg; mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          ./ek.sh yagmur; git config user.name yagmur; git config user.email actions@github.com
+          git add --sparse final/yagmur.mp4; git commit -qm "Yağmur: video"; git pull -q --rebase; git push -q
