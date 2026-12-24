@@ -2,7 +2,7 @@
 namespace karinca{
 const Giyim SEN{1,R_(ffc49a),R_(f0c040),R_(ffffff),DUZ,R_(4a9a8a),{},DUZ,1,R_(4a2418),R_(e86a7a),R_(ffffff),DUZ,1,0,0,0,0,0,0,{},R_(4a2018),R_(e8f0f4),.12f,.9f};
 const V OT=R_(7ac05a),KR=R_(5a2a22);
-void cayir(F&f){gunduz(f);GK={R_(58b0e8),R_(d8f0f0),R_(ffffff),.9f,0};SIS=R_(c8e8d0);sisB=8;sisK=.6f;arazi(f,MATTE,OT,{0,0,-6},34,30,[](float x,float z){return .02f*sinf(x*2)*cosf(z*1.6f)+(z<-5?.7f*(1+sinf(x*.5f+1))*s(-5,-15,z):0);});for(int i=0;i<26;i++){V p{bipolar(i)*4.2f,0,-2.6f-3*rnd(i+4)};f.d.ell(MATTE,p+Y*.14f,gray(.055f),(const V[]){R_(ffffff),R_(ffd84a),R_(ff8aa0),R_(b88ae0)}[i%4],{},10);f.d.bar(MATTE,p,p+Y*.12f,.012f,R_(4a9a3a),5);}cim(f,{0,0,-3.7f},46,2.7f,R_(4aa03a),.13f);}
+void cayir(F&f){gunduz(f);GK={R_(58b0e8),R_(d8f0f0),R_(ffffff),.9f,0};SIS=R_(c8e8d0);sisB=8;sisK=.6f;arazi(f,MATTE,OT,{0,0,-6},34,30,[](float x,float z){return .02f*sinf(x*2)*cosf(z*1.6f)*s(-1.2f,-2.4f,z)+(z<-5?.7f*(1+sinf(x*.5f+1))*s(-5,-15,z):0);});for(int i=0;i<26;i++){V p{bipolar(i)*4.2f,0,-2.6f-3*rnd(i+4)};f.d.ell(MATTE,p+Y*.14f,gray(.055f),(const V[]){R_(ffffff),R_(ffd84a),R_(ff8aa0),R_(b88ae0)}[i%4],{},10);f.d.bar(MATTE,p,p+Y*.12f,.012f,R_(4a9a3a),5);}cim(f,{0,0,-3.7f},46,2.7f,R_(4aa03a),.13f);}
 void ortuC(F&f,V o,float w=1.15f,float h=.8f){f.d.grid(DUZ,140,98,[&](float u,float v){int a=floorf(u*10),b=floorf(v*7);return Vertex{o+V{(u-.5f)*2*w,.018f+.008f*sinf(u*23)*sinf(v*17),(v-.5f)*2*h},(a+b)%2?R_(e8404a):R_(fff4ea),{u,v,0}};});}
 Kn sen(F&f,P p){p.kf=2;return kisi(f.d,SEN,p,f.T);}
 V yol(float s_,int k=0){ // karınca yolu: 0->1, k=1 dönüş şeridi, k=2 yan yol
