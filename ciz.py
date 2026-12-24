@@ -37,7 +37,8 @@ def celik(ad,koyu=1.,halka=True):
     n=N(ad);tc=n('TexCoord').outputs['Object'];xyz=n('SeparateXYZ',{0:tc});rr=n.mt('SQRT',n.mt('ADD',n.mt('POWER',xyz.outputs[0],2.),n.mt('POWER',xyz.outputs[1],2.)))
     # torna izi (halka) ya da dikey taşlama izi + rastgele çizik + parmak/yağ lekesi
     iz=n('TexNoise',{'Vector':n('CombineXYZ',{0:rr,1:0.,2:0.}).outputs[0],'Scale':46.,'Detail':5.}).outputs[0] if halka else n.gur(n.esne(tc,(60,60,.6)),1.,4)
-    ciz=n('TexWave',{'Vector':n.esne(tc,(1.3,.7,1.)),'Scale':1.1,'Distortion':22.,'Detail':3.,'Detail Scale':1.4}).outputs[0];ciz=n.ar(ciz,.985,1.)
+    cz=lambda a,k,e:n.ar(n.gur(n('Mapping',{'Vector':tc,'Rotation':(0.,a*.6,a),'Scale':(k,.55,k)}).outputs[0],1.,2.,.4),e,e+.035)  # düz, ince çizikler
+    ciz=n.mt('MAXIMUM',n.mt('MAXIMUM',cz(.5,42.,.7),cz(-1.1,55.,.71)),cz(2.2,34.,.72)) if halka else 0.
     lek=n.gur(tc,1.6,6,.62,.4);kir=n.mt('MULTIPLY',n.ar(n.gur(tc,2.3,10,.74),.54,.8),.55)
     renk=n.mix(kir,(.43*koyu,.44*koyu,.45*koyu),(.16*koyu,.14*koyu,.12*koyu))
     return n.bag(Base_Color=renk,Metallic=n.ar(kir,0,1,1.,.72),Roughness=n.mt('ADD',n.ar(lek,.3,.7,.24,.36),n.mt('MULTIPLY',kir,.18)),Normal=n.kab(n.mt('SUBTRACT',n.mt('MULTIPLY',iz,.5),n.mt('MULTIPLY',ciz,.26)),.24,.014))
@@ -153,7 +154,7 @@ BR=.72;BM=np.array([(-.74,-.36),(.74,-.36),(0,.86)])*1.02
 n=N('mermer');w3=n('Attribute',attribute_name='w').outputs['Vector'];rk=[];PAL=[((.75,.03,.16),(.9,.72,.68),(.4,.012,.12)),((.01,.3,.36),(.75,.88,.85),(.008,.1,.2)),((.85,.5,.02),(.92,.84,.62),(.8,.2,.015))]
 for i,(a,b,c) in enumerate(PAL):
     q=n('Attribute',attribute_name=f'q{i}').outputs['Vector'];wv=n.ar(n.mt('SINE',n.mt('MULTIPLY',n.gur(q,.62,2.5,.45,1.1),30.)),-1.,1.);rk.append(n.mix(n.ar(wv,.84,.9),n.mix(n.ar(wv,.2,.27),c,a),b))
-q0=n('Attribute',attribute_name='q0').outputs['Vector'];ti=n.mt('MULTIPLY',n.mt('SUBTRACT',n.gur(q0,1.7,5),.5),.22);sp=n('SeparateXYZ',{0:w3});d0,d1,d2=[sp.outputs[i] for i in range(3)];k01=n.ar(n.mt('ADD',n.mt('SUBTRACT',d1,d0),ti),-.006,.006);m01=n.mt('MINIMUM',d0,d1);k2=n.ar(n.mt('ADD',n.mt('SUBTRACT',d2,m01),ti),-.006,.006);rn=n.mix(k2,rk[2],n.mix(k01,rk[1],rk[0]));vv=n.gur(q0,5.,6,.6);MER=n.bag(Base_Color=rn,Roughness=n.ar(vv,.3,.7,.42,.62),Specular_IOR_Level=.42,Subsurface_Weight=.2,Subsurface_Radius=(.16,.09,.06),Subsurface_Scale=.5,Normal=n.kab(vv,.3,.05))
+q0=n('Attribute',attribute_name='q0').outputs['Vector'];ti=n.mt('MULTIPLY',n.mt('SUBTRACT',n.gur(q0,1.7,5),.5),.42);sp=n('SeparateXYZ',{0:w3});d0,d1,d2=[sp.outputs[i] for i in range(3)];k01=n.ar(n.mt('ADD',n.mt('SUBTRACT',d1,d0),ti),-.006,.006);m01=n.mt('MINIMUM',d0,d1);k2=n.ar(n.mt('ADD',n.mt('SUBTRACT',d2,m01),ti),-.006,.006);rn=n.mix(k2,rk[2],n.mix(k01,rk[1],rk[0]));vv=n.gur(q0,5.,6,.6);MER=n.bag(Base_Color=rn,Roughness=n.ar(vv,.3,.7,.42,.62),Specular_IOR_Level=.42,Subsurface_Weight=.2,Subsurface_Radius=(.16,.09,.06),Subsurface_Scale=.5,Normal=n.kab(vv,.3,.05))
 def final(h,c):
     ad=.036;x=np.arange(-2.12,2.13,ad);z=np.arange(-.08,1.6,ad*.8);X,Y,Z=np.meshgrid(x,x,z,indexing='ij');Rr=BR*math.sqrt(2*BR/h)*lerp(1,.9,c);e=lerp(2,3.4,c);tas=1+.3*ss(0,.3,c);kk=lerp(.015,.09,ss(.1,.6,c));yy=(np.abs(Z-h/2)/(h/2*tas))**e;DD=[];s=0
     for i in range(3):
