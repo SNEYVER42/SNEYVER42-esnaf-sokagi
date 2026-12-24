@@ -24,7 +24,7 @@ void Stage::resolve(){NB.resize(w*h);RB.resize(w*h);if(stil==KECE)kecele(*this);
    }
    float defocus=max(0.f,abs(closest-focus)-keep);
    float blur=min(w*(29.f/1024.f),defocus/closest*aperture);
-   if(stil==MAKET){float q=(y+.5f)/h-odakY;blur=max(blur*.4f,w/1024.f*26*s(.10f,.44f,abs(q)));}
+   if(stil==MAKET){float q=(y+.5f)/h-odakY;blur=max(blur*.4f,w/1024.f*24*clamp(focus/5.f,.30f,1.f)*s(.12f,.46f,abs(q)));}
    depths[y*w+x]={closest,blur,sum*.25f};NB[y*w+x]=zz>0?nr/zz:V{};RB[y*w+x]=ren*.25f;
  }
 

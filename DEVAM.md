@@ -4,4 +4,4 @@ Dal: zincir-on. Metinler: on/metin.py. Motor: cpp/ (televizyon filminin C++ moto
 Stil eşleşmesi: marti=CGI, sivri=kara film, horoz=kâğıt, kapi=oyuncak ev, iglo=keçe, kanepe=çizgi roman, kale=minyatür, karpuz=kil, ada=maket (tilt-shift), karinca=tığ işi.
 Gizli şakalar: marti: simitler amcanın çantasında birikir | sivri: duvarda dev gölge | horoz: kolunda saat | kapi: içerideki kuş anahtarla oynar | iglo: bavullu penguen | kanepe: süs köpeği her katta | kale: tavuk her sahnede | karpuz: keçi önceki kareden bakar | ada: yengeçte otel bilekliği | karinca: karınca bayrak taşır.
 ## Durum
-- [ ] ses  - [ ] motor  - [ ] filmler
+- 23:50: on filmin hepsi kodlandı (on/*.hpp), sesler on/ses. Çizim: on/uret.txt içine ad yaz + push; sonuç Release "zincir-on". İndirme: /tmp/al.sh gibi gh api releases/assets. Kalan: kontrol, gönderim, ortak hafıza kaydı.
