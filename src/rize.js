@@ -1,5 +1,5 @@
 import{T,V,W,H,cl,ss,lerp,fbm,noise,hash,M,add,cv,kur,gunes,yaz,bas,ver,g2,rng,tup,kapan,baslik,RB,geri,gok,etiket,io,kam}from'./ortak.js';export{ver};const PI=Math.PI;
-export const SURE=10;const E=kur({fov:44,bloom:.12,esik:1,env:.3,poz:1.08}),{sc,cam}=E,r=rng(53);gok(sc,[[0,'#5a9ac8'],[.45,'#b4d4e2'],[.62,'#eef2ea'],[1,'#cfe0dc']]);sc.fog=new T.Fog(0xd8e6e4,60,240);const gu=gunes(sc,0xfff2d4,3,-26,34,18,46);sc.add(new T.HemisphereLight(0xd4ecff,0x5a7a4a,.95));
+export const SURE=10;const E=kur({fov:44,bloom:.12,esik:1,env:.3,poz:1.08,ao:0}),{sc,cam}=E,r=rng(53);gok(sc,[[0,'#5a9ac8'],[.45,'#b4d4e2'],[.62,'#eef2ea'],[1,'#cfe0dc']]);sc.fog=new T.Fog(0xd8e6e4,60,240);const gu=gunes(sc,0xfff2d4,3,-26,34,18,46);sc.add(new T.HemisphereLight(0xd4ecff,0x5a7a4a,.95));
 // arazi: deniz z>0, dağ z<0'a doğru yükselir
 const vad=z=>Math.sin(z*.045)*9,yuk=(x,z)=>{const d=-z;if(d<-1)return -1.2;const v=Math.abs(x-vad(z)),t=ss(9,120,d)*44+ss(4,14,d)*1.4,s=ss(3.5,26,v)*(5+ss(10,70,d)*15);return lerp(-1.2,.35,ss(-1,1.6,d))+t+s*(.62+.75*fbm(x*.045+7,z*.045+3,4))*ss(5,20,d)+(fbm(x*.18,z*.18,3)-.45)*1.6*ss(8,24,d)};
 const tr=(x,z)=>{const h=yuk(x,z),d=-z;return ss(12,20,d)*(1-ss(62,74,d))*ss(4.5,8,Math.abs(x-vad(z)))};
