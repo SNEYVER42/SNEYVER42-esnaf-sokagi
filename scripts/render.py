@@ -274,7 +274,7 @@ def main():
     out = os.path.join(kok, "cikti", f"{ad}{'_onizleme' if mod == 'onizleme' else ''}.mp4")
     br = ["-b:v", "4M"] if mod == "onizleme" else ["-crf", "17", "-maxrate", "12M", "-bufsize", "24M", "-profile:v", "high", "-level", "5.1"]
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
-                           "-i", ses_yol, "-c:v", "libx264", "-preset", "fast", *br, "-pix_fmt", "yuv420p",
+                           "-i", ses_yol, "-c:v", "libx264", "-preset", "fast", *br, "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-pix_fmt", "yuv420p",
                            "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     n = int(round(toplam * fps))
