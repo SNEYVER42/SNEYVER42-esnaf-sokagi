@@ -4,4 +4,6 @@
 #include "kapi.hpp"
 #include "iglo.hpp"
 #include "kanepe.hpp"
-const int kur_=(marti::kur(),sivri::kur(),horoz::kur(),kapi::kur(),iglo::kur(),kanepe::kur(),0);
+#include "kale.hpp"
+#include "karpuz.hpp"
+const int kur_=(marti::kur(),sivri::kur(),horoz::kur(),kapi::kur(),iglo::kur(),kanepe::kur(),kale::kur(),karpuz_::kur(),0);

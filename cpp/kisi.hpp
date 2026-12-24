@@ -71,7 +71,7 @@ struct Kisi{
  void parmak(G h,vector<V>P,float r,V c,V uc){int L=P.size();h.d.loft(SKIN,26,12,[&](float u0){float u=u0<.66f?u0/.66f*.93f:.93f+.07f*sinf((u0-.66f)/.34f*pi*.5f);float f=min(u/.93f,1.f)*(L-1);int i=min(L-2,int(f));float t=f-i;V a=P[max(0,i-1)],b=P[i],q=P[i+1],e=P[min(L-1,i+2)];
    V p=(b*2+(q-a)*t+(a*2-b*5+q*4-e)*(t*t)+(b*3-a-q*3+e)*(t*t*t))*.5f;if(u>.93f)p+=norm(P[L-1]-P[L-2])*(r*(u-.93f)/.07f*.9f);float w=r*(u>.93f?sqrtf(max(.0004f,1-sq((u-.93f)/.07f))):1.f)*(1+.05f*sinf(f*pi*2));return Vertex{h.P(p),mix(c,uc,s(.72f,1,u)),gray(w*h.k)};},h.a.z);}
  void bacakCiz(){
-  float p2=uvp(g.alt2);bool e=g.etek&&!o.ot;V c=e?rgb(0xf2dcc0):g.alt;int m=e?DUZ:g.altM;
+  float p2=uvp(g.alt2);bool e=g.etek&&!o.ot;V c=e?rgb(0xf2dcc0):g.alt;int m=e||g.etek?DUZ:g.altM;
   if(!e)B.egg(m,{0,.77f,.01f},{.262f+g.gobek*.03f,.13f,.205f+g.gobek*.05f},c,{},36);
   for(int i:{0,1}){const V*q=o.bac[i];float r0=e?.072f:g.etek?.135f:.122f,r1=e?.06f:g.etek?.118f:.102f,r2=e?.05f:.088f;V a=mix(q[0],q[1],.7f),b=mix(q[1],q[2],.3f);
    YR.loft(m,26,[&](float u){if(u<.38f)return mix(q[0],a,u/.38f);if(u>.62f)return mix(b,q[2],(u-.62f)/.38f);return bez(a,q[1],b,(u-.38f)/.24f);},[&](float u){return gray(u<.5f?mix(r0,r1,u*2):mix(r1,r2,u*2-1));},c,20);
