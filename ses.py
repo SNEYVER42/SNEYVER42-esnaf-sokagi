@@ -52,5 +52,5 @@ def vak(t,k,p=1.):
     d=.17;u=T(d);h=(250-420*u)*p;s=np.sign(np.sin(2*np.pi*np.cumsum(h)/SR));ek(t,nr(f(s,650,1500)+.7*f(s,2100,2900))*np.minimum(1,u/.012)*np.exp(-u*11),k)
 vak(3.62,.09);vak(9.45,.08);vak(15.25,.08);vak(23.35,.09,1.15);vak(37.2,.07);vak(47.3,.06,1.2);vak(56.75,.13);vak(58.05,.08,1.1)
 # gök gürültüsü
-u=T(1.6);ek(57.0,nr(f(g(1.6),28,170,3))*np.minimum(1,u/.05)*np.exp(-u*1.7)*(.7+.3*np.sin(u*19)),.42)
+u=T(1.6);ek(57.0,nr(f(g(1.6),28,170,3))*np.minimum(1,u/.05)*np.exp(-u*1.7)*(.7+.3*np.sin(u*19)),.75)
 y=fon+x;t=np.arange(N)/SR;y*=np.minimum(1,t/.03)*np.minimum(1,(D-t)/.12);wavfile.write('out/fon.wav',SR,np.int16(np.tanh(y*1.15)*30000))

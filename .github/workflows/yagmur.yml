@@ -21,6 +21,7 @@ jobs:
         with: {name: "kare-${{ matrix.p }}", path: out/yagmur, retention-days: 1, compression-level: 0}
   birlestir:
     needs: ciz
+    timeout-minutes: 25
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
