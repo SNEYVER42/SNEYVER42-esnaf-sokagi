@@ -1,0 +1,24 @@
+# kupur/uret.txt değişince: baskı infografik filmi + üç sesin Whisper ile dinlenmesi → Release fon-uc (kupur.mp4, dinle.txt)
+name: kupur
+on: {push: {branches: [fon-asgari], paths: [kupur/uret.txt]}}
+permissions: {contents: write}
+jobs:
+  yap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - run: |
+          sudo apt-get install -y -qq libegl1 libgl1 >/dev/null || true
+          pip install -q numpy scipy opencv-python-headless skia-python imageio-ffmpeg faster-whisper; mkdir -p ~/b out; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          gh release view fon-uc >/dev/null 2>&1 || gh release create fon-uc --target fon-asgari --title "Fon vurgunu: uc video" --notes "Taslak" --prerelease
+          python3 - > out/dinle.txt <<'P'
+          from faster_whisper import WhisperModel
+          m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8')
+          for a in('masa','fon','kupur'):
+              s,_=m.transcribe(f'on/ses/{a}.mp3',language='tr',beam_size=5);print(a,'|',' '.join(x.text.strip() for x in s))
+          P
+          cat out/dinle.txt; gh release upload fon-uc out/dinle.txt --clobber
+          python3 kupur/ciz.py 0 1302 out/kupur.sessiz.mp4 && on/ek.sh kupur && gh release upload fon-uc out/kupur.mp4 --clobber
