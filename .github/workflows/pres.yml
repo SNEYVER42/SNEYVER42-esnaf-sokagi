@@ -1,0 +1,40 @@
+# uret.txt değişince: 10 makine kendi parçasını çizer, son iş ekler (sessiz) → final/renkli_ezilme.mp4
+name: pres
+on: {push: {branches: [pres-renkli], paths: [uret.txt]}}
+permissions: {contents: write}
+concurrency: {group: pres, cancel-in-progress: true}
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy: {fail-fast: false, matrix: {p: [0,1,2,3,4,5,6,7,8,9]}}
+    steps:
+      - uses: actions/checkout@v4
+      - name: kurulum
+        run: |
+          (npm ci --silent; pip install -q imageio-ffmpeg) & k=$!
+          for i in 1 2 3 4 5; do sudo timeout 60 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only mesa-vulkan-drivers' >/dev/null && break; done
+          sudo apt-get install -y -qq mesa-vulkan-drivers >/dev/null; wait $k
+          echo "VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)" >> $GITHUB_ENV
+          mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; echo ~/b >> $GITHUB_PATH
+      - name: çiz ve sıkıştır
+        env: {BLOK: 1}
+        run: |
+          a=${{ matrix.p }}; node cek.mjs pres $((a*2)) 20 & x=$!; node cek.mjs pres $((a*2+1)) 20 & y=$!; wait $x; wait $y
+          mkdir -p parca; n=$(ls out/pres | head -1); ffmpeg -nostdin -y -loglevel error -framerate 30 -start_number $((10#${n%.jpg})) -i out/pres/%04d.jpg -vf "scale=1440:2560:flags=lanczos:in_range=pc:out_range=tv:out_color_matrix=bt709,noise=c0s=1:c0f=t,format=yuv420p" -c:v libx264 -crf 17 -preset medium -maxrate 14M -bufsize 28M -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 parca/$(printf %02d $a).mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "parca-${{ matrix.p }}", path: parca, retention-days: 3, compression-level: 0}
+  ekle:
+    needs: ciz
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "parca-*", path: parca, merge-multiple: true}
+      - run: |
+          pip install -q imageio-ffmpeg; F=$(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())'); mkdir -p final
+          for f in $(ls parca/*.mp4 | sort); do echo "file '$PWD/$f'"; done > liste.txt
+          $F -nostdin -y -loglevel error -f concat -safe 0 -i liste.txt -c copy -movflags +faststart final/renkli_ezilme.mp4
+          $F -hide_banner -nostdin -i final/renkli_ezilme.mp4 -map 0:v -c copy -f null - 2>&1 | grep -q 'frame= *480' || { echo "eksik kare"; exit 1; }
+          git config user.name pres; git config user.email actions@github.com; git add final; git commit -qm "Renkli Ezilme: video"; git pull -q --rebase; git push -q
