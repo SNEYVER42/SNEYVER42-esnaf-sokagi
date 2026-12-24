@@ -10,5 +10,5 @@ console.log('çizici',await p.evaluate(()=>{const g=document.createElement('canv
 const t0=Date.now();let say=0;
 if(a=='still'){fs.mkdirSync('out/st',{recursive:true});const L=b.split(',');for(const f of fs.readdirSync('out/st'))if(f.startsWith(s))fs.unlinkSync('out/st/'+f);for(const[i,t]of L.entries()){await al(+t,`out/st/${s}${i}.jpg`);say++}
 execFileSync('ffmpeg',['-loglevel','error','-y','-start_number','0','-i',`out/st/${s}%d.jpg`,'-vf',`scale=400:-2,tile=${L.length}x1`,'-frames:v','1',`out/${s}.jpg`])}
-else{fs.mkdirSync('out/'+s,{recursive:true});for(let i=+a;i<n;i+=+b){await al(i/FPS,`out/${s}/${String(i).padStart(4,'0')}.jpg`);say++}}
+else{fs.mkdirSync('out/'+s,{recursive:true});const bl=process.env.BLOK;for(let i=bl?Math.floor(n*a/b):+a;i<(bl?Math.floor(n*(+a+1)/b):n);i+=bl?1:+b){await al(i/FPS,`out/${s}/${String(i).padStart(4,'0')}.jpg`);say++}}
 console.log(s,'süre',sure,'kare',say,'sn/kare',((Date.now()-t0)/1000/say).toFixed(2));await br.close();process.exit(hata)
