@@ -25,7 +25,9 @@ jobs:
         with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
       - name: hızlı çizici (Mesa lavapipe; Chrome'un SwiftShader'ı ~4 kat yavaş)
         run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq mesa-vulkan-drivers >/dev/null
+          # paket sunucusu bazen dakikalarca takılır: indirmeyi süreyle sınırla, tekrar dene
+          for i in 1 2 3 4; do sudo timeout 45 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only mesa-vulkan-drivers' >/dev/null && break; done
+          sudo apt-get install -y -qq mesa-vulkan-drivers >/dev/null
           echo "VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)" >> $GITHUB_ENV
           npm ci --silent
       - name: çiz
