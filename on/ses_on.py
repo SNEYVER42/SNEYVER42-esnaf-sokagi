@@ -2,8 +2,8 @@
 import json,sys,math,numpy as np
 from scipy.signal import butter,sosfilt
 from scipy.io import wavfile
-ad=sys.argv[1];J=json.load(open(f'on/ses/{ad}.json'));W=J['kelime'];S=J['satir'];B=.12
-D=int(round(max(J['sure'],W[-1][2]+B)+B+1.1,3)*30)/30
+ad=sys.argv[1];J=json.load(open(f'on/ses/{ad}.json'));W=J['kelime'];S=J['satir'];B=J.get('bas',.12)
+D=J.get('son') or int(round(max(J['sure'],W[-1][2]+B)+B+1.1,3)*30)/30
 SR=48000;N=int(D*SR);r=np.random.default_rng(sum(map(ord,ad)));x=np.zeros(N);t_=np.arange(N)/SR
 T=lambda d:np.arange(int(d*SR))/SR
 def f(a,lo=None,hi=None,n=2):

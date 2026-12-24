@@ -44,4 +44,15 @@ def e_ada():
 def e_karinca():
     kus(0,D,.016);ek(0,nr(f(g(D),300,1200)),.008);kagit(at(0),.6,.06);tok(at(0,2)+.3,520,.06,14,.5);[tok(at(0,4)+i*.09,1700,.018,90,.05) for i in range(16)];[tok(at(1)+i*.07,1700,.018,90,.05) for i in range(16)];pop(at(1,5)+.2,.07,380);[tok(at(2)+i*.06+r.uniform(0,.03),r.uniform(1300,2000),.02,90,.05) for i in range(60)];pop(at(2,8),.05);kagit(at(3),.7,.07);pop(at(3,4),.06,300);[tok(at(3,5)+i*.08,r.uniform(1800,2600),.02,60,.06) for i in range(8)];[tok(at(3,6)+i*.06,r.uniform(1300,2000),.02,90,.05) for i in range(16)];tok(at(4)+.7,240,.12);[tok(at(4,3)+i*.05,r.uniform(1300,2000),.022,90,.05) for i in range(24)];[su_(at(5)+i*.45,.4,.06) for i in range(4)];pop(at(5,8),.04)
     ding(at(6),700,.03);[tok(at(6,2)+i*.13,900+60*i,.045,40,.12) for i in range(9)];gicir(at(7)+.3,.6,.05,240);[vis(at(7,3)+i*.3,.35,.03,900,3000) for i in range(4)];ek(at(8),nr(f(g(.5),200,900))*np.sin(np.pi*T(.5)/.5),.05);[citir(at(8,2)+i*.25,.09) for i in range(7)];pop(at(8,7),.05);kagit(at(9),.5,.05);vis(at(9,2),2.0,.02,300,1200);tok(at(10),130,.10);[tok(at(11)+i*.045,r.uniform(1200,2000),.03,90,.05) for i in range(28)];gicir(at(11)+.2,.6,.03,200);tada(at(12),.045);pop(at(12,4),.05,500);ding(at(13),440,.03);tok(at(13,4),150,.08);[gicir(at(13,5)+i*.3,.25,.05,300+40*i) for i in range(3)];pop(at(13,5)+1.05,.14,260);bitis(at(13,5)+1.25,.05)
+def e_masa():
+    sys.path.insert(0,'masa');import akis as A
+    ek(0,nr(f(g(D),60,260)),.010);ek(0,nr(f(g(D),2000,6000)),.0012);[tok(i*1.+.35,1900 if i%2 else 1600,.012,90,.05) for i in range(int(D))]
+    def bas(t,k=.05,n=9):
+        for i in range(n):u=T(.018);ek(t+i*.014,nr(f(g(.018),1400,6500))*np.exp(-u*190),k*r.uniform(.7,1.1))
+        u=T(.17);ek(t,nr(f(osc(148,.17)**5+.4*g(.17),180,1500))*np.sin(np.pi*u/.17)**.5,k*.55)
+    [bas(B+a-.02) for a,*_ in A.Y if a is not None]
+    kagit(.08,.7,.05);kagit(B+2.1,.35,.035);ding(B+2.75,2350,.018,.8);ding(B+2.9,2900,.010,.6);kagit(B+20.55,.3,.035);kagit(B+28.5,.5,.045);tok(B+24.35,240,.05)
+    q=B+A.AKT
+    while q<D-.12:bas(q,.040+.012*min(1,(q-B-A.AKT)/2),4);q+=.055
+    ding(B+25.62,1318,.030,1.6)
 EF={k[2:]:v for k,v in dict(globals()).items() if k.startswith('e_')}
