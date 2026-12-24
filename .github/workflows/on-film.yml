@@ -1,0 +1,32 @@
+# on/uret.txt: çizilecek film adları (boşlukla). 20 makine her filmin kendi dilimini çizer; son iş ekler, sesi koyar, Release'e yükler
+name: on-film
+on: {push: {branches: [zincir-on], paths: [on/uret.txt]}}
+permissions: {contents: write}
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - run: |
+          pip install -q imageio-ffmpeg pillow; mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          on/derle.sh; for f in $(cat on/uret.txt); do python3 on/yazi.py $f; done
+          for f in $(cat on/uret.txt); do for k in 0 1 2 3; do echo $f $((${{ matrix.p }}*4+k)) 76; done; done | xargs -P 4 -L 1 on/parca.sh; ls -la parca
+      - uses: actions/upload-artifact@v4
+        with: {name: "p-${{ matrix.p }}", path: parca, retention-days: 3, compression-level: 0}
+  ekle:
+    needs: ciz
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "p-*", path: parca, merge-multiple: true}
+      - run: |
+          pip install -q numpy scipy imageio-ffmpeg; mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          gh release view zincir-on >/dev/null 2>&1 || gh release create zincir-on --target zincir-on --title "Zincir: on video" --notes "Gece işi" --prerelease
+          for f in $(cat on/uret.txt); do on/ek.sh $f && gh release upload zincir-on out/$f.mp4 out/$f.sessiz.mp4 --clobber; done

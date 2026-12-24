@@ -17,8 +17,8 @@ void oda(F&f,float lamba,bool jaluzi=true){icmekan(f,.0f+.95f*lamba);GK={gray(34
  {G l{f.d,{1.55f,.56f,-1.52f},{},1};l.torna(METAL,{},{{0,0},{.09f,0},{.08f,.02f},{.015f,.035f},{.015f,.30f}},gray(150),30);l.torna(lamba>.5f?ISIK:DUZ,{0,.25f,0},{{.17f,0},{.10f,.24f}},lamba>.5f?gray(300):gray(190),40);}if(lamba>.5f)isik(f,{1.4f,1.2f,-1.1f},gray(.9f),1.4f);}
 void yatak(F&f,float x=-.35f){kutu(f,WOOD,{x,.22f,-.95f},{1.12f,.10f,.62f},gray(80));f.W.rkutu(DUZ,{x,.40f,-.95f},{1.08f,.13f,.58f},.06f,gray(228));kutu(f,WOOD,{x-1.14f,.55f,-.95f},{.05f,.55f,.64f},gray(70));f.W.rkutu(DUZ,{x-.80f,.60f,-.95f},{.24f,.09f,.42f},.085f,gray(244),rz(.12f));}
 // yatan kişi: baş -x yönünde
-Kn yatan(F&f,P p,float x=-.35f,float y=.70f){p.rot=M{Z*-1.f,X*-1.f,Y};p.y={x+1.0f,y,-.95f};p.ry=0;return kisi(f.d,SEN,p,f.T);}
-void yorgan(F&f,float bas,float kab=.30f,float x=-.35f,V c=gray(172)){f.d.grid(DUZ,60,40,[&](float u,float v){float X1=mix(x+bas,x+1.10f,u),Z1=(v-.5f)*2;float g=powf(max(0.f,1-pow4(Z1)),.5f);float y=.50f+kab*g*(.86f+.14f*bell((u-.25f)/.3f))+.018f*sinf(X1*17+Z1*5)*g;return Vertex{{X1,y-(abs(Z1)>.93f?.16f:0),-.95f+Z1*.62f},int(floorf(X1*5+20))%2?c:c*.82f,{X1,Z1,0}};});}
+Kn yatan(F&f,P p,float x=-.35f,float y=.70f){p.rot=M{Z*-1.f,X*-1.f,Y};p.ciplak=true;p.y={x+1.0f,y-.08f,-.95f};p.ry=0;return kisi(f.d,SEN,p,f.T);}
+void yorgan(F&f,float bas,float kab=.34f,float x=-.35f,V c=gray(172)){f.d.grid(DUZ,60,40,[&](float u,float v){float X1=mix(x+bas,x+1.10f,u),Z1=(v-.5f)*2;float g=powf(max(0.f,1-pow4(Z1)),.5f);float y=.50f+kab*1.2f*g*(.86f+.14f*bell((u-.25f)/.3f))+.018f*sinf(X1*17+Z1*5)*g;return Vertex{{X1,y-(abs(Z1)>.93f?.16f:0),-.95f+Z1*.62f},int(floorf(X1*5+20))%2?c:c*.82f,{X1,Z1,0}};});}
 void sinek(F&f,V p,float yon,float s_=1,bool kirmizi=false,float eg=0){sivriC({f.d,p,ry(yon)*rx(eg),s_},f.T,R_(2c2a30),kirmizi?KIR:R_(3a3840));}
 V tur(float t,V m,float r){return m+V{r*sinf(t*2.3f),.35f*r*sinf(t*3.7f+1),.5f*r*cosf(t*2.9f)};}
 Kn sen(F&f,P p){return kisi(f.d,SEN,p,f.T);}
