@@ -1,0 +1,16 @@
+# kilo-dinle: uzun filmin sesini Whisper ile yazıya döker, sonucu bildirime yazar (dosya değişince)
+name: kilo-dinle
+on: {push: {branches: [fon-asgari], paths: [.github/workflows/kilo-dinle.yml]}}
+jobs:
+  dinle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: on/ses}
+      - run: |
+          pip install -q faster-whisper
+          python3 - <<'P'
+          from faster_whisper import WhisperModel
+          m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8')
+          print("::notice::"+" ".join(s.text.strip() for s in m.transcribe('on/ses/kilo.mp3',language='tr')[0]).replace('%','%25'))
+          P
