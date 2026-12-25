@@ -272,27 +272,9 @@
 "v": 0
 }
 ],
-"plan_zaman": "2026-12-24T21:45+03:00",
+"plan_zaman": "2026-12-25T04:21+03:00",
 "plan": [
 {
-"d": "sent",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
-"m": "Kargolar bakkala bırakılır, kira da bakkala ödenir 📦 Sizin kargoları kim teslim ",
-"f": "6b2bd1a6bab96023e2b66bf1",
-"t": "2026-12-24T20:58+03:00"
-},
-{
-"d": "sent",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Kargolar bakkala bırakılır, kira da bakkala ödenir 📦 Sizin kargoları kim teslim ",
-"f": "6b2bd1a6bab96023e2b66bf1",
-"t": "2026-12-24T20:58+03:00"
-},
-{
 "d": "scheduled",
 "s": "tiktok",
 "h": "esnafsokagi.ai",
@@ -453,6 +435,24 @@
 "m": "Hayri Usta'nın takvimi 2072 📅 Sizin bakkal takvim dağıtır mı? 👇\n\nBu video yapay ",
 "f": "6b2bd1bc1e8fdfc52061d67e",
 "t": "2027-01-01T21:54+03:00"
+},
+{
+"d": "scheduled",
+"s": "tiktok",
+"h": "esnafsokagi.ai",
+"k": "6b1c01005ead0a865d95de71",
+"m": "Üç metreden çay siparişi, teslimat 25 dakika 📍 Sizin de böyle bir kuryeniz var m",
+"f": "6b2dba0b7a06cb8c397f3563",
+"t": "2027-01-02T21:22+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "esnafsokagi.ai",
+"k": "6b1c01235ead0a865d95dfb6",
+"m": "Üç metreden çay siparişi, teslimat 25 dakika 📍 Sizin de böyle bir kuryeniz var m",
+"f": "6b2dba0b7a06cb8c397f3563",
+"t": "2027-01-02T21:22+03:00"
 }
 ],
 "profil": {
