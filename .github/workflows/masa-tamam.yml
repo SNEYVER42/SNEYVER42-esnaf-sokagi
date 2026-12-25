@@ -1,0 +1,54 @@
+# masa/tamam.txt = yarım kalan masa çiziminin run numarası: eksik kareleri bulur, 18 makinede çizer, birleştirir → Release fon-uc / masa.mp4
+name: masa-tamam
+on: {push: {branches: [fon-asgari], paths: [masa/tamam.txt]}}
+permissions: {contents: write, actions: read}
+jobs:
+  eksik:
+    runs-on: ubuntu-latest
+    outputs: {run: "${{ steps.b.outputs.run }}", kare: "${{ steps.b.outputs.kare }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: masa}
+      - id: a
+        run: echo "run=$(cat masa/tamam.txt)" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with: {pattern: "m-*", path: bl, merge-multiple: true, run-id: "${{ steps.a.outputs.run }}", github-token: "${{ github.token }}"}
+      - id: b
+        run: |
+          find bl -name '*.jpg' -size -20k -delete; K=$(python3 -c "import os;print(','.join(str(i) for i in range(1176) if not os.path.exists(f'bl/{i:04d}.jpg')))")
+          echo "::notice::eksik $(echo $K | tr ',' '\n' | wc -l) kare"; echo "run=$(cat masa/tamam.txt)" >> $GITHUB_OUTPUT; echo "kare=$K" >> $GITHUB_OUTPUT
+  ciz:
+    needs: eksik
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy: {fail-fast: false, matrix: {p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1' >/dev/null && break; done
+          pip install -q bpy==5.3.1 numpy
+      - run: |
+          set -o pipefail; cd masa; K=$(python3 -c "print(','.join('${{ needs.eksik.outputs.kare }}'.split(',')[${{ matrix.p }}::18]))"); mkdir -p bl
+          [ -z "$K" ] || python ciz.py $K 75 40 2>&1 | grep -E "^kare|rror:|Traceback|line "
+      - uses: actions/upload-artifact@v4
+        with: {name: "e-${{ matrix.p }}", path: masa/bl, retention-days: 5, compression-level: 0, if-no-files-found: ignore}
+  ekle:
+    needs: [eksik, ciz]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "m-*", path: bl, merge-multiple: true, run-id: "${{ needs.eksik.outputs.run }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "e-*", path: bl, merge-multiple: true}
+      - run: |
+          pip install -q numpy scipy imageio-ffmpeg; mkdir -p ~/b out; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
+          test $(ls bl/*.jpg | wc -l) = 1176
+          ffmpeg -nostdin -y -loglevel error -framerate 30 -i bl/%04d.jpg -vf "scale=1440:2560:flags=lanczos:out_range=tv:out_color_matrix=bt709,unsharp=5:5:.4,noise=c0s=4:c0f=t,format=yuv420p" -c:v libx264 -crf 18 -preset medium -maxrate 16M -bufsize 32M -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 out/masa.sessiz.mp4
+          on/ek.sh masa; gh release upload fon-uc out/masa.mp4 out/masa.sessiz.mp4 --clobber
