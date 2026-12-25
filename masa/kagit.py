@@ -57,7 +57,7 @@ for x0,y0,w,y1 in kol+[(19.5,30.5,8.3,39)]:
         bos=(w*P-sum(d.textlength(q,f) for q in s))/max(1,len(s)-1);x=x0*P
         for q in s:d.text((x,y*P),q,255,f,anchor='ls');x+=d.textlength(q,f)+bos
         y+=.56
-d.rectangle([19.5*P,17.1*P,27.8*P,29.6*P],outline=255,width=6);d.text((23.65*P,21.6*P),'455 BİN',255,F('Anton-Regular',2.3*P),anchor='ms');d.text((23.65*P,23.4*P),'KİŞİ BEKLİYOR',255,F('BarlowCondensed-ExtraBold',1.45*P),anchor='ms');d.line([(20.5*P,24.3*P),(26.8*P,24.3*P)],255,5)
+d.rectangle([19.5*P,17.1*P,27.8*P,29.6*P],outline=255,width=6);d.text((23.65*P,21.6*P),'455 BİN',255,F('Anton-Regular',2.3*P),anchor='ms');d.text((23.65*P,23.4*P),'YATIRIMCI',255,F('BarlowCondensed-ExtraBold',1.75*P),anchor='ms');d.line([(20.5*P,24.3*P),(26.8*P,24.3*P)],255,5)
 for k,s in enumerate(('Para, dağıtılacak','boş para değil:','yatırımcının birikimi.')):d.text((23.65*P,(25.7+k*1.25)*P),s,255,F('OldStandard-Bold',.78*P),anchor='ms')
 kaydet('gazete.jpg',basim(im,(30,28,30),(226,220,204)),90)
 # --- hesap makinesi tuş etiketleri 6x5

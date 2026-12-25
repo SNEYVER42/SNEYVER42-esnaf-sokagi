@@ -1,22 +1,25 @@
-# masa/tamam.txt = yarım kalan masa çiziminin run numarası: eksik kareleri bulur, 18 makinede çizer, birleştirir → Release fon-uc / masa.mp4
+# masa/tamam.txt = <çizim run'ı> [<tamamlama run'ı> [<yeniden çizilecek kareler: 0-82,875-947>]]: eksik ve istenen kareleri 18 makinede çizer, birleştirir → Release fon-uc / masa.mp4
 name: masa-tamam
 on: {push: {branches: [fon-asgari], paths: [masa/tamam.txt]}}
 permissions: {contents: write, actions: read}
 jobs:
   eksik:
     runs-on: ubuntu-latest
-    outputs: {run: "${{ steps.b.outputs.run }}", kare: "${{ steps.b.outputs.kare }}"}
+    outputs: {run: "${{ steps.a.outputs.run }}", run2: "${{ steps.a.outputs.run2 }}", kare: "${{ steps.b.outputs.kare }}"}
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: masa}
       - id: a
-        run: echo "run=$(cat masa/tamam.txt)" >> $GITHUB_OUTPUT
+        run: read -r A B C < masa/tamam.txt; echo "run=$A" >> $GITHUB_OUTPUT; echo "run2=${B:-$A}" >> $GITHUB_OUTPUT
       - uses: actions/download-artifact@v4
         with: {pattern: "m-*", path: bl, merge-multiple: true, run-id: "${{ steps.a.outputs.run }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "e-*", path: bl, merge-multiple: true, run-id: "${{ steps.a.outputs.run2 }}", github-token: "${{ github.token }}"}
       - id: b
         run: |
-          find bl -name '*.jpg' -size -20k -delete; K=$(python3 -c "import os;print(','.join(str(i) for i in range(1176) if not os.path.exists(f'bl/{i:04d}.jpg')))")
-          echo "::notice::eksik $(echo $K | tr ',' '\n' | wc -l) kare"; echo "run=$(cat masa/tamam.txt)" >> $GITHUB_OUTPUT; echo "kare=$K" >> $GITHUB_OUTPUT
+          find bl -name '*.jpg' -size -20k -delete
+          K=$(python3 -c "import os;c=open('masa/tamam.txt').read().split();z={i for q in (c[2].split(',') if len(c)>2 else []) for a,b in [map(int,q.split('-'))] for i in range(a,b+1)};print(','.join(str(i) for i in range(1176) if i in z or not os.path.exists(f'bl/{i:04d}.jpg')))")
+          echo "::notice::çizilecek $(echo $K | tr ',' '\n' | wc -l) kare"; echo "kare=$K" >> $GITHUB_OUTPUT
   ciz:
     needs: eksik
     runs-on: ubuntu-latest
@@ -45,6 +48,8 @@ jobs:
         with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
       - uses: actions/download-artifact@v4
         with: {pattern: "m-*", path: bl, merge-multiple: true, run-id: "${{ needs.eksik.outputs.run }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "e-*", path: bl, merge-multiple: true, run-id: "${{ needs.eksik.outputs.run2 }}", github-token: "${{ github.token }}"}
       - uses: actions/download-artifact@v4
         with: {pattern: "e-*", path: bl, merge-multiple: true}
       - run: |
