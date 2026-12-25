@@ -119,6 +119,6 @@ void geceS(F&f){stil=KIL;gece(f);gece_=false;f.gun=norm(V{.55f,.75f,.45f});IS={{
  const int N=20;float od=f.dan(32,4,-.1f,1.5f)*.242f;   // 200/826: evlerin %24'ü yanar, ön soldan yayılır
  float so=f.dan(33,0,0,.5f);mah(f,N,1.45f,[&](int i,int j,int k){float r=rnd(k*7+20);return s(0,.012f,od-r)*(.85f+.15f*sinf(f.T*5+k));},1.f);
  f.kam({.0f+.8f*f.u,20.5f-1.2f*f.u,25.5f-1.0f*f.u},{0,-1.f,.8f},52,V{1e9f},3);f.ge=32;f.or_={0,0,0};
- if(f.T<f.kt(33,0)-.05f){if(f.once(32,4))f.not_(NOT("kasım sonuna kadar"),.5f,.130f,1.1f,f.dan(32,0));else f.not_(NOT("$@200 MİLYAR TL"),.5f,.130f,1.f*f.dan(32,4,-.05f,.25f));f.not_(NOT("yaklaşık, ödendi"),.5f,.212f,1.05f,f.dan(32,7));}else{f.not_(NOT("@GERİ KALANI?"),.5f,.150f,(1.05f+.03f*sinf(f.T*5))*so);f.not_(NOT("yaklaşık 626 milyar TL"),.5f,.236f,1.f,f.dan(33,2));}}
+ if(f.T<f.kt(33,0)-.05f){if(f.once(32,4))f.not_(NOT("kasım sonuna kadar"),.5f,.130f,1.1f,f.dan(32,0));else f.not_(NOT("$@200 MİLYAR TL"),.5f,.130f,1.f*f.dan(32,4,-.05f,.25f));f.not_(NOT("yaklaşık, ödendi"),.5f,.212f,1.05f,f.dan(32,7));}else{f.not_(NOT("@GERİ KALANI?"),.5f,.150f,(1.05f+.03f*sinf(f.T*5))*so);f.not_(NOT("sence o da döner mi?"),.5f,.236f,1.f,f.dan(33,2));}}
 void kur(){FILM["kilo"]={KIL,{{0,0,bos},{10,0,konvoy},{11,0,kuyruk},{12,0,say},{14,0,ay},{17,0,bos},{19,0,alti},{20,0,bos},{25,0,tekEv},{27,0,mahalle},{29,0,aksamS},{31,0,halk},{32,0,geceS}}};}
 }
