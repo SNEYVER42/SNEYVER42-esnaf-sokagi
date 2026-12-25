@@ -8,7 +8,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {sparse-checkout: on/ses}
       - run: |
-          pip install -q faster-whisper
+          pip install -q faster-whisper "av<15"
           python3 - <<'P'
           from faster_whisper import WhisperModel
           m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8')
