@@ -78,8 +78,8 @@ void ay(F&f){stil=KIL;gece(f);gece_=false;f.gun=norm(V{-.9f,.45f,.75f});IS={{1.2
 // ---- 19: altı tır altın
 void alti(F&f){stil=KIL;aksam(f);f.gun=norm(V{-.5f,.6f,.9f});IS={{1.35f,1.02f,.70f},{1.3f,.8f,.5f},R_(9aa0dc),R_(d89a78),.46f,.17f};GK={R_(3a5ab8),R_(ffc890),R_(ffe0b8),.7f,0};sisB=30;sisK=.5f;yer(f,R_(8a8494),YOL,70);
  for(int i=0;i<18;i++){float x=-17+2*i,h=1.6f+2.4f*rnd(i+3);f.W.rkutu(SIVA,{x,h,-15},{.95f,h,.8f},.03f,mix(R_(8a6aa8),R_(d08a90),rnd(i)));for(int j=0;j<int(h*2);j++)for(int q:{-1,1})f.d.box(ISIK,{x+q*.4f,.7f+.9f*j,-14.18f},{.16f,.24f,.01f},rnd(i*9+j*2+q)>.4f?V{300,220,120}:V(R_(5a4a80)));}
- for(int i=0;i<6;i++){float g=sek((f.t-.10f-.13f*i)/.45f);if(f.t<.02f+.13f*i)continue;float x=(i%2?1.18f:-1.18f)*1.0f,z=1.3f-2.9f*(i/2);G k{f.d,{x*(1),0,z-5*(1-min(1.f,g))},ry(-pi/2+.0f),.92f};tir(f,k,TR[(i*5+2)%6],0,true,i);}
- isik(f,{0,2.6f,1.5f},{1.f,.72f,.3f},3.f);f.kam({3.9f-.4f*f.u,4.9f,7.4f-.3f*f.u},{.05f,1.15f,-1.5f},52,{0,1,1},7);f.ge=9;f.or_={0,.8f,-1};
+ for(int i=0;i<6;i++){float g=sek((f.t-.10f-.13f*i)/.45f);if(f.t<.02f+.13f*i)continue;float x=(i%2?1.18f:-1.18f)*1.0f,z=1.3f-3.8f*(i/2);G k{f.d,{x*(1),0,z-5*(1-min(1.f,g))},ry(-pi/2+.0f),.92f};tir(f,k,TR[(i*5+2)%6],0,true,i);}
+ isik(f,{0,2.6f,1.5f},{1.f,.72f,.3f},3.f);f.kam({3.15f-.4f*f.u,6.7f,9.7f-.3f*f.u},{-.55f,1.0f,-1.6f},52,{0,1,1},7);f.ge=9;f.or_={0,.8f,-1};
  f.not_(NOT("$@6 TIR"),.5f,.140f,1.25f*f.dan(19,2,-.05f,.25f));f.not_(NOT("aynı para, altın olarak"),.5f,.232f,.95f,s(.1f,.3f,f.t));}
 // ---- ev
 const V EVD[]={R_(fff2d8),R_(f8d09a),R_(f4b8a0),R_(cfe4dc),R_(f6e6b0),R_(e8c8d8)},EVC[]={R_(d8502e),R_(c84028),R_(b84a34),R_(e0683a)};
