@@ -1,7 +1,7 @@
 // film <ad> <en> <boy> <ilk> <adet> > rgb24   (veri: on/veri/<ad>.txt/.yz)
 #include "esya.hpp"
 #include FILMLER
-int main(int c,char**v){if(c!=6)return 2;string ad=v[1];if(!FILM.count(ad))return 3;if(ad=="fon")kilB=0;auto&fl=FILM[ad];stil=fl.stil;Stage d('o',atoi(v[2]),atoi(v[3]));F f{d,0,0,1,0,0,G{d,{},{},1},{},{}};
+int main(int c,char**v){if(c!=6)return 2;string ad=v[1];if(!FILM.count(ad))return 3;if(ad=="fon"||ad=="kilo")kilB=0;auto&fl=FILM[ad];stil=fl.stil;Stage d('o',atoi(v[2]),atoi(v[3]));F f{d,0,0,1,0,0,G{d,{},{},1},{},{}};
  ifstream a("on/veri/"+ad+".txt");float sure;int n,m;a>>sure>>n>>m;f.sat.resize(m);for(auto&q:f.sat)a>>q;f.kel.resize(n);for(auto&q:f.kel)a>>q.first>>q.second;if(!a)return 4;
  {ifstream y("on/veri/"+ad+".yz",ios::binary);int k;y.read((char*)&k,4);while(k--){int L,w,h;y.read((char*)&L,4);y.read((char*)&w,4);y.read((char*)&h,4);string s(L,' ');y.read(&s[0],L);Yz q{w,h,vector<unsigned char>(w*h*4)};y.read((char*)q.p.data(),q.p.size());YZ[s]=move(q);}}
  if(!strcmp(v[4],"sure")){printf("%d\n",int(sure*30));return 0;}
@@ -11,8 +11,9 @@ int main(int c,char**v){if(c!=6)return 2;string ad=v[1];if(!FILM.count(ad))retur
   // varsayılanlar
   d.aoStrength=1;d.grain=stil==NOIR?3.2f:1.2f;d.vignette=stil==NOIR?.9f:stil==MINYATUR?0:.34f;d.bloom=stil==ROMAN||stil==KAGIT||stil==MINYATUR?0:.07f;d.exposure=1.02f;d.softness=.10f;f.gun={-.62f,1.05f,.78f};odakY=.52f;sisK=0;gunduz(f);
   C[s0].f(f);if(d.npal>64)return 6;d.sky=IS.sky;d.sun(f.gun,f.or_,f.ge);
-  // altyazı ve başlık
+  if(ad!="kilo"){ // altyazı ve başlık (kilo'da kilo/ekle.py yazar)
   for(int k=0;k<n;k++){float a0=f.kel[k].first-.03f,b0=k+1<n?min(f.kel[k+1].first-.03f,f.kel[k].second+.45f):f.kel[k].second+.5f;if(f.T>=a0&&f.T<b0){float q=sat((f.T-a0)/.12f);YL.push_back({"k"+to_string(k),.5f,altY,.82f+.18f*sek(q),1,0});}}
   if(f.T<2.9f)for(int k:{0,1}){float q=1-sat((f.T-2.65f)/.2f);YL.push_back({"b"+to_string(k),.5f,.105f+.066f*k,(f.T<.02f?1.f:1+.05f*expf(-f.T*9)),q,0});}
+  }
   d.raster<true>();d.raster<false>();d.resolve();d.print();}
 }

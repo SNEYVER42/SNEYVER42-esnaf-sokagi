@@ -13,6 +13,34 @@ def e_sivri():
     tok(at(8),600,.08,50,.1);ruzgar(at(8)+.1,at(10)-.2,.075,150,700);vizz(at(8,2),at(8,5)-.1,.05,480);tada(at(8,5),.03)
     for i in range(16):tok(at(9)+i*.075,1500,.015,90,.05)
     pop(at(9,2));pop(at(9,3));pop(at(9,4));kagit(at(9,5),.25,.05);pop(at(10),.07);kagit(at(10,3),.6,.05);kagit(at(10,6),.4,.05);horul(at(12),.02);vizz(at(13),at(14)-.05,.045);vizz(at(14)-.05,D-.05,.10,540,.12)
+def e_kilo():
+    v=T(D);ek(0,nr(f(g(D),50,200)),.010);ruz=lambda a,b,k:ruzgar(a,b,k,90,420)
+    dm=lambda t,k=.16:(tok(t,92,k,20,.35),ek(t,nr(f(g(.10),300,3200))*np.exp(-T(.10)*60),k*.35))
+    def gec(t):kagit(t,.6,.05);vis(t,.6,.022,200,1500);tok(t+.62,120,.09,24,.3)
+    def motor(a,b,k=.05,h=46):d=b-a;w=T(d);y=np.sign(osc(h*(1+.03*np.sin(w*3)),d))+.6*osc(h*2.02,d)+.8*g(d);ek(a,nr(f(y,40,420))*(.75+.25*np.sin(2*np.pi*h/4*w))*np.minimum(1,w/.25)*np.minimum(1,(d-w)/.25),k)
+    def korna(t,k=.05):d=.55;w=T(d);ek(t,nr(f(sum(np.sign(osc(h,d)) for h in(233,277,349)),180,1800))*np.minimum(1,w/.03)*np.minimum(1,(d-w)/.12),k)
+    # depo ve zarf
+    tok(.12,180,.10,24,.25);kagit(.3,.4,.03);ruz(0,at(4)-.4,.022);vis(at(1)-.6,1.9,.05,200,1800);kut(at(1,4)+.35,.22);dm(at(2)-.05,.10);kagit(at(2)+.15,.35,.04);dm(at(2,3)-.05,.14)
+    # banknot
+    gec(at(4)-.35);dm(at(4,1),.12);[tok(q,r.uniform(900,1300),.015,70,.07) for q in np.arange(at(5)+.05,at(5,5)+.15,.045)];dm(at(5,5)-.02,.16);gec(at(6)-.35);[tok(q,r.uniform(700,1000),.012,80,.05) for q in np.arange(at(6)+.35,at(6,4)+.2,.022)];dm(at(6,3)-.05,.10);dm(at(6,4)-.05,.17)
+    # kantar
+    vis(at(7),.7,.03,150,900);kut(at(8)+.55,.42);gicir(at(8)+.62,.5,.02,300);[tok(q,1250,.013,70,.05) for q in np.arange(at(8)+.35,at(9,5),.06)];ding(at(9,5),988,.05,1.3)
+    # tırlar
+    motor(at(10)-.1,at(12)-.1,.050);vis(at(10)+.2,1.2,.03,120,700);vis(at(10)+1.9,1.2,.03,120,700);korna(at(10,6)-.05,.045);dm(at(10,6)-.05,.12);ruz(at(11)-.1,at(12),.030);dm(at(11,3)-.05,.13)
+    # sayma: saat hızlanır
+    a,b=at(13,3),at(13,7)+.25;q=at(12)
+    while q<b:tok(q,1500 if int(q*4)%2 else 1200,.022,90,.05);q+=.5 if q<a else max(.05,.5-.6*(q-a))
+    cirp(at(12),b,.018,7);[kagit(z,.12,.014) for z in np.arange(at(12)+.2,b,.45)];ding(b,784,.05,1.6);dm(b,.12)
+    # Ay
+    w=T(at(17)-at(14));ek(at(14)-.05,(osc(110,len(w)/SR)+.7*osc(165.3,len(w)/SR)+.4*osc(220.7,len(w)/SR))[:len(w)]*np.sin(np.pi*w/w[-1])**.7,.012);vis(at(15)-.4,at(16)-at(15)+.5,.035,400,4200);dm(at(15)-.05,.10);ding(at(16,1),1319,.05,1.6);vis(at(16,2),1.6,.028,400,3600)
+    # altın
+    dm(at(17)-.02,.08);[ding(at(17,2)+i*.16,h,.022,1.1) for i,h in enumerate([1568,1976,2349])];dm(at(18,1)-.05,.14);[(vis(at(19)+.0+.13*i,.25,.025,150,900),tok(at(19)+.34+.13*i,95,.07,22,.25)) for i in range(6)];motor(at(19)-.1,at(20)-.1,.035);korna(at(19,3)+.1,.03)
+    # maaş
+    gec(at(20)-.35);[tok(at(20,1)+.045*i,620+r.uniform(-80,80),.016,60,.08) for i in range(26)];dm(at(21)+.10,.14);dm(at(21,6)-.05,.09);[tok(at(21,7)+.10+i*.085,520,.030,50,.10) for i in range(12)];gec(at(22)-.35);[kagit(at(22,1)+i*.03,.05,.014) for i in range(50)];dm(at(22,4)-.08,.17);ding(at(22,4),1175,.02,1.2)
+    gec(at(23)-.35);vis(at(23)-.1,.9,.03,150,900);dm(at(23,3)-.05,.12);vis(at(24),.45,.03,300,1500);dm(at(24)+.38,.15);[tok(at(24,2)+i*.055,1000+40*i,.018,60,.07) for i in range(19)];dm(at(24,2)+1.0,.17);ding(at(24,2)+1.02,1175,.03,1.5)
+    # ev ve şehir
+    kus(at(25),at(27)-.1,.016);pop(at(25)+.05,.09,300);dm(at(26,3)-.05,.12);ding(at(25)+1.15,1568,.03,1.);vis(at(27)-.15,1.7,.05,250,2200);dm(at(27,1)-.05,.14);ugul(at(28),at(29),.016);dm(at(28,5)-.05,.13)
+    ruz(at(29)-.1,at(32),.026);dm(at(30,2)-.05,.13);ugul(at(31)-.1,at(32)-.1,.022);kut(at(32)-.06,.16);cirit(at(32),D-.2,.006);[ding(at(32,4)+r.uniform(0,1.5),r.choice([1319,1568,1760,2093]),.008,.7) for _ in range(22)];dm(at(32,4)-.05,.12);kut(at(33)-.02,.30);ding(at(33,2)+.1,440,.03,1.9)
 EF={k[2:]:v for k,v in dict(globals()).items() if k.startswith('e_')}
 def e_horoz():
     cirit(0,at(2)-.2,.008);horoz(.35,.15);horoz(at(0,2),.10);tok(at(0,5),1100,.03,60,.08);kagit(at(1),.35,.06);horoz(at(1,3)-.1,.07,.98);pop(at(1,4)+.3,.05);horoz(at(1,7)-.1,.09,1.02);adim(at(2),at(2,2),2.6);kus(at(2),at(3)-.2,.02);kagit(at(3),.7,.07);adim(at(3),at(3)+1,2,.03);pop(at(3,5)+.8,.04,900)

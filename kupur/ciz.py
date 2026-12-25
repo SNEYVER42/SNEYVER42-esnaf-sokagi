@@ -152,7 +152,8 @@ def kare(n):
     bas=SAY[i];bit=SAY[i+1] if i<5 else SURE;hiz=lambda j:1+.030*(cl((t-SAY[j])/((SAY[j+1] if j<5 else SURE)-SAY[j])));z=1+.025*yum((t-bas-GEC)/(bit-bas-GEC-.1))*(1-0);D.hazir(cam,z)
     for j in range(6):
         if abs(j*H-cam)<H:D.y0=j*H;SF[j](t)
-    altyazi(t)
+    altyazi(t);return baskila(cam,z)
+def baskila(cam,z):
     # doku afişe yapışık: aynı yakınlaşma ve kayma
     M=np.float32([[z,0,W/2-z*W/2],[0,z,H*.45-z*(H*.45+0)]]);y=cam%(2*PH);tile=lambda a:np.take(a,np.arange(int(y)-4,int(y)+H+8),axis=0,mode='wrap');M[1,2]-=z*(y-int(y)+4);sar=lambda a:cv2.warpAffine(tile(a),M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
     im=sar(KAG)

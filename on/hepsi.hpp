@@ -1,4 +1,5 @@
 #include "fon.hpp"
+#include "kilo.hpp"
 #include "marti.hpp"
 #include "sivri.hpp"
 #include "horoz.hpp"
@@ -9,4 +10,4 @@
 #include "karpuz.hpp"
 #include "ada.hpp"
 #include "karinca.hpp"
-const int kur_=(fon::kur(),marti::kur(),sivri::kur(),horoz::kur(),kapi::kur(),iglo::kur(),kanepe::kur(),kale::kur(),karpuz_::kur(),ada::kur(),karinca::kur(),0);
+const int kur_=(fon::kur(),kilo::kur(),marti::kur(),sivri::kur(),horoz::kur(),kapi::kur(),iglo::kur(),kanepe::kur(),kale::kur(),karpuz_::kur(),ada::kur(),karinca::kur(),0);

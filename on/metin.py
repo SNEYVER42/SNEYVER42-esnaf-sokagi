@@ -1,5 +1,6 @@
 # On zincir videosunun metni. Her satır bir sahne. Başlık: (beyaz, sarı)
 M={
+'kilo':(('826 MİLYAR LİRA','KAÇ TIR EDER?'),''),
 'fon':(('FON VURGUNU PARASI','MAAŞLARA BÖLÜNSE?'),"""Fon vurgunundaki para asgari ücretlilere bölünse, kaç lira alırdın?
 Tam sekiz yüz yirmi altı milyar lira. Tasfiye edilen fonların büyüklüğü bu.
 Önce on iki aya bölüyoruz. Her aya yaklaşık altmış dokuz milyar lira düşüyor.
