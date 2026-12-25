@@ -1,0 +1,22 @@
+# kilo/uret-b.txt değişince: Kilo filminin gerçekçi (Blender) karelerini 18 makinede çizer → artifact b-*; dosyada kare listesi varsa (12,13,40) yalnız onları
+name: kilo-b
+on: {push: {branches: [fon-asgari], paths: [kilo/uret-b.txt]}}
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: {fail-fast: false, matrix: {p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/final", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 libgl1 libegl1' >/dev/null && break; done
+          pip install -q bpy==5.3.1 numpy pillow
+      - run: |
+          set -o pipefail; K=$(python3 -c "c=open('kilo/uret-b.txt').read().split('\n')[0].strip();print(','.join(c.split(',')[${{ matrix.p }}::18]) if ',' in c else '${{ matrix.p }}/18')")
+          [ -z "$K" ] || python kilo/ciz.py $K 75 40 2>&1 | grep -E "^kare|rror:|Traceback|line "
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "b-${{ matrix.p }}", path: kilo/bl, retention-days: 5, compression-level: 0, if-no-files-found: ignore}
