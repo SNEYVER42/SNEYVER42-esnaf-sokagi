@@ -29,4 +29,4 @@ jobs:
       - run: |
           pip install -q numpy scipy imageio-ffmpeg; mkdir -p ~/b; ln -s $(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())') ~/b/ffmpeg; export PATH=~/b:$PATH
           gh release view zincir-on >/dev/null 2>&1 || gh release create zincir-on --target zincir-on --title "Zincir: on video" --notes "Gece işi" --prerelease
-          for f in $(cat on/uret.txt); do on/ek.sh $f && gh release upload zincir-on out/$f.mp4 out/$f.sessiz.mp4 --clobber; done
+          for f in $(cat on/uret.txt); do [ -f on/ses/$f.mp3 ] || curl -sfL -o on/ses/$f.mp3 "$(jq -r .url on/ses/$f.json)"; on/ek.sh $f && gh release upload zincir-on out/$f.mp4 out/$f.sessiz.mp4 --clobber; done
