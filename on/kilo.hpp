@@ -50,9 +50,9 @@ void say(F&f){stil=KIL;icmekan(f,.98f);f.gun=norm(V{-.7f,.85f,.75f});odaCiz(f,R_
  G z{f.d,{},{},1};float art=.25f+.75f*yas;for(int q:{-1,1})for(int i=0;i<3;i++){float h=(.10f+.42f*rnd(i*3+q+5))*art;balya(z,{q*(.86f+.42f*(i%2)+.05f*i),.975f+h,.30f+.24f*i-(i==2?.25f:0)},{.17f,h,.095f},1,i+q*4);}
  for(int j=0;j<3;j++)for(int i=0;i<4;i++){float h=(.5f+.7f*rnd(i+j*7+2))*art;balya(z,{(i<2?-1:1)*(1.15f+.55f*(i%2)+.2f*j),h,-1.25f+.42f*j},{.22f,h,.14f},1,i+j*5);}
  int fi=1+int(5.99f*yas);for(int i=0;i<fi;i++){V o{-.62f+.17f*(i%3)+.03f*(i/3),.97f+.0f,.86f-.13f*(i/3)};f.W.torna(GLAZE,o,{{0,0},{.05f,0},{.065f,.11f},{.056f,.11f},{.045f,.02f},{0,.02f}},i%2?R_(e8e0d0):KIR,20);f.d.solid(DUZ,o+Y*.07f,o+Y*.075f,.052f,R_(3a1c10),-1,16);}
- Giyim a=fon::USTA;a.kasket=0;a.sac=mix(R_(2a1610),R_(f4f0ea),yas);a.biyik=1;a.ust=R_(e8d8b8);a.yelek=1;a.yel=R_(7a2a3a);
+ Giyim a=fon::USTA;a.kasket=0;a.sac=mix(R_(2a1610),R_(f4f0ea),yas);a.biyik=1;a.kas=mix(a.kas,R_(d8d0c8),yas);a.ust=R_(e8d8b8);a.yelek=1;a.yel=R_(7a2a3a);
  float r=f.T*9;V el{.14f+.16f*(.5f+.5f*sinf(r)),1.10f+.09f*max(0.f,cosf(r)),.56f};
- auto k=kisi(f.d,a,{.y={-.02f,0,-.12f},.egik=.10f+.05f*yas,.kx=.12f,.sol=V{-.16f,1.12f,.58f},.sag=el,.solEl="tut",.sagEl="tut",.kas=-.1f+.4f*yas,.kiz=.25f*yas,.gul=.15f-.55f*yas,.ag=.10f+.10f*abs(sinf(f.T*8)),.by=-.55f,.goz=.12f+.40f*yas},f.T);
+ auto k=kisi(f.d,a,{.y={-.02f,0,-.12f},.egik=.10f+.05f*yas,.kx=.12f,.sol=V{-.16f,1.12f,.58f},.sag=el,.solEl="tut",.sagEl="tut",.kas=-.1f-.25f*yas,.kiz=.25f*yas,.gul=.15f-.55f*yas,.ag=.10f+.10f*abs(sinf(f.T*8)),.by=-.55f,.goz=.12f+.40f*yas},f.T);
  // sakal: çeneden masaya uzanır
  if(yas>.02f){V c=mix(R_(6a5040),R_(faf6f0),s(0,.6f,yas));for(int i=0;i<15;i++){float q=(i-7)/7.f,L=(.10f+.62f*yas)*(1-.38f*q*q);k.K.loft(HAIR,18,[&](float u){return V{q*(.165f+.02f*u)*(1-.35f*u*yas)+.012f*sinf(u*9+i*2+f.T*3),.075f+.05f*q*q-L*u,.205f-.075f*q*q+.10f*sinf(min(1.f,u*1.3f)*pi*.5f)+.012f*(i%2)};},[&](float u){return gray(.036f*powf(max(.02f,1-u*u*.93f),.6f));},c*(i%2?1.f:.95f),9);}}
  for(int i=0;i<2;i++){V o=k.el[i].P({0,.06f,.02f});G b{f.d,o,ry(.2f*i)*rx(.5f),1};b.rkutu(MATTE,{0,.02f,.03f},{.12f,.008f,.055f},.004f,MORA);b.rkutu(MATTE,{.05f,.03f,.03f},{.028f,.003f,.030f},.002f,MORK);}
