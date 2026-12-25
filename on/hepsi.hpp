@@ -8,4 +8,5 @@
 #include "karpuz.hpp"
 #include "ada.hpp"
 #include "karinca.hpp"
-const int kur_=(marti::kur(),sivri::kur(),horoz::kur(),kapi::kur(),iglo::kur(),kanepe::kur(),kale::kur(),karpuz_::kur(),ada::kur(),karinca::kur(),0);
+#include "misafir.hpp"
+const int kur_=(marti::kur(),sivri::kur(),horoz::kur(),kapi::kur(),iglo::kur(),kanepe::kur(),kale::kur(),karpuz_::kur(),ada::kur(),karinca::kur(),misafir::kur(),0);

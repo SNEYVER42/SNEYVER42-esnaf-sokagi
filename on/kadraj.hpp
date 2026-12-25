@@ -1,5 +1,22 @@
 // otomatik: python3 on/kadraj.py
 const int kd_=[]{
+KADRAJ["misafir"][0]={0.061f,0.000f,1.240f};
+KADRAJ["misafir"][1]={0.000f,0.050f,1.220f};
+KADRAJ["misafir"][4]={0.004f,0.000f,1.120f};
+KADRAJ["misafir"][6]={-0.030f,0.000f,1.220f};
+KADRAJ["misafir"][8]={0.003f,0.000f,1.270f};
+KADRAJ["misafir"][9]={0.000f,0.000f,1.480f};
+KADRAJ["misafir"][10]={0.000f,0.000f,1.300f};
+KADRAJ["misafir"][12]={0.000f,0.000f,1.140f};
+KADRAJ["misafir"][13]={0.001f,0.000f,1.240f};
+KADRAJ["misafir"][14]={0.056f,0.000f,1.300f};
+KADRAJ["misafir"][16]={0.043f,0.000f,1.030f};
+KADRAJ["misafir"][24]={0.045f,0.000f,1.000f};
+KADRAJ["misafir"][25]={0.020f,0.000f,1.250f};
+KADRAJ["misafir"][27]={0.000f,0.000f,1.450f};
+KADRAJ["misafir"][28]={0.109f,0.000f,1.000f};
+KADRAJ["misafir"][30]={0.010f,0.000f,1.480f};
+KADRAJ["misafir"][33]={0.061f,0.000f,1.240f};
 KADRAJ["marti"][0]={-0.014f,0.000f,1.000f};
 KADRAJ["marti"][1]={0.030f,0.030f,1.280f};
 KADRAJ["marti"][4]={0.050f,0.000f,1.280f};

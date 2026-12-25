@@ -6,3 +6,4 @@ Gizli şakalar: marti: simitler amcanın çantasında birikir | sivri: duvarda d
 ## Durum
 - 23:50: on filmin hepsi kodlandı (on/*.hpp), sesler on/ses. Çizim: on/uret.txt içine ad yaz + push; sonuç Release "zincir-on". İndirme: /tmp/al.sh gibi gh api releases/assets. Kalan: kontrol, gönderim, ortak hafıza kaydı.
 - 25 Aralık 01:15: kullanıcı geri bildirimiyle 10 filmin hepsi düzeltildi (denetim.hpp, kadraj.py), kale yeniden yazıldı (tavuk şakası çıktı, ekmek hikâyesi girdi).
+- 25 Aralık 09:45: kale iptal; yerine misafir (on/misafir.hpp, VINIL) yazıldı, çizimde.

@@ -1,7 +1,7 @@
 """Her çekimde kafaların tamamını kadraja alan sabit kamera kaydırma/uzaklaştırma payını bulur -> on/kadraj.hpp
 kullanım: kadraj.py  (önce derle.sh; kadraj.hpp boşken çalıştırılır)"""
 import subprocess,collections,math,sys
-F="marti sivri horoz kapi iglo kanepe kale karpuz ada karinca".split()
+F="misafir marti sivri horoz kapi iglo kanepe kale karpuz ada karinca".split()
 T=math.tan(math.radians(21));FOV={}
 ATLA={('marti',None)}
 EL={}  # elle: (film,çekim):(dx,dy,k) ya da None (dokunma)

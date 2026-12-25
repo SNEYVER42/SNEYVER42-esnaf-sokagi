@@ -1,5 +1,20 @@
 # On zincir videosunun metni. Her satır bir sahne. Başlık: (beyaz, sarı)
 M={
+'misafir':(('MİSAFİR GELDİ','GİTMİYOR'),"""Misafir geldi. Bir çay içip kalkacaktı. Saat gece on iki.
+Esnedin. O da esnedi. "Bir çay daha içerim," dedi.
+"Çay bitti," dedin. Cebinden poşet çay çıkardı.
+Saate baktın. O da baktı. "Daha erkenmiş," dedi.
+Işıkları kapattın. "Oh," dedi, "gözüm dinlendi."
+Süpürgeyi açtın, etrafını süpürdün. Ayaklarını kaldırdı.
+Son çare, pijamanı giydin. Karşısına dikildin.
+Baktı, baktı. "Bana da var mı?" dedi.
+Yarım saat sonra yatağında o yatıyor. Sen koltukta, ayakların dışarıda.
+Gece üçte kalktın. Yastığını aldın, onun evine gittin.
+Kapıyı babası açtı. "Oğlun bizde," dedin.
+"Biliyorum," dedi. "Sakın geri getirme."
+İçeri girdin. Ev sıcak, koltuk rahat. Önüne çay geldi.
+Babası esnedi.
+"Bir çay daha içerim," dedin."""),
 'marti':(('MARTI SİMİDİNİ','GÖZÜNE KESTİRDİ'),"""Vapurdasın. Simidi ağzına götürdün, bir baktın elin boş.
 Martı.
 Gittin, bir tane daha aldın. Bu sefer arkanı döndün. Arkandan aldı.
