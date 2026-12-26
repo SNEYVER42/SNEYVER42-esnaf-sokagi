@@ -362,26 +362,8 @@
 "u": "2026-12-26T13:09:41.700Z"
 }
 ],
-"plan_zaman": "2026-12-26T22:24+03:00",
+"plan_zaman": "2026-12-27T00:51+03:00",
 "plan": [
-{
-"d": "sent",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
-"m": "Hayri Usta evleniyor, Cemil'in işi zor 💈 Sizce iki tel için 500 lira fazla mı? 👇",
-"f": "6b2ba31c119f6d11d6fae825",
-"t": "2026-12-26T20:52+03:00"
-},
-{
-"d": "sent",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Hayri Usta evleniyor, Cemil'in işi zor 💈 Sizce iki tel için 500 lira fazla mı? 👇",
-"f": "6b2ba31c119f6d11d6fae825",
-"t": "2026-12-26T20:52+03:00"
-},
 {
 "d": "scheduled",
 "s": "instagram",
