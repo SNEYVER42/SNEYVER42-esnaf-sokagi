@@ -338,31 +338,13 @@
 "u": "2026-12-25T13:09:31.345Z"
 }
 ],
-"plan_zaman": "2026-12-25T21:44+03:00",
+"plan_zaman": "2026-12-26T04:12+03:00",
 "plan": [
 {
 "d": "scheduled",
 "s": "tiktok",
 "h": "esnafsokagi.ai",
 "k": "6b1c01005ead0a865d95de71",
-"m": "Yusuf soğuk demlemeyi çözdü: beklettikçe pahalanıyor ☕🧊 Siz soğuk kahveye 180 li",
-"f": "6b2ba318545d2ce2029b71ff",
-"t": "2026-12-25T21:45+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Yusuf soğuk demlemeyi çözdü: beklettikçe pahalanıyor ☕🧊 Siz soğuk kahveye 180 li",
-"f": "6b2ba318545d2ce2029b71ff",
-"t": "2026-12-25T21:45+03:00"
-},
-{
-"d": "scheduled",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
 "m": "Hayri Usta evleniyor, Cemil'in işi zor 💈 Sizce iki tel için 500 lira fazla mı? 👇",
 "f": "6b2ba31c119f6d11d6fae825",
 "t": "2026-12-26T20:52+03:00"
@@ -519,6 +501,24 @@
 "m": "Üç metreden çay siparişi, teslimat 25 dakika 📍 Sizin de böyle bir kuryeniz var m",
 "f": "6b2dba0b7a06cb8c397f3563",
 "t": "2027-01-02T21:22+03:00"
+},
+{
+"d": "scheduled",
+"s": "tiktok",
+"h": "esnafsokagi.ai",
+"k": "6b1c01005ead0a865d95de71",
+"m": "Ekmeğin üstünde yedi kat etiket 🏷️ Sizin bakkalda son zam ne zaman geldi? 👇\n\nBu ",
+"f": "6b2f0976065091f2aaff872d",
+"t": "2027-01-03T20:09+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "esnafsokagi.ai",
+"k": "6b1c01235ead0a865d95dfb6",
+"m": "Ekmeğin üstünde yedi kat etiket 🏷️ Sizin bakkalda son zam ne zaman geldi? 👇\n\nBu ",
+"f": "6b2f0976065091f2aaff872d",
+"t": "2027-01-03T20:09+03:00"
 }
 ],
 "profil": {
