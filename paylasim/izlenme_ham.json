@@ -362,10 +362,10 @@
 "u": "2026-12-26T13:09:41.700Z"
 }
 ],
-"plan_zaman": "2026-12-26T20:41+03:00",
+"plan_zaman": "2026-12-26T22:24+03:00",
 "plan": [
 {
-"d": "scheduled",
+"d": "sent",
 "s": "tiktok",
 "h": "esnafsokagi.ai",
 "k": "6b1c01005ead0a865d95de71",
@@ -374,7 +374,7 @@
 "t": "2026-12-26T20:52+03:00"
 },
 {
-"d": "scheduled",
+"d": "sent",
 "s": "instagram",
 "h": "esnafsokagi.ai",
 "k": "6b1c01235ead0a865d95dfb6",
