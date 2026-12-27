@@ -122,6 +122,20 @@ def depoda(dosya):
                                cwd=os.path.join(os.path.dirname(KUYRUK), "..")).stdout.strip())
 
 
+def esitle(kuyruk, simdi):
+    """Planlı gönderilerin Buffer'daki eski açıklamasını kuyruktakiyle yeniler."""
+    sinir = (simdi + timedelta(minutes=15)).strftime("%Y-%m-%d %H:%M")
+    metin = {i: v["aciklama"].strip() for v in kuyruk if v.get("planlandi", "") > sinir for i in (v.get("buffer") or {}).values()}
+    org, kanallar = baglan()
+    for e in gql(f"""query {{ posts(input: {{ organizationId: {s(org)}, filter: {{ channelIds: {s([k["id"] for k in kanallar])}, status: [scheduled] }} }}, first: 100) {{
+            edges {{ node {{ id dueAt text }} }} }} }}""")["posts"]["edges"]:
+        p = e["node"]
+        if metin.get(p["id"], (p.get("text") or "").strip()) == (p.get("text") or "").strip():
+            continue
+        r = gql(f"mutation {{ editPost(input: {{ id: {s(p['id'])}, mode: customScheduled, dueAt: {s(p['dueAt'])}, text: {s(metin[p['id']])} }}) {{ __typename ... on MutationError {{ message }} }} }}")["editPost"]
+        print("metin yenilendi:", p["dueAt"], metin[p["id"]][:40], r)
+
+
 LIMIT = 10  # Buffer ücretsiz plan: kanal başına en fazla 10 planlı gönderi
 
 
@@ -135,6 +149,7 @@ def planla(kuyruk):
     gun = simdi.date() if simdi.hour < 19 else simdi.date() + timedelta(days=1)
     dolu = {datetime.strptime(v["planlandi"][:10], "%Y-%m-%d").date() for v in kuyruk if v.get("planlandi")}
     simdi_s = simdi.strftime("%Y-%m-%d %H:%M")
+    esitle(kuyruk, simdi)
     bos = LIMIT - sum(1 for v in kuyruk if v.get("planlandi", "") > simdi_s)
     bekleyen = [v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi") and not v.get("atlandi")
                 and depoda(v["dosya"])]
