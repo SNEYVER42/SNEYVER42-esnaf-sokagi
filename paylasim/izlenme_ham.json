@@ -434,7 +434,7 @@
 "u": "2026-12-28T20:00:07.460Z"
 }
 ],
-"plan_zaman": "2026-12-29T13:04+03:00",
+"plan_zaman": "2026-12-29T13:29+03:00",
 "plan": [
 {
 "d": "scheduled",
@@ -443,7 +443,7 @@
 "k": "6b1c01235ead0a865d95dfb6",
 "m": "Bakkala yılbaşı süsü geldi.\nHayri Usta önce elektriğini kim ödeyecek diye sordu.",
 "f": "6b2bd1afc53ed2a2f4e8d02d",
-"t": "2026-12-29T21:47+03:00"
+"t": "2026-12-29T18:23+03:00"
 },
 {
 "d": "scheduled",
@@ -452,7 +452,25 @@
 "k": "6b1c01005ead0a865d95de71",
 "m": "Bakkala yılbaşı süsü geldi.\nHayri Usta önce elektriğini kim ödeyecek diye sordu.",
 "f": "6b2bd1afc53ed2a2f4e8d02d",
-"t": "2026-12-29T21:47+03:00"
+"t": "2026-12-29T18:23+03:00"
+},
+{
+"d": "scheduled",
+"s": "tiktok",
+"h": "esnafsokagi.ai",
+"k": "6b1c01005ead0a865d95de71",
+"m": "Hayri Usta'nın yılbaşı çekilişi.\nHerkes Hayri Usta'yı çekti. Kâğıtları da o yazm",
+"f": "6b2bd1b5ab1f9c7965066170",
+"t": "2026-12-30T18:23+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "esnafsokagi.ai",
+"k": "6b1c01235ead0a865d95dfb6",
+"m": "Hayri Usta'nın yılbaşı çekilişi.\nHerkes Hayri Usta'yı çekti. Kâğıtları da o yazm",
+"f": "6b2bd1b5ab1f9c7965066170",
+"t": "2026-12-30T18:23+03:00"
 },
 {
 "d": "scheduled",
@@ -477,27 +495,9 @@
 "s": "tiktok",
 "h": "esnafsokagi.ai",
 "k": "6b1c01005ead0a865d95de71",
-"m": "Hayri Usta'nın yılbaşı çekilişi.\nHerkes Hayri Usta'yı çekti. Kâğıtları da o yazm",
-"f": "6b2bd1b5ab1f9c7965066170",
-"t": "2026-12-30T21:27+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Hayri Usta'nın yılbaşı çekilişi.\nHerkes Hayri Usta'yı çekti. Kâğıtları da o yazm",
-"f": "6b2bd1b5ab1f9c7965066170",
-"t": "2026-12-30T21:27+03:00"
-},
-{
-"d": "scheduled",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
 "m": "Mahalle yeni yıla 10 dakika geç girdi.\nZamlar da on dakika geç gelsin. Mutlu yıl",
 "f": "6b2bd1b9bab96023e2b66c15",
-"t": "2026-12-31T21:57+03:00"
+"t": "2026-12-31T20:00+03:00"
 },
 {
 "d": "scheduled",
@@ -506,7 +506,7 @@
 "k": "6b1c01235ead0a865d95dfb6",
 "m": "Mahalle yeni yıla 10 dakika geç girdi.\nZamlar da on dakika geç gelsin. Mutlu yıl",
 "f": "6b2bd1b9bab96023e2b66c15",
-"t": "2026-12-31T21:57+03:00"
+"t": "2026-12-31T20:00+03:00"
 },
 {
 "d": "scheduled",
@@ -515,7 +515,7 @@
 "k": "6b1c01005ead0a865d95de71",
 "m": "Hayri Usta'nın takvimi 2072.\nMatbaa rakamları ters dizmiş, bin tane basılmış.\n\nB",
 "f": "6b2bd1bc1e8fdfc52061d67e",
-"t": "2027-01-01T21:54+03:00"
+"t": "2027-01-01T18:04+03:00"
 },
 {
 "d": "scheduled",
@@ -524,7 +524,7 @@
 "k": "6b1c01235ead0a865d95dfb6",
 "m": "Hayri Usta'nın takvimi 2072.\nMatbaa rakamları ters dizmiş, bin tane basılmış.\n\nB",
 "f": "6b2bd1bc1e8fdfc52061d67e",
-"t": "2027-01-01T21:54+03:00"
+"t": "2027-01-01T18:04+03:00"
 },
 {
 "d": "scheduled",
@@ -533,7 +533,7 @@
 "k": "6b1c01005ead0a865d95de71",
 "m": "Üç metreden çay siparişi, teslimat 25 dakika.\nKalkıp gitse çoktan içmişti.\n\nBu v",
 "f": "6b2dba0b7a06cb8c397f3563",
-"t": "2027-01-02T21:22+03:00"
+"t": "2027-01-02T17:32+03:00"
 },
 {
 "d": "scheduled",
@@ -542,7 +542,7 @@
 "k": "6b1c01235ead0a865d95dfb6",
 "m": "Üç metreden çay siparişi, teslimat 25 dakika.\nKalkıp gitse çoktan içmişti.\n\nBu v",
 "f": "6b2dba0b7a06cb8c397f3563",
-"t": "2027-01-02T21:22+03:00"
+"t": "2027-01-02T17:32+03:00"
 },
 {
 "d": "scheduled",
@@ -569,7 +569,7 @@
 "k": "6b1c01005ead0a865d95de71",
 "m": "Bayram harçlığı veresiyeden düşüldü.\nHayri Usta'dan başka bir şey beklemiyorduk.",
 "f": "6b30538d060acb19829b9b1d",
-"t": "2027-01-04T21:12+03:00"
+"t": "2027-01-04T19:07+03:00"
 },
 {
 "d": "scheduled",
@@ -578,7 +578,7 @@
 "k": "6b1c01235ead0a865d95dfb6",
 "m": "Bayram harçlığı veresiyeden düşüldü.\nHayri Usta'dan başka bir şey beklemiyorduk.",
 "f": "6b30538d060acb19829b9b1d",
-"t": "2027-01-04T21:12+03:00"
+"t": "2027-01-04T19:07+03:00"
 },
 {
 "d": "scheduled",
@@ -587,7 +587,7 @@
 "k": "6b1c01005ead0a865d95de71",
 "m": "Paşa'yı kurtarmak için merdiven kirası.\nPaşa indi, Yusuf hâlâ yukarıda.\n\nBu vide",
 "f": "6b31a8b0c2cd4dec1cd8169e",
-"t": "2027-01-05T21:56+03:00"
+"t": "2027-01-05T18:00+03:00"
 },
 {
 "d": "scheduled",
@@ -596,7 +596,7 @@
 "k": "6b1c01235ead0a865d95dfb6",
 "m": "Paşa'yı kurtarmak için merdiven kirası.\nPaşa indi, Yusuf hâlâ yukarıda.\n\nBu vide",
 "f": "6b31a8b0c2cd4dec1cd8169e",
-"t": "2027-01-05T21:56+03:00"
+"t": "2027-01-05T18:00+03:00"
 },
 {
 "d": "scheduled",
@@ -605,7 +605,7 @@
 "k": "6b1c01005ead0a865d95de71",
 "m": "Kırk yıllık uzatma kablosu ortaya çıktı.\nElektriği kim kullanmış, faturayı kim ö",
 "f": "6b332454174c323f51e33437",
-"t": "2027-01-06T20:33+03:00"
+"t": "2027-01-06T19:52+03:00"
 },
 {
 "d": "scheduled",
@@ -614,7 +614,7 @@
 "k": "6b1c01235ead0a865d95dfb6",
 "m": "Kırk yıllık uzatma kablosu ortaya çıktı.\nElektriği kim kullanmış, faturayı kim ö",
 "f": "6b332454174c323f51e33437",
-"t": "2027-01-06T20:33+03:00"
+"t": "2027-01-06T19:52+03:00"
 }
 ],
 "profil": {
