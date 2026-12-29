@@ -458,26 +458,8 @@
 "u": "2026-12-19T23:18:28.418Z"
 }
 ],
-"plan_zaman": "2026-12-29T22:53+03:00",
+"plan_zaman": "2026-12-30T02:41+03:00",
 "plan": [
-{
-"d": "sent",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Bakkala yılbaşı süsü geldi.\nHayri Usta önce elektriğini kim ödeyecek diye sordu.",
-"f": "6b2bd1afc53ed2a2f4e8d02d",
-"t": "2026-12-29T18:23+03:00"
-},
-{
-"d": "sent",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
-"m": "Bakkala yılbaşı süsü geldi.\nHayri Usta önce elektriğini kim ödeyecek diye sordu.",
-"f": "6b2bd1afc53ed2a2f4e8d02d",
-"t": "2026-12-29T18:23+03:00"
-},
 {
 "d": "scheduled",
 "s": "tiktok",
