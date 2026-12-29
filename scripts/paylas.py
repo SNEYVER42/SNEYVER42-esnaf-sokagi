@@ -8,8 +8,6 @@ import json, os, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 
 GQL = "https://api.buffer.com"
-_S = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "paylasim", "saatler.json")
-SAAT = json.load(open(_S)) if os.path.exists(_S) else {}
 UPLOAD = "https://uploads.buffer.com/uploads/url"
 REPO_RAW = "https://raw.githubusercontent.com/SNEYVER42/SNEYVER42-esnaf-sokagi/main/"
 KUYRUK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "paylasim", "kuyruk.json")
@@ -136,19 +134,46 @@ def esitle(kuyruk, simdi):
         print("metin yenilendi:", p["dueAt"], metin[p["id"]][:40], r)
 
 
+def aksam(g):
+    """O gün için 17:30-20:25 arası karışık saat (kullanıcı, 29.12.2026: 20:30'u geçmesin)."""
+    import random
+    return g.replace(hour=17, minute=30, second=0, microsecond=0) + timedelta(minutes=random.randint(0, 175))
+
+
+def saat_duzelt(kuyruk, simdi):
+    """17:30-20:30 dışındaki planlı gönderileri aynı gün aralığın içine çeker; aynı günün öbür videosuna en az 45 dk uzak durur."""
+    oku = lambda t: datetime.strptime(t, "%Y-%m-%d %H:%M").replace(tzinfo=simdi.tzinfo)
+    for v in kuyruk:
+        if not v.get("planlandi") or not v.get("buffer") or oku(v["planlandi"]) < simdi + timedelta(minutes=15) or "17:30" <= v["planlandi"][11:] <= "20:30":
+            continue
+        e = oku(v["planlandi"])
+        obur = [oku(u["planlandi"]) for u in kuyruk if u is not v and u.get("planlandi", "")[:10] == v["planlandi"][:10]]
+        uygun = [y for y in (aksam(e) for _ in range(50)) if y > simdi + timedelta(minutes=15) and all(abs(y - o) >= timedelta(minutes=45) for o in obur)]
+        if not uygun:
+            continue
+        y = uygun[0]
+        for i in v["buffer"].values():
+            r = gql(f"mutation {{ editPost(input: {{ id: {s(i)}, mode: customScheduled, dueAt: {s(y.isoformat())} }}) {{ __typename ... on MutationError {{ message }} }} }}")["editPost"]
+            print("saat:", v["dosya"], e.strftime("%d.%m %H:%M"), "->", y.strftime("%H:%M"), r)
+            if r["__typename"] != "PostActionSuccess":
+                sys.exit("Saat değiştirilemedi, durdu.")
+        v["planlandi"] = y.strftime("%Y-%m-%d %H:%M")
+        json.dump(kuyruk, open(KUYRUK, "w"), ensure_ascii=False, indent=1)
+
+
 LIMIT = 10  # Buffer ücretsiz plan: kanal başına en fazla 10 planlı gönderi
 
 
 def planla(kuyruk):
-    """Bekleyen videoları Buffer'da günde bir, 20:00-22:00 arası rastgele saate planlar.
+    """Bekleyen videoları Buffer'da günde bir, 17:30-20:30 arası rastgele saate planlar.
     Buffer'daki planlı gönderi sayısı LIMIT'i geçmez; kalanlar ertesi günün çalışmasına kalır.
     Kuyruk kaydında "tarih" (YYYY-MM-DD) varsa video o günden önce planlanmaz."""
-    import random
     tr = timezone(timedelta(hours=3))
     simdi = datetime.now(tr)
-    gun = simdi.date() if simdi.hour < 19 else simdi.date() + timedelta(days=1)
+    gun = simdi.date() if simdi.hour < 17 else simdi.date() + timedelta(days=1)
     dolu = {datetime.strptime(v["planlandi"][:10], "%Y-%m-%d").date() for v in kuyruk if v.get("planlandi")}
     simdi_s = simdi.strftime("%Y-%m-%d %H:%M")
+    saat_duzelt(kuyruk, simdi)
     esitle(kuyruk, simdi)
     bos = LIMIT - sum(1 for v in kuyruk if v.get("planlandi", "") > simdi_s)
     bekleyen = [v for v in kuyruk if not v.get("paylasildi") and not v.get("planlandi") and not v.get("atlandi")
@@ -165,9 +190,7 @@ def planla(kuyruk):
         while not sabit(v) and g in dolu:  # ilk boş güne koy: aynı güne iki video düşmez, arada boş gün kalmaz
             g += timedelta(days=1)
         dolu.add(g)
-        an = datetime(g.year, g.month, g.day, 20, 0, tzinfo=tr) + timedelta(minutes=random.randint(0, 119))
-        if SAAT.get("hazir") and random.random() < 0.8:  # %80 en iyi dilim (scripts/saat_analiz.py), %20 deneme
-            h, m = map(int, random.choice(SAAT["en_iyi"]).split(":")); an = an.replace(hour=h, minute=m + random.randint(0, 29))
+        an = aksam(datetime(g.year, g.month, g.day, tzinfo=tr))
         if sabit(v):
             an = datetime.strptime(v["sabit"], "%Y-%m-%d %H:%M").replace(tzinfo=tr)
         sonuc = gonder(kanallar, v["aciklama"], yukle(org, v["dosya"]), an.isoformat(timespec="seconds"))
