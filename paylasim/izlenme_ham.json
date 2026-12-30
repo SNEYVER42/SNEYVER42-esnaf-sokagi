@@ -482,44 +482,8 @@
 "u": "2026-12-20T23:46:11.069Z"
 }
 ],
-"plan_zaman": "2026-12-30T22:27+03:00",
+"plan_zaman": "2026-12-31T02:39+03:00",
 "plan": [
-{
-"d": "sent",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
-"m": "Hayri Usta'nın yılbaşı çekilişi.\nHerkes Hayri Usta'yı çekti. Kâğıtları da o yazm",
-"f": "6b2bd1b5ab1f9c7965066170",
-"t": "2026-12-30T18:23+03:00"
-},
-{
-"d": "sent",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Hayri Usta'nın yılbaşı çekilişi.\nHerkes Hayri Usta'yı çekti. Kâğıtları da o yazm",
-"f": "6b2bd1b5ab1f9c7965066170",
-"t": "2026-12-30T18:23+03:00"
-},
-{
-"d": "sent",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Kalemden pahalı hediye paketi.\nİçindeki kalemden üç tane alınırmış.\n\nBu video ya",
-"f": "6b2c69e1a8521f015f9a92f9",
-"t": "2026-12-30T20:02+03:00"
-},
-{
-"d": "sent",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
-"m": "Kalemden pahalı hediye paketi.\nİçindeki kalemden üç tane alınırmış.\n\nBu video ya",
-"f": "6b2c69e1a8521f015f9a92f9",
-"t": "2026-12-30T20:02+03:00"
-},
 {
 "d": "scheduled",
 "s": "tiktok",
