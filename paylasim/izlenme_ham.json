@@ -482,7 +482,7 @@
 "u": "2026-12-20T23:46:11.069Z"
 }
 ],
-"plan_zaman": "2026-12-30T20:01+03:00",
+"plan_zaman": "2026-12-30T20:59+03:00",
 "plan": [
 {
 "d": "sent",
@@ -503,7 +503,7 @@
 "t": "2026-12-30T18:23+03:00"
 },
 {
-"d": "scheduled",
+"d": "sent",
 "s": "instagram",
 "h": "esnafsokagi.ai",
 "k": "6b1c01235ead0a865d95dfb6",
@@ -512,7 +512,7 @@
 "t": "2026-12-30T20:02+03:00"
 },
 {
-"d": "scheduled",
+"d": "sent",
 "s": "tiktok",
 "h": "esnafsokagi.ai",
 "k": "6b1c01005ead0a865d95de71",
