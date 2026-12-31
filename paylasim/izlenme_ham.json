@@ -506,8 +506,26 @@
 "u": "2026-12-31T17:00:35.926Z"
 }
 ],
-"plan_zaman": "2026-12-31T20:14+03:00",
+"plan_zaman": "2026-12-31T21:07+03:00",
 "plan": [
+{
+"d": "sent",
+"s": "tiktok",
+"h": "esnafsokagi.ai",
+"k": "6b1c01005ead0a865d95de71",
+"m": "Mahalle yeni yıla 10 dakika geç girdi.\nZamlar da on dakika geç gelsin. Mutlu yıl",
+"f": "6b2bd1b9bab96023e2b66c15",
+"t": "2026-12-31T20:00+03:00"
+},
+{
+"d": "sent",
+"s": "instagram",
+"h": "esnafsokagi.ai",
+"k": "6b1c01235ead0a865d95dfb6",
+"m": "Mahalle yeni yıla 10 dakika geç girdi.\nZamlar da on dakika geç gelsin. Mutlu yıl",
+"f": "6b2bd1b9bab96023e2b66c15",
+"t": "2026-12-31T20:00+03:00"
+},
 {
 "d": "scheduled",
 "s": "tiktok",
