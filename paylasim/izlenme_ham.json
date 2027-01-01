@@ -554,26 +554,8 @@
 "u": "2027-01-01T16:00:48.051Z"
 }
 ],
-"plan_zaman": "2027-01-01T22:45+03:00",
+"plan_zaman": "2027-01-02T02:39+03:00",
 "plan": [
-{
-"d": "sent",
-"s": "tiktok",
-"h": "esnafsokagi.ai",
-"k": "6b1c01005ead0a865d95de71",
-"m": "Hayri Usta'nın takvimi 2072.\nMatbaa rakamları ters dizmiş, bin tane basılmış.\n\nB",
-"f": "6b2bd1bc1e8fdfc52061d67e",
-"t": "2027-01-01T18:04+03:00"
-},
-{
-"d": "sent",
-"s": "instagram",
-"h": "esnafsokagi.ai",
-"k": "6b1c01235ead0a865d95dfb6",
-"m": "Hayri Usta'nın takvimi 2072.\nMatbaa rakamları ters dizmiş, bin tane basılmış.\n\nB",
-"f": "6b2bd1bc1e8fdfc52061d67e",
-"t": "2027-01-01T18:04+03:00"
-},
 {
 "d": "scheduled",
 "s": "tiktok",
