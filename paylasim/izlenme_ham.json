@@ -1,5 +1,5 @@
 {
-"zaman": "2027-01-01T20:26+03:00",
+"zaman": "2027-01-02T07:00+03:00",
 "gonderi": [
 {
 "id": "6b1c06efbe08e139d3318f4b",
@@ -554,7 +554,7 @@
 "u": "2027-01-01T16:00:48.051Z"
 }
 ],
-"plan_zaman": "2027-01-02T02:39+03:00",
+"plan_zaman": "2027-01-02T07:00+03:00",
 "plan": [
 {
 "d": "scheduled",
@@ -717,6 +717,24 @@
 "m": "1 alana 1 bedava kampanyasının sırrı.\nBir yerde bir fiyat değişmiş olabilir.\n\nBu",
 "f": "6b3701fa4d8747557a1aed0d",
 "t": "2027-01-10T18:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "tiktok",
+"h": "esnafsokagi.ai",
+"k": "6b1c01005ead0a865d95de71",
+"m": "Mahalle Latte'nin gizli tarifi çözüldü.\nYusuf'a tadı bir yerden tanıdık geldi.\n\n",
+"f": "6b3852903334fdbea48f16f7",
+"t": "2027-01-11T19:03+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "esnafsokagi.ai",
+"k": "6b1c01235ead0a865d95dfb6",
+"m": "Mahalle Latte'nin gizli tarifi çözüldü.\nYusuf'a tadı bir yerden tanıdık geldi.\n\n",
+"f": "6b3852903334fdbea48f16f7",
+"t": "2027-01-11T19:03+03:00"
 }
 ],
 "profil": {
